@@ -81,9 +81,8 @@ function PaidCard({ s, plan, yearly, desc, popular }: { s: UiStrings; plan: Plan
         <li>{s.pricing.featGensMonthly.replace("{n}", String(plan.cloud_generations_per_month))}</li>
         <li>{s.pricing.perPage.replace("{p}", money(plan.per_page_usd))}</li>
         <li>{s.pricing.featNoWatermark}</li>
-        <li>{s.pricing.featPrintPdf}</li>
+        {plan.book_export ? <li>{s.pricing.featBookExport}</li> : <li>{s.pricing.featPrintPdf}</li>}
         <li>{plan.commercial_use ? s.pricing.featCommercial : s.pricing.featPersonal}</li>
-        {plan.book_export ? <li>{s.pricing.featBookExport}</li> : null}
       </ul>
       <div className="plan-cta">
         <button type="button" className="btn-primary" aria-disabled="true">

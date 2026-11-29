@@ -71,6 +71,8 @@ export type UiStrings = {
     printFigureAlt: string;
     asideFigureCaption: string;
     asideFigureAlt: string;
+    useCasesFigureCaption: string;
+    useCasesFigureAlt: string;
     examples: string[];
   };
   photoTool: {
@@ -271,10 +273,12 @@ const en: UiStrings = {
     tipPhotoTail: "in your browser.",
     stepsFigureCaption: "A printed page from this tool, coloured in at the table — the PNG prints clean, solid lines.",
     stepsFigureAlt: "A child's hand colouring a printed line-art sheet with a blue crayon, a jar of crayons beside it.",
-    printFigureCaption: "Plain paper is all a finished page asks for — solid blacks, no grey fill.",
-    printFigureAlt: "A stack of blank cream-coloured paper sheets ready for the printer.",
+    printFigureCaption: "Printed pages go straight to work: a class paints through fresh sheets at the art table, the crisp lines taking marker and paint.",
+    printFigureAlt: "A teacher watches four children paint at a classroom art table, their finished paintings drying on easels behind them.",
     asideFigureCaption: "The photo path's kind of input: a sharp subject on a plain background traces into clean outlines.",
     asideFigureAlt: "Black-and-white close-up of a white dog's face against a plain background.",
+    useCasesFigureCaption: "The extra mile some makers go: printed pages stitched by hand into a small book to sell or give.",
+    useCasesFigureAlt: "A thick, hand-stitched stack of cream-coloured paper bound as a small book.",
     examples: [
       "a tractor in a cornfield with a barn",
       "a dragon reading a book under a tall tree",
@@ -283,7 +287,7 @@ const en: UiStrings = {
   },
   photoTool: {
     choose: "Choose a photo",
-    chooseHint: "JPG, PNG or WebP — your photo never leaves your device.",
+    chooseHint: "JPG, PNG or WebP — photos are processed only on your device, never uploaded.",
     chooseButton: "Choose a photo",
     engineLoading: "Loading the image engine (about 9 MB, once)…",
     engineIdle: "Photos are processed on your device; the image engine (about 9 MB) loads in your browser when you start.",
@@ -346,7 +350,7 @@ const en: UiStrings = {
     featGensMonthly: "{n} cloud pages a month",
     featPersonal: "Personal and classroom use",
     featCommercial: "Commercial use, including Amazon KDP",
-    featBookExport: "Multi-page coloring-book PDF",
+    featBookExport: "Multi-page print-ready coloring-book PDF",
     choosePlan: "Choose {plan}",
     alreadySubscribed: "Already subscribed?",
     refundLink: "Refund and cancellation policy",

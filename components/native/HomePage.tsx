@@ -1,6 +1,6 @@
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { uiStringsFor } from "@/lib/ui-strings";
-import { renderInline } from "./PageBody";
+import { renderInline, UpdatedLine } from "./PageBody";
 import type { SectionLike } from "./PageBody";
 import { TextToColoringTool } from "./TextToColoringTool";
 import type { PageContent } from "@/lib/content";
@@ -38,8 +38,8 @@ function StepsRow({ sec, s }: { sec: SectionLike; s: Strings }) {
             src="/images/hero-coloring-table.png"
             alt={s.home.stepsFigureAlt}
             loading="lazy"
-            width={900}
-            height={675}
+            width={1880}
+            height={1244}
           />
           <figcaption>{s.home.stepsFigureCaption}</figcaption>
         </figure>
@@ -53,9 +53,9 @@ function MediaRow({ sec, s }: { sec: SectionLike; s: Strings }) {
   return (
     <section id={sec.id} className="section sec-print-ready">
       <h2>{sec.title}</h2>
+      {sec.body ? <p className="prose">{renderInline(sec.body, `${sec.id}-body`)}</p> : null}
       <div className="media-row">
         <div className="media-copy">
-          {sec.body ? <p className="prose">{renderInline(sec.body, `${sec.id}-body`)}</p> : null}
           {items.length ? (
             <ul className="quiet-list">
               {items.map((it, i) => (
@@ -70,11 +70,11 @@ function MediaRow({ sec, s }: { sec: SectionLike; s: Strings }) {
         </div>
         <figure className="section-figure media-figure">
           <img
-            src="/images/printed-coloring-pages.png"
+            src="/images/classroom-coloring.png"
             alt={s.home.printFigureAlt}
             loading="lazy"
-            width={900}
-            height={675}
+            width={1880}
+            height={1255}
           />
           <figcaption>{s.home.printFigureCaption}</figcaption>
         </figure>
@@ -120,6 +120,40 @@ function GenericSection({ sec }: { sec: SectionLike }) {
           ))}
         </div>
       ) : null}
+    </section>
+  );
+}
+
+function UseCasesRow({ sec, s }: { sec: SectionLike; s: Strings }) {
+  const items = (sec.items ?? []) as ReadonlyArray<ItemLike>;
+  return (
+    <section id={sec.id} className="section sec-use-cases">
+      <h2>{sec.title}</h2>
+      {sec.body ? <p className="prose">{renderInline(sec.body, `${sec.id}-body`)}</p> : null}
+      <div className="media-row">
+        <div className="media-copy">
+          {items.length ? (
+            <div className="item-cards usecase-stack">
+              {items.map((it, i) => (
+                <div className="outline-card item-card" key={i}>
+                  <h3 className="item-title">{it.title}</h3>
+                  <p>{renderInline(it.body ?? "", `${sec.id}-item${i}`)}</p>
+                </div>
+              ))}
+            </div>
+          ) : null}
+        </div>
+        <figure className="section-figure media-figure">
+          <img
+            src="/images/printed-coloring-pages.png"
+            alt={s.home.useCasesFigureAlt}
+            loading="lazy"
+            width={975}
+            height={1300}
+          />
+          <figcaption>{s.home.useCasesFigureCaption}</figcaption>
+        </figure>
+      </div>
     </section>
   );
 }
@@ -175,8 +209,8 @@ export function HomePage({
                     src="/images/pet-photo-example.png"
                     alt={s.home.asideFigureAlt}
                     loading="lazy"
-                    width={640}
-                    height={480}
+                    width={1880}
+                    height={1253}
                   />
                   <figcaption>{s.home.asideFigureCaption}</figcaption>
                 </figure>
@@ -193,6 +227,8 @@ export function HomePage({
                 <MediaRow sec={sec} s={s} key={sec.id} />
               ) : sec.id === "limits" ? (
                 <QuietLimits sec={sec} key={sec.id} />
+              ) : sec.id === "use-cases" ? (
+                <UseCasesRow sec={sec} s={s} key={sec.id} />
               ) : (
                 <GenericSection sec={sec} key={sec.id} />
               ),
@@ -210,6 +246,10 @@ export function HomePage({
                 </div>
               ))}
             </div>
+            <UpdatedLine
+              date={(content.schema as { dateModified?: string } | undefined)?.dateModified}
+              label={s.legal.updatedLine}
+            />
           </section>
         ) : null}
       </main>

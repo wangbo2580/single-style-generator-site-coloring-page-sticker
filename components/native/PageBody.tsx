@@ -35,6 +35,24 @@ export function renderInline(text: string, keyPrefix: string): ReactNode[] {
   return out;
 }
 
+/** A page's last-updated marker, fed by the page's schema.dateModified. */
+export function UpdatedLine({ date, label }: { date?: string; label: string }) {
+  if (!date) return null;
+  return (
+    <p className="updated-line">
+      {label}{" "}
+      <time dateTime={date}>
+        {new Date(`${date}T00:00:00Z`).toLocaleDateString("en-GB", {
+          day: "numeric",
+          month: "long",
+          year: "numeric",
+          timeZone: "UTC",
+        })}
+      </time>
+    </p>
+  );
+}
+
 export function SectionBody({ body }: { body: string }) {
   const paras = (body ?? "").split(/\n\n+/).filter((p) => p.trim().length > 0);
   return (

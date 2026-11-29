@@ -1,6 +1,6 @@
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { uiStringsFor } from "@/lib/ui-strings";
-import { SectionList, renderInline } from "./PageBody";
+import { SectionList, renderInline, UpdatedLine } from "./PageBody";
 import type { SectionLike } from "./PageBody";
 import { PhotoToLineArtTool } from "./PhotoToLineArtTool";
 import type { PageContent } from "@/lib/content";
@@ -56,6 +56,10 @@ export function PhotoToColoringPagePage({
                 <figcaption>{s.photoTool.faqFigureCaption}</figcaption>
               </figure>
             </div>
+            <UpdatedLine
+              date={(content.schema as { dateModified?: string } | undefined)?.dateModified}
+              label={s.legal.updatedLine}
+            />
           </section>
         ) : null}
         {content.sections?.length ? (
