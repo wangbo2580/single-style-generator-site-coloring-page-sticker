@@ -19,23 +19,23 @@
     {
       "id": "how-it-works",
       "title": "How it works",
-      "body": "Four steps from picture to printable page. The free conversion runs on your own device.",
+      "body": "Four steps from picture to printable page, every one of them inside your browser tab.",
       "steps": [
         {
           "title": "Add your photo",
-          "body": "Pick any photo from your device: a portrait, a pet, a building or a holiday snapshot."
+          "body": "Drop a photo into the frame, or choose one from your device — a portrait, a pet, a building or a holiday snapshot. Files up to 40 MB work, including full-size phone photos."
         },
         {
-          "title": "Get the line drawing",
-          "body": "The converter reduces the photo to clean black-and-white outlines, the way a printed coloring page looks."
+          "title": "Pick a line style",
+          "body": "Choose Classic outlines, Bold shapes or Fine detail under the frame; if the first result isn't right, switching the style redraws the page in place."
         },
         {
-          "title": "Check the page",
-          "body": "Look at the result on screen. Simple photos with a clear subject give the cleanest outlines."
+          "title": "Convert and compare",
+          "body": "The converter reads the photo's edges and reduces them to clean black-and-white lines in seconds. Drag the slider under the result to wipe between the original photo and the line art."
         },
         {
-          "title": "Save as PDF",
-          "body": "Download the result as a PDF sized for printing, then color it on paper with whatever you have at home."
+          "title": "Save or print",
+          "body": "Download the sheet as PNG or PDF, or send it straight to the printer from the browser."
         }
       ]
     },
@@ -94,7 +94,7 @@
     {
       "id": "printing",
       "title": "Printing your pages",
-      "body": "Every page downloads as a PDF sized for standard home printers, so a custom coloring page is one print job away. Prefer to invent a scene instead of using a photo? The [text to coloring page generator](/text-to-coloring-page/) draws one from a description.",
+      "body": "Every page downloads at A4, 300 DPI, as PNG or PDF, so a custom coloring page is one print job away. Prefer to invent a scene instead of using a photo? The [text to coloring page generator](/text-to-coloring-page/) draws one from a description.",
       "items": [
         {
           "title": "Paper",
@@ -120,7 +120,19 @@
   "faq": [
     {
       "question": "Is my photo uploaded anywhere?",
-      "answer": "No. The free photo converter runs on your own device and the photo file never leaves it. Cloud page generation on the paid plans is different: it sends your input to the site's server, and the pricing page says so plainly before you buy."
+      "answer": "No. The free converter runs on your own device and the photo file never leaves it — there is no upload step. Pages drawn from text are the site's other half: those are generated in the cloud on the paid plans, and the pricing page states it before you buy."
+    },
+    {
+      "question": "Which file types can I use?",
+      "answer": "Common photo formats all work: JPG, PNG and WebP, from any phone or camera. A 12-megapixel photo is fine — the converter reads its rotation automatically and works from a scaled copy, while the saved sheet keeps its 300 DPI print size."
+    },
+    {
+      "question": "What is the difference between the three line styles?",
+      "answer": "Classic outlines is the default printed look. Bold shapes thickens the lines and drops small specks, which suits crayons and younger kids. Fine detail keeps more of the small things — fur, brickwork, distant faces — at the cost of busier lines."
+    },
+    {
+      "question": "Can I sell pages I make from my photos?",
+      "answer": "The free converter covers personal and classroom use. Selling, including on Amazon KDP, is covered by the commercial license that comes with the Seller plan — the terms page has the full wording."
     }
   ],
   "schema": {

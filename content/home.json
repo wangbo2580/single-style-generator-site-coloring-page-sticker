@@ -19,11 +19,11 @@
     {
       "id": "how-it-works",
       "title": "How it works",
-      "body": "Two ways in, one kind of result: a clean, printable coloring page. The photo path runs entirely on your device, so it is instant and private. The text path uses a cloud image model and comes with the paid plans.",
+      "body": "Two ways in, one kind of result: a printable coloring page. The photo converter answers in seconds and costs nothing; the text generator draws in the cloud and comes with the paid plans.",
       "steps": [
         {
           "title": "Upload a photo",
-          "body": "Pick a picture from your device: a pet, a portrait, your house. The free result is made on your own device — your browser turns it into clean black-and-white line art on the spot. Nothing to install, nothing to sign up for."
+          "body": "Drop a JPG, PNG or WebP into the frame, pick a line style — Classic outlines, Bold shapes or Fine detail — and convert. A slider under the result wipes between your photo and the line art. The free result is made on your device and the photo is never uploaded. Pages drawn from text run in the cloud on the paid plans."
         }
       ],
       "image": {
@@ -75,7 +75,7 @@
         },
         {
           "title": "Coloring books to sell",
-          "body": "KDP and Etsy sellers use the cloud plans to fill a whole book: text-to-page generation, batch book export as PDF, and commercial use rights on the Seller plan. Competitors such as ColoringBook AI also put commercial licensing on their higher tiers ([see their pricing](https://www.coloringbook.ai/pricing), read 29 Nov 2026)."
+          "body": "KDP and Etsy sellers use the cloud plans to fill a whole book: pages drawn from descriptions, a batch book PDF that binds up to 100 pages, and commercial use rights on the Seller plan. Competitors such as ColoringBook AI also put commercial licensing on their higher tiers ([see their pricing](https://www.coloringbook.ai/pricing), read 29 Nov 2026)."
         },
         {
           "title": "Personal gifts",
@@ -119,7 +119,7 @@
       "items": [
         {
           "title": "Free means your device",
-          "body": "The free photo path runs in your browser, with no sign up and no page count. Cloud generation, from pages drawn from text to the sharper photo model, is not free anywhere on this site; it is what the paid plans sell."
+          "body": "The free photo converter is unlimited and uncounted: open it and convert. Pages drawn from text are the other half, sold as a monthly allowance — Creator gives 200 pages for $9, Seller gives 800 for $24."
         }
       ]
     }
@@ -127,15 +127,15 @@
   "faq": [
     {
       "question": "Can I sell coloring books I make from these pages?",
-      "answer": "Yes. Commercial use rights come with the Seller plan, so you can sell print-on-demand books and listings built from your pages. The free tier covers personal use only."
+      "answer": "Yes. Selling pages, whether in print-on-demand books or Etsy listings, is covered by the Seller plan's commercial license. The free photo converter and the Creator plan are for personal and classroom use; the terms page states this in full."
     },
     {
       "question": "What do I download when a page is ready?",
-      "answer": "A print-ready PNG or PDF. PNG suits quick home printing; PDF keeps the page at its exact size, which is what you want when you are laying out a whole book for KDP or Etsy."
+      "answer": "A print-ready PNG or PDF, both A4 at 300 DPI, plus a Print button that sends the page to the printer. PNG suits quick home printing; PDF keeps the page at its exact size, which is what you want when you are laying out a book for KDP or Etsy."
     },
     {
       "question": "Do I need an account to use it?",
-      "answer": "Not for the photo path: no sign up, no email, nothing to install. An account only enters the picture when you buy a plan, which comes with cloud generation and your monthly page allowance."
+      "answer": "Not for the photo converter — you can use it without an account at all. An account only enters the picture when you buy a plan for cloud pages drawn from text."
     }
   ],
   "schema": {

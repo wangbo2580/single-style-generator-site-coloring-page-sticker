@@ -120,14 +120,14 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .alt-link:hover,.quiet-link:hover{color:var(--accent)}
 /* ----------------------------------------------------------------- sections */
 .section{padding-block:48px}
-.section-head{max-width:72ch;margin-inline:auto}
+.section-head{max-width:72ch;margin-inline:0}
 .section p.standfirst{color:var(--muted);font-size:17.5px;margin-top:12px}
 .section-body{margin-top:16px}
 .section-body a,.prose a{color:var(--secondary);text-decoration:underline;text-underline-offset:3px}
 .section-body a:hover,.prose a:hover{color:var(--accent-deep)}
 .split{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:36px;align-items:start}
 .split .section-head{margin-inline:0}
-.flow-col{max-width:72ch;margin-inline:auto}
+.flow-col{max-width:72ch;margin-inline:0}
 .stack-list{display:grid;gap:18px;margin-top:18px}
 .stack-list h3{font-size:19px;margin:0}
 .stack-list p{margin:4px 0 0;color:var(--muted);font-size:16px}
