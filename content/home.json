@@ -23,15 +23,15 @@
       "steps": [
         {
           "title": "Add a photo or a description",
-          "body": "Pick a picture from your device, or type what the page should show, like \"a sailboat on a calm lake with two seagulls\"."
+          "body": "Pick a picture from your device on the photo page, or type what the page should show in the box above, like \"a sailboat on a calm lake with two seagulls\". The example chips fill the box and start a drawing in one press."
         },
         {
           "title": "Get clean line art",
-          "body": "The result is bold outlines and closed shapes with no shading to colour over: the kind of drawing that takes crayons and markers well."
+          "body": "The result is bold outlines and closed shapes with no shading to colour over: the kind of drawing that takes crayons and markers well. It arrives at 1024×1024, with named stages and a progress bar while you wait."
         },
         {
           "title": "Print it or save it",
-          "body": "Download the finished page and print it at full size on regular paper, as many copies as you need."
+          "body": "Download the page as a PNG, print it from the browser, or save a PDF sized for Letter or A4 paper — as many copies as you need."
         }
       ]
     },
@@ -57,7 +57,7 @@
     {
       "id": "describing-pages",
       "title": "Asking for a page in words",
-      "body": "On the paid plans you can skip the photo entirely and describe the page you want. The wording is the whole job, so these habits make the result better:",
+      "body": "On the paid plans you can skip the photo entirely and describe the page you want — the box on this page takes up to 500 characters per drawing. The wording is the whole job, so these habits make the result better:",
       "items": [
         {
           "title": "Name the scene",
@@ -76,7 +76,7 @@
     {
       "id": "print-ready",
       "title": "Print-ready pages",
-      "body": "The finished file prints like any drawing you would photocopy. Three habits make the printed page look its best:",
+      "body": "Every result can leave as a PNG download, a direct print, or a PDF sized for Letter or A4 paper, and photo pages are composed as print-ready sheets with a drawing margin. Three habits make the printed page look its best:",
       "items": [
         {
           "title": "Plain paper is fine",
@@ -135,6 +135,10 @@
     {
       "question": "Is this coloring page generator really free?",
       "answer": "Yes, for photos. Turning a photo into a line-art coloring page runs entirely in your browser, so it costs you nothing, needs no sign-up and puts no watermark on the result. What you get beyond photos is on the [plans page](/pricing/)."
+    },
+    {
+      "question": "What do the downloads come as?",
+      "answer": "Every finished page can be downloaded as a PNG, printed from the browser, or saved as a PDF sized for Letter or A4. Photo pages are composed as print-ready sheets with a drawing margin, so the lines print crisp on plain paper."
     },
     {
       "question": "What happens to what I type on a paid plan?",

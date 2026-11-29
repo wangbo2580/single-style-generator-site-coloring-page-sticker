@@ -287,10 +287,10 @@ const en: UiStrings = {
   },
   photoTool: {
     choose: "Choose a photo",
-    chooseHint: "JPG, PNG or WebP — photos are processed only on your device, never uploaded.",
+    chooseHint: "JPG, PNG or WebP — this free tool processes your photo on your device and never uploads it.",
     chooseButton: "Choose a photo",
     engineLoading: "Loading the image engine (about 9 MB, once)…",
-    engineIdle: "Photos are processed on your device; the image engine (about 9 MB) loads in your browser when you start.",
+    engineIdle: "The conversion runs on your device; the image engine (about 9 MB) loads in your browser the first time you convert.",
     engineFailed: "The image engine didn't load. Refresh the page and try again.",
     notReady: "Choose a photo",
     ready: "Convert to coloring page",

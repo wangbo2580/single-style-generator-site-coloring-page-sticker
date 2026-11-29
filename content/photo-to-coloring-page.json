@@ -23,15 +23,15 @@
       "steps": [
         {
           "title": "Pick a photo",
-          "body": "Choose any picture with a clear subject: a pet, a face, a house, a flower. Close-ups with simple backgrounds turn into the cleanest outlines."
+          "body": "Choose any picture with a clear subject: a pet, a face, a house, a flower. JPG, PNG and WebP up to 40 MB all work. Close-ups with simple backgrounds turn into the cleanest outlines."
         },
         {
           "title": "The outline is drawn in your browser",
-          "body": "The tool reduces the picture to its edges and turns them into black-and-white line art, the way a coloring book artist would trace it."
+          "body": "The tool reduces the picture to its edges and turns them into black-and-white line art, the way a coloring book artist would trace it. An edge preview appears the moment the lines exist, and six line styles — Classic outline, Bold lines, Fine detail, Sketch, Comic and Simplified — retrace the same photo, each with its own thumbnail to compare."
         },
         {
           "title": "Print or save the page",
-          "body": "Download the finished coloring page and print it at home on regular paper. Save it as a PNG for printing; a transparent PNG also works if you want to layer the outlines over other artwork."
+          "body": "Drag the before/after slider to check the likeness, then take the page away: download it as a PNG, save a PDF sized for Letter or A4, print it straight away, or copy a share link that reopens this page with your style picked. Downloads are print-ready sheets with a drawing margin, composed at 300 DPI."
         }
       ]
     },
@@ -75,7 +75,11 @@
     },
     {
       "question": "What photo formats work?",
-      "answer": "The common ones: JPG, PNG and WebP. For best results use the largest, sharpest version of the picture you have, and save the finished page as a PNG for printing."
+      "answer": "The common ones: JPG, PNG and WebP, up to 40 MB per photo. For best results use the largest, sharpest version of the picture you have, and save the finished page as a PNG for printing."
+    },
+    {
+      "question": "What are the six line styles?",
+      "answer": "Classic outline, Bold lines, Fine detail, Sketch, Comic and Simplified. After a conversion the tool shows a thumbnail of every style drawn from your photo, and switching to one reruns the conversion on your device."
     },
     {
       "question": "Can I sell the coloring pages I make?",
