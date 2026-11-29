@@ -8,6 +8,7 @@
 import { usePathname } from "next/navigation";
 import type { SiteConfig } from "../../lib/site-config";
 import { uiStringsFor } from "../../lib/ui-strings";
+import { PageViewTracker } from "./PageViewTracker";
 
 // The site's content was last substantively updated on this date. Bump it when
 // page copy, prices or tool behaviour change; the footer renders it as the
@@ -39,12 +40,15 @@ function navLinks(config: SiteConfig): { label: string; href: string }[] {
 
 export function SiteHeader({ config, currentPath }: { config: SiteConfig; currentPath?: string }) {
   const pathname = usePathname();
+  const s = uiStringsFor(config.language);
   const current = normPath(currentPath ?? pathname ?? "/");
   const links = navLinks(config);
   const cta = (config.nav ?? []).find((link) => normPath(link.href) === "/pricing/");
   const menuLinks = links.filter((link) => normPath(link.href) !== normPath(cta?.href ?? "/none"));
   return (
     <header className="site-header">
+      <PageViewTracker />
+      <a className="skip-link" href="#main">{s.chrome.skip}</a>
       <div className="container">
         <div className="site-bar">
           <a className="brand" href="/" aria-label={`${config.brandName} home`}>
@@ -53,7 +57,7 @@ export function SiteHeader({ config, currentPath }: { config: SiteConfig; curren
           </a>
           <nav className="site-nav" aria-label="Main">
             {menuLinks.map((link) => (
-              <a key={link.href} href={link.href} aria-current={normPath(link.href) === current && normPath(link.href) !== "/" ? "page" : undefined}>
+              <a key={link.href} href={link.href} aria-current={normPath(link.href) === current ? "page" : undefined}>
                 {link.label}
               </a>
             ))}
@@ -65,7 +69,7 @@ export function SiteHeader({ config, currentPath }: { config: SiteConfig; curren
             <summary aria-label="Open the menu">Menu</summary>
             <div className="nav-panel">
               {[...links, { label: "Contact", href: "/contact/" }].map((link) => (
-                <a key={link.href} href={link.href} aria-current={normPath(link.href) === current && normPath(link.href) !== "/" ? "page" : undefined}>
+                <a key={link.href} href={link.href} aria-current={normPath(link.href) === current ? "page" : undefined}>
                   {link.label}
                 </a>
               ))}
@@ -97,6 +101,7 @@ export function SiteFooter({ config }: { config: SiteConfig }) {
         <p className="footer-fresh">
           {s.chrome.updatedLabel} <time dateTime={SITE_UPDATED_ISO}>{SITE_UPDATED_HUMAN}</time>
         </p>
+        <p className="footer-credit">Made with <a href="https://shipsite.ai">ShipSite.ai</a></p>
       </div>
     </footer>
   );

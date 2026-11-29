@@ -30,6 +30,7 @@ const en = {
     lineStyleLabel: "Line style",
     convertReady: "Convert my photo",
     convertNotReady: "Choose a photo first",
+    errNoPhoto: "Choose a photo above first — the convert button unlocks once one is in.",
     convertWorking: "Converting…",
     stageLoad: "Reading the photo…",
     stageEdges: "Finding the edges…",
@@ -58,6 +59,10 @@ const en = {
     startReady: "Generate my coloring page",
     startNotReady: "Write a description first",
     startWorking: "Drawing…",
+    // The text tool carries its own result caption: the photo tool's sheet
+    // caption already states the print spec once on pages that show both
+    // tools, so this one says what to do with a cloud-drawn page instead.
+    resultCaption: "Drawn from your description — download it, or rewrite the description and draw another",
     stageSend: "Sending your description…",
     stageDraw: "Drawing the page… usually 20–60 seconds",
     remaining: "cloud pages left this month",

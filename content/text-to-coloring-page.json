@@ -65,7 +65,7 @@
     {
       "id": "free-vs-paid",
       "title": "What is free and what is paid",
-      "body": "You can use this site two ways. The photo converter is free: it runs on your own device, with no sign-up and no count. Drawing pages from text happens on the site's server with a cloud model, and it comes with the paid plans in monthly page allowances for people making books or selling pages.",
+      "body": "You can use this site two ways. The photo converter never sends your photo anywhere: the line art is drawn by your own browser, on your machine. Drawing pages from text happens on the site's server with a cloud model, and it comes with the paid plans in monthly page allowances for people making books or selling pages.",
       "items": [
         {
           "title": "What competitors charge",

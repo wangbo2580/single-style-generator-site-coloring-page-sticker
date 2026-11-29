@@ -158,8 +158,11 @@ export default function TextTool({ s, placeholder, privacy }: Props) {
     if (phase === "done") window.print();
   }, [phase]);
 
+  const [emptyNudge, setEmptyNudge] = useState(false);
+
   const onPrimary = useCallback(() => {
     if (notReady) {
+      setEmptyNudge(true);
       areaRef.current?.focus();
       return;
     }
@@ -197,7 +200,10 @@ export default function TextTool({ s, placeholder, privacy }: Props) {
         data-tool-input="description"
         value={description}
         placeholder={placeholder ?? "a sailboat on a calm lake with two seagulls"}
-        onChange={(event) => setDescription(event.target.value)}
+        onChange={(event) => {
+          setDescription(event.target.value);
+          setEmptyNudge(false);
+        }}
         onKeyDown={(event) => {
           if (event.key === "Enter" && !event.nativeEvent.isComposing) {
             event.preventDefault();
@@ -205,6 +211,10 @@ export default function TextTool({ s, placeholder, privacy }: Props) {
           }
         }}
       />
+
+      {emptyNudge ? (
+        <p className="form-nudge" role="status">{s.text.errInvalid}</p>
+      ) : null}
 
       <div className="tool-controls">
         <button
@@ -240,7 +250,7 @@ export default function TextTool({ s, placeholder, privacy }: Props) {
       </div>
 
       <div className={`working${phase === "working" ? " is-live" : ""}`} role="status">
-        <p className="stage">{phase === "working" ? `${stageLine} (${elapsed}s)` : phase === "done" ? s.sheet.resultCaption : ""}</p>
+        <p className="stage">{phase === "working" ? `${stageLine} (${elapsed}s)` : phase === "done" ? s.text.resultCaption : ""}</p>
         <div className="bar" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={progressWidth}>
           <span style={{ width: `${progressWidth}%` }} />
         </div>
@@ -274,13 +284,17 @@ export default function TextTool({ s, placeholder, privacy }: Props) {
           <div className="result-canvas-wrap">
             <canvas ref={canvasRef} width={480} height={679} />
           </div>
-          <figcaption>{s.sheet.resultCaption}{sheetNote ? ` — ${sheetNote}` : ""}</figcaption>
+          <figcaption>{phase === "done" ? s.text.resultCaption : ""}{sheetNote ? ` — ${sheetNote}` : ""}</figcaption>
         </figure>
         <div className="result-side">
           <div className="result-actions">
-            <button type="button" className="btn-secondary" onClick={downloadPng}>{s.sheet.downloadPng}</button>
-            <button type="button" className="btn-secondary" onClick={downloadPdf}>{s.sheet.downloadPdf}</button>
-            <button type="button" className="btn-secondary" onClick={onPrint}>{s.sheet.print}</button>
+            {phase === "done" ? (
+              <>
+                <button type="button" className="btn-secondary" onClick={downloadPng}>{s.sheet.downloadPng}</button>
+                <button type="button" className="btn-secondary" onClick={downloadPdf}>{s.sheet.downloadPdf}</button>
+                <button type="button" className="btn-secondary" onClick={onPrint}>{s.sheet.print}</button>
+              </>
+            ) : null}
           </div>
         </div>
       </div>

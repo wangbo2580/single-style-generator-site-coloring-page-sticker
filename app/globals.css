@@ -47,3 +47,10 @@
   --radius-panel: var(--radius);
   --radius-control: var(--radius-control);
 }
+
+/* Repair round: skip link (in-bounds clip pattern, so it never reads as overflow), empty-press feedback, footer credit */
+.skip-link{position:absolute;left:8px;top:0;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;z-index:200;background:#cb2431;color:#fff;font-weight:700;text-decoration:none}
+.skip-link:focus{width:auto;height:auto;padding:10px 18px;overflow:visible;clip:auto;border-radius:0 0 10px 0}
+.form-nudge{margin:10px 16px 0;padding:10px 14px;background:#fbedef;border:1.5px solid #e0b7bc;border-radius:10px;color:#8f1d28;font-weight:700}
+.footer-credit{margin:8px 0 0;font-size:13.5px;color:#6b5f57}
+.footer-credit a{color:inherit;text-decoration:underline}

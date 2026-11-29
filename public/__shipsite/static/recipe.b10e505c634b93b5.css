@@ -15,8 +15,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .container{max-width:var(--container);margin-inline:auto;padding-inline:clamp(16px,4vw,32px)}
 .reading{max-width:72ch}
 .reading-narrow{max-width:56ch}
-.skip-link{position:absolute;left:-9999px;top:0;background:var(--text);color:#fff;padding:10px 18px;border-radius:0 0 var(--radius-control) 0;z-index:60;font-weight:700;text-decoration:none}
-.skip-link:focus{left:0}
+.skip-link{position:absolute;left:8px;top:0;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;background:var(--text);color:#fff;z-index:60;font-weight:700;text-decoration:none}
+.skip-link:focus{width:auto;height:auto;padding:10px 18px;overflow:visible;clip:auto;border-radius:0 0 var(--radius-control) 0}
 /* ------------------------------------------------------------------ header */
 .site-header{padding:14px 0 0}
 .site-bar{display:flex;align-items:center;gap:22px;padding:10px 0}
@@ -50,7 +50,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .tool-quietlinks{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px 30px}
 .tool-card{position:relative;background:var(--surface);border:var(--ink);border-radius:var(--radius-card);padding:26px}
 .tool-card.single{max-width:860px;margin-inline:auto;width:100%}
-.paper-tab{display:block;width:max-content;max-width:100%;margin:0 0 14px auto;background:var(--accent);color:#fff;padding:4px 14px;border-radius:6px;font-weight:700;font-size:15px}
+.paper-tab{display:block;width:max-content;max-width:100%;margin:0 0 14px auto;background:transparent;color:#6B5F57;padding:3px 12px;border:1.5px solid #DCD4CA;border-radius:6px;font-weight:600;font-size:14.5px}
 .drop-zone{border:2.5px dashed var(--text);border-radius:var(--radius-control);background:transparent;padding:26px 20px;text-align:center;transition:border-color .2s,background .2s;cursor:pointer}
 .drop-zone:hover{border-color:var(--accent)}
 .drop-zone.is-dragover{background:var(--accent-soft);border-color:var(--accent)}
@@ -70,8 +70,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--accent);color:#FFFFFF;border:2.5px solid var(--accent);border-radius:var(--radius-control);min-height:48px;padding:10px 26px;font:inherit;font-weight:700;cursor:pointer;transition:background .15s,transform .1s;text-decoration:none}
 .btn-primary:hover{background:var(--accent-deep);border-color:var(--accent-deep)}
 .btn-primary:active{background:var(--accent-press);border-color:var(--accent-press);transform:translateY(2px)}
-.btn-primary[aria-disabled="true"]{background:#F2D7D9;color:#6F1D25;border-color:#E5C2C5;cursor:not-allowed;transform:none}
-.btn-primary[aria-disabled="true"]:hover{background:#EBCBCE;border-color:#DCB1B5}
+.btn-primary[aria-disabled="true"]{background:var(--accent);color:#fff;border-color:var(--accent);cursor:pointer;transform:none}
+.btn-primary[aria-disabled="true"]:hover{background:var(--accent-deep,#a01030);border-color:var(--accent-deep,#a01030)}
 .btn-secondary{background:#fff;color:var(--text);border:2px solid var(--text);border-radius:var(--radius-control);min-height:44px;padding:8px 20px;font:inherit;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
 .btn-secondary:hover{background:var(--surface)}
 .btn-secondary:active{background:var(--text);color:#fff}
@@ -155,7 +155,7 @@ table.sheet-table caption{text-align:left;font-weight:700;padding:14px 16px;font
 table.sheet-table th,table.sheet-table td{border-top:2px solid var(--line);padding:11px 16px;text-align:left;vertical-align:top}
 table.sheet-table thead th{border-top:none;background:var(--surface);font-family:'Baloo 2',sans-serif;font-weight:600;white-space:nowrap}
 .table-checked{margin-top:10px;font-size:14px;color:var(--muted)}
-table.sheet-table tbody th{font-weight:700}
+table.sheet-table tbody th{font-weight:700;white-space:nowrap}
 table.sheet-table td a{color:var(--secondary)}
 /* --------------------------------------------------------------------- faq */
 .faq{margin:14px 0 0;padding:0;list-style:none}

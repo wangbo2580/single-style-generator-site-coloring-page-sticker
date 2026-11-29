@@ -48,6 +48,7 @@ export default function PhotoColoringTool({ s, privacy, options }: Props) {
   const [stop, setStop] = useState<Stop>({ kind: "none" });
   const [compare, setCompare] = useState(100);
   const [busy, setBusy] = useState(false);
+  const [nudge, setNudge] = useState(false);
 
   const inputRef = useRef<HTMLInputElement | null>(null);
   const zoneRef = useRef<HTMLDivElement | null>(null);
@@ -278,13 +279,19 @@ export default function PhotoColoringTool({ s, privacy, options }: Props) {
     }
   }, [busy, convert, onFiles, s.photo.errSample]);
 
+  useEffect(() => {
+    if (photoUrl) setNudge(false);
+  }, [photoUrl]);
+
   const onPrimary = useCallback(() => {
-    if (!fileRef.current) {
-      pickFile();
+    if (!photoUrl) {
+      // Visible feedback for the press-with-no-photo state: the button no
+      // longer silently opens the (hidden) file picker or does nothing.
+      setNudge(true);
       return;
     }
     void convert();
-  }, [convert, pickFile]);
+  }, [convert, photoUrl]);
 
   const downloadPng = useCallback(() => {
     const sheet = sheetRef.current;
@@ -392,6 +399,10 @@ export default function PhotoColoringTool({ s, privacy, options }: Props) {
           </button>
         ) : null}
       </div>
+
+      {nudge && !photoUrl ? (
+        <p className="form-nudge" role="status">{s.photo.errNoPhoto}</p>
+      ) : null}
 
       <div className="tool-controls">
         <label htmlFor="line-style">{s.photo.lineStyleLabel}</label>

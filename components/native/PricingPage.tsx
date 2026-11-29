@@ -26,7 +26,7 @@ const sellerFeatures = [
 ];
 
 const freeFeatures = [
-  "Unlimited photo conversions, in your browser",
+  "Photo conversions on your own device, no stated cap",
   "PNG, PDF and direct print — A4 at 300 DPI",
   "No sign-up, no watermark",
   "Personal use",
