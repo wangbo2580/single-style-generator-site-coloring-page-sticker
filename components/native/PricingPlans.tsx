@@ -86,18 +86,9 @@ function PaidCard({ s, plan, yearly, desc, popular }: { s: UiStrings; plan: Plan
         {plan.book_export ? <li>{s.pricing.featBookExport}</li> : null}
       </ul>
       <div className="plan-cta">
-        <a className="btn-primary" data-view="monthly" href={`/api/pay/checkout?plan=${plan.id}`} data-shipsite-checkout data-product={plan.id}>
-          {s.pricing.choosePlan.replace("{plan}", plan.name)}
-        </a>
-        <a
-          className="btn-primary"
-          data-view="yearly"
-          href={`/api/pay/checkout?plan=${yearly.id}`}
-          data-shipsite-checkout
-          data-product={yearly.id}
-        >
-          {s.pricing.choosePlan.replace("{plan}", plan.name)}
-        </a>
+        <button type="button" className="btn-primary" aria-disabled="true">
+          {s.pricing.comingSoon}
+        </button>
       </div>
     </article>
   );
@@ -127,12 +118,7 @@ export function PricingPlans({ strings, items }: { strings: UiStrings; items?: R
         <PaidCard s={s} plan={byId("starter")} yearly={byId("starter_yearly")} desc={itemBody("Starter")} popular />
         <PaidCard s={s} plan={byId("seller")} yearly={byId("seller_yearly")} desc={itemBody("Seller")} popular={false} />
       </div>
-      <div className="portal-row">
-        <span className="aside-note">{s.pricing.alreadySubscribed}</span>
-        <a className="quiet-link" href="/api/pay/portal" data-shipsite-billing-portal>
-          {s.pricing.manageBilling}
-        </a>
-      </div>
+      <p className="aside-note">{s.pricing.soonNote}</p>
       <p className="aside-note">
         {s.pricing.billingNote}{" "}
         <a className="quiet-link" href="/refund-policy/">

@@ -110,10 +110,10 @@ function FaqSection({ sec, content }: { sec: PageSection; content: PageContent }
     <section id={sec.id} className="section">
       <h2>{sec.title}</h2>
       <SectionBody body={sec.body} />
-      {(content.faq ?? []).map((item) => (
+      {(content.faq ?? []).map((item, i) => (
         <details className="faq-item" key={item.question}>
           <summary>{item.question}</summary>
-          <p className="faq-body">{item.answer}</p>
+          <p className="faq-body">{renderInline(item.answer, `pricing-faq-${i}`)}</p>
         </details>
       ))}
     </section>
@@ -131,7 +131,7 @@ export function PricingPage({ content, config, path }: { content: PageContent; c
         <div className="container">
           <section className="section pricing-hero">
             <h1>{content.h1}</h1>
-            <p className="hero-lede">{content.heroText}</p>
+            <p className="hero-lede">{renderInline(content.heroText, "pricing-lede")}</p>
             {content.ctas?.length ? (
               <p className="hero-ctas">
                 {content.ctas.map((cta) => (

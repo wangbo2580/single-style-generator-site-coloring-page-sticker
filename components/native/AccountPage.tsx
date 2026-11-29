@@ -1,6 +1,6 @@
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { uiStringsFor } from "@/lib/ui-strings";
-import { SectionList } from "./PageBody";
+import { SectionList, renderInline } from "./PageBody";
 import { AccountClient } from "./AccountClient";
 import type { PageContent } from "@/lib/content";
 import type { SiteConfig } from "@/lib/site-config";
@@ -18,7 +18,7 @@ export function AccountPage({ content, config, path }: { content: PageContent; c
         <div className="container">
           <section className="section account-hero">
             <h1>{content.h1}</h1>
-            {content.heroText ? <p className="hero-lede">{content.heroText}</p> : null}
+            {content.heroText ? <p className="hero-lede">{renderInline(content.heroText, "account-lede")}</p> : null}
           </section>
           <AccountClient strings={s} />
           <SectionList sections={content.sections ?? []} />

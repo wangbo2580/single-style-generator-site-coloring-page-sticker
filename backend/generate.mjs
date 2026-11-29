@@ -1,6 +1,8 @@
 // POST /api/generate — the metered cloud generation. Signed-in buyers only;
 // anonymous and free accounts have a zero allowance. The prompt is screened
 // with the payment provider's moderation API before it reaches the model.
+// The OPENAI key is checked before the session: without it the honest answer
+// is openai_not_connected (the launch state), never a sign-in wall.
 
 import { json, readJson, monthKey, rateLimit } from "./http.mjs";
 import { activeOrderForUser, bumpUsage, usageUsed, userForRequest } from "./db.mjs";
@@ -12,13 +14,17 @@ const SIZES = new Set(["1024x1024", "1024x1536", "1536x1024"]);
 
 export async function handleGenerate(request, env, db) {
   if (request.method !== "POST") return json(request, 405, { error: "method_not_allowed" });
+  // The image model decides whether cloud drawing exists at all. The key is
+  // checked before the session so a visitor at the free-first launch sees the
+  // honest "not connected" card instead of a sign-in wall for a sign-in that
+  // does not exist yet.
+  if (!env.OPENAI_API_KEY) return json(request, 503, { error: "openai_not_connected" });
   const user = await userForRequest(db, request);
   if (!user) return json(request, 401, { error: "sign_in_required" });
   const body = await readJson(request);
   const description = typeof body?.description === "string" ? body.description.trim().slice(0, 500) : "";
   if (!description) return json(request, 400, { error: "invalid_request", detail: "description_required" });
   const size = SIZES.has(body?.size) ? body.size : "1024x1024";
-  if (!env.OPENAI_API_KEY) return json(request, 503, { error: "openai_not_connected" });
 
   const order = await activeOrderForUser(db, user.user_id);
   const tier = order ? tierOfPlanId(order.plan_id) : "free";

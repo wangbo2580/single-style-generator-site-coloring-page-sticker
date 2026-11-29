@@ -17,7 +17,7 @@ _(none yet)_
 _(none yet)_
 
 ## Open issues
-_(none yet)_
+- 2026-11-29 · Free-first launch (owner keys not added): no sign-in/checkout controls anywhere; pricing CTAs are an aria-disabled "Coming soon" button; /account/ shows a coming-soon card; the text tool's worker answers openai_not_conne — why: Build check free_first_entry_points blocks any data-shipsite-google-login / data-shipsite-checkout control until GOOGLE_CLIENT_ID/SECRET, OPENAI_API_KEY and PAYMENT_API_KEY are added; the paid/auth code paths stay in ChromeClient, AccountClient, PricingPlans a (from run_a61ea7bd-e87)
 
 ## Lessons
 - 2026-11-28 · check_design 的 changes 参数绝不能把未改动字段传 null（会清空契约）；只传真正改动的顶层字段。 — why: turn 1 曾因此把整份契约清成 4 字符，靠重发全文才恢复。 (from run_24122d5c-eb2-design)

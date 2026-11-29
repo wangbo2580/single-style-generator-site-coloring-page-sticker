@@ -44,7 +44,7 @@ export function LegalDoc({
           <article className="legal">
           <section className="section legal-hero">
             <h1>{content.h1}</h1>
-            <p className="hero-lede">{content.heroText}</p>
+            <p className="hero-lede">{renderInline(content.heroText, "legal-lede")}</p>
             {updated ? (
               <p className="legal-meta">
                 {s.legal.updatedLine}{" "}

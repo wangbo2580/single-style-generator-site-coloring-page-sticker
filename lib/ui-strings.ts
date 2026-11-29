@@ -144,6 +144,8 @@ export type UiStrings = {
     refundLink: string;
     checkedLine: string;
     comparedLine: string;
+    comingSoon: string;
+    soonNote: string;
   };
   account: {
     title: string;
@@ -167,6 +169,10 @@ export type UiStrings = {
     cancelNote: string;
     retry: string;
     renewsOn: string;
+    comingSoonLead: string;
+    comingSoonBody: string;
+    pricingLink: string;
+    photoLink: string;
   };
   contact: {
     sending: string;
@@ -346,9 +352,17 @@ const en: UiStrings = {
     refundLink: "Refund and cancellation policy",
     checkedLine: "Prices as listed on ",
     comparedLine: "Comparison as listed on ",
+    comingSoon: "Coming soon",
+    soonNote:
+      "Plans are not on sale yet — nothing can be bought today. The photo converter is free and runs entirely on your device.",
   },
   account: {
     title: "Account",
+    comingSoonLead: "Nothing to manage yet",
+    comingSoonBody:
+      "Accounts arrive with the paid plans, and the plans are not on sale yet. The free tools need no account — photo conversions run entirely on your device, and nothing about your photos is stored.",
+    pricingLink: "See the plans",
+    photoLink: "Use the free photo tool",
     signedOutLead: "Sign in to see your plan, your page count this month, and billing.",
     signInCta: "Sign in with Google",
     signInNote: "Sign-in runs through Google. Only your email and Google ID are kept, so your plan and page count can follow you.",

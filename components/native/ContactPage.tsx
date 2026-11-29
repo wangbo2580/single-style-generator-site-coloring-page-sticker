@@ -1,6 +1,6 @@
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { uiStringsFor } from "@/lib/ui-strings";
-import { SectionList } from "./PageBody";
+import { SectionList, renderInline } from "./PageBody";
 import type { SectionLike } from "./PageBody";
 import { ContactForm } from "./ContactForm";
 import type { PageContent } from "@/lib/content";
@@ -28,7 +28,7 @@ export function ContactPage({
         <div className="container">
           <section className="section contact-hero">
             <h1>{content.h1}</h1>
-            <p className="hero-lede">{content.heroText}</p>
+            <p className="hero-lede">{renderInline(content.heroText, "contact-lede")}</p>
           </section>
           <div className="contact-info-row">
             <div className="outline-card contact-info-card">

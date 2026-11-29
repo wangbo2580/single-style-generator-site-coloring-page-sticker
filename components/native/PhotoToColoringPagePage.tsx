@@ -1,6 +1,6 @@
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { uiStringsFor } from "@/lib/ui-strings";
-import { SectionList } from "./PageBody";
+import { SectionList, renderInline } from "./PageBody";
 import type { SectionLike } from "./PageBody";
 import { PhotoToLineArtTool } from "./PhotoToLineArtTool";
 import type { PageContent } from "@/lib/content";
@@ -28,7 +28,7 @@ export function PhotoToColoringPagePage({
         <link rel="preload" as="script" href="/runtime/opencvjs/opencv.js" />
         <section className="hero hero-photo">
           <h1>{content.h1}</h1>
-          <p className="lede">{content.heroText}</p>
+          <p className="lede">{renderInline(content.heroText, "photo-lede")}</p>
           <div className="tool-full">
             <PhotoToLineArtTool strings={s} />
           </div>
@@ -38,10 +38,10 @@ export function PhotoToColoringPagePage({
             <h2 id="photo-faq-title">{s.home.faqTitle}</h2>
             <div className="photo-faq-row">
               <dl className="faq-list faq-single">
-                {content.faq.map((f) => (
+                {content.faq.map((f, i) => (
                   <div key={f.question} className="faq-item">
                     <dt>{f.question}</dt>
-                    <dd>{f.answer}</dd>
+                    <dd>{renderInline(f.answer, `photo-faq-${i}`)}</dd>
                   </div>
                 ))}
               </dl>

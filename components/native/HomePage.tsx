@@ -143,7 +143,7 @@ export function HomePage({
       <main id="main" className="home-main container">
         <section className="hero">
           <h1>{content.h1}</h1>
-          <p className="lede">{content.heroText}</p>
+          <p className="lede">{renderInline(content.heroText, "home-lede")}</p>
           <div className="hero-grid">
             <div className="tool-col">
               <TextToColoringTool strings={s} />

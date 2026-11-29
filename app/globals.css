@@ -144,7 +144,7 @@
 .usage-track{height:12px;background:var(--surface);border:2px solid var(--text);border-radius:999px;overflow:hidden;margin-top:12px}
 .usage-fill{height:100%;background:var(--accent);border-radius:999px;transition:width .4s ease}
 @media (prefers-reduced-motion:reduce){.usage-fill{transition:none}}
-.account-card{max-width:640px;margin:0 auto;display:grid;gap:12px}
+.account-card{max-width:640px;margin:0;display:grid;gap:12px}
 .account-lead{font-size:17px;line-height:1.55;margin:0}
 .contact-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:24px;align-items:start;margin-top:8px}
 .contact-card{display:grid;gap:14px;padding:22px}

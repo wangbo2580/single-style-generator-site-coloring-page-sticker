@@ -245,28 +245,14 @@ export function TextToColoringTool({ strings: s }: { strings: UiStrings }) {
           <p>{errorBody[error].body}</p>
           <div className="error-actions">
             {error === "auth" ? (
-              <>
-                <a
-                  className="btn-secondary"
-                  href={`/api/auth/google/start?return_to=${encodeURIComponent("/")}`}
-                  data-shipsite-google-login
-                >
-                  {t.signInCta}
-                </a>
-                <a className="quiet-link" href="/pricing/">
-                  {t.seePlans}
-                </a>
-              </>
+              <a className="quiet-link" href="/pricing/">
+                {t.seePlans}
+              </a>
             ) : null}
             {error === "quota" ? (
-              <>
-                <a className="btn-primary" href="/api/pay/checkout?plan=starter" data-shipsite-checkout data-product="starter">
-                  {t.upgradeCta}
-                </a>
-                <a className="quiet-link" href="/pricing/">
-                  {t.getMore}
-                </a>
-              </>
+              <a className="quiet-link" href="/pricing/">
+                {t.getMore}
+              </a>
             ) : null}
             {error === "key" ? (
               <a className="quiet-link" href="/photo-to-coloring-page/">

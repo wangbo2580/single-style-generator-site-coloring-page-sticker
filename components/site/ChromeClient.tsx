@@ -1,8 +1,9 @@
 "use client";
 
-// The site chrome's interactive parts: the phone menu, the auth actions
-// (sign-in control with data-shipsite-google-login, sign-out) and the
-// page-view tracker. Everything is the site's own code.
+// The site chrome's interactive parts: the phone menu, the account link and
+// the page-view tracker. Everything is the site's own code. Sign-in returns
+// with the paid plans; at the free-first launch there is nothing to sign in
+// for, so the chrome carries no sign-in control.
 
 import { useEffect, useRef, useState } from "react";
 import type { SiteConfig } from "@/lib/site-config";
@@ -16,22 +17,8 @@ type ChromeActionsProps = {
 
 export function ChromeActions({ config, path }: ChromeActionsProps) {
   const [menuOpen, setMenuOpen] = useState(false);
-  const [auth, setAuth] = useState<"unknown" | "out" | "in">("unknown");
   const strings = uiStringsFor(config.language);
   const menuRef = useRef<HTMLDivElement | null>(null);
-
-  useEffect(() => {
-    let alive = true;
-    fetch("/api/auth/me", { headers: { accept: "application/json" } })
-      .then((r) => (r.ok ? r.json() : { signed_in: false }))
-      .then((d) => {
-        if (alive) setAuth(d?.signed_in ? "in" : "out");
-      })
-      .catch(() => {});
-    return () => {
-      alive = false;
-    };
-  }, []);
 
   useEffect(() => {
     if (!menuOpen) return;
@@ -42,17 +29,7 @@ export function ChromeActions({ config, path }: ChromeActionsProps) {
     return () => document.removeEventListener("click", close);
   }, [menuOpen]);
 
-  const signOut = async () => {
-    try {
-      await fetch("/api/auth/logout", { method: "POST" });
-    } catch {
-      // the cookie clear is what matters; go home either way
-    }
-    window.location.href = "/";
-  };
-
   const navLinks = config.nav ?? [];
-  const returnTo = encodeURIComponent(path || "/");
 
   return (
     <div className="header-actions" ref={menuRef}>
@@ -68,35 +45,19 @@ export function ChromeActions({ config, path }: ChromeActionsProps) {
       <div id="site-menu" className={menuOpen ? "menu-panel is-open" : "menu-panel"}>
         <nav aria-label={strings.chrome.mainNav} className="menu-nav">
           {navLinks.map((item) => (
-            <a key={item.href} href={item.href} aria-current={item.href === path ? "page" : undefined}>
+            <a
+              key={item.href}
+              href={item.href}
+              aria-current={item.href.replace(/\/+$/, "") === path ? "page" : undefined}
+            >
               {item.label}
             </a>
           ))}
         </nav>
         <div className="menu-actions">
-          {auth === "in" ? (
-            <>
-              <a className="btn-outline" href="/account/">
-                {strings.chrome.account}
-              </a>
-              <button type="button" className="quiet-link" onClick={() => void signOut()}>
-                {strings.chrome.signOut}
-              </button>
-            </>
-          ) : (
-            <>
-              <a className="btn-outline" href="/account/">
-                {strings.chrome.account}
-              </a>
-              <a
-                className="quiet-link google-login"
-                href={`/api/auth/google/start?return_to=${returnTo}`}
-                data-shipsite-google-login
-              >
-                {strings.chrome.signIn}
-              </a>
-            </>
-          )}
+          <a className="btn-outline" href="/account/">
+            {strings.chrome.account}
+          </a>
         </div>
       </div>
     </div>

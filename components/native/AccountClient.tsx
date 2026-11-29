@@ -3,8 +3,10 @@
 import { useCallback, useEffect, useState } from "react";
 import type { UiStrings } from "@/lib/ui-strings";
 
-// The account view: signed out it asks for sign-in; signed in it shows the
-// plan, this month's usage and the management links, from /api/auth/me.
+// The account view. At the free-first launch nothing is signed in and nothing
+// is for sale, so the signed-out and error states both show the honest
+// coming-soon card; the signed-in view keeps the plan, usage and management
+// readouts for when the paid plans go on sale.
 
 type Me = {
   signed_in: boolean;
@@ -18,8 +20,6 @@ function formatDate(ms?: number): string {
   if (!ms) return "";
   return new Date(ms).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
 }
-
-const SIGN_IN_HREF = `/api/auth/google/start?return_to=${encodeURIComponent("/account/")}`;
 
 export function AccountClient({ strings: s }: { strings: UiStrings }) {
   const [state, setState] = useState<"loading" | "out" | "in" | "error">("loading");
@@ -84,35 +84,19 @@ export function AccountClient({ strings: s }: { strings: UiStrings }) {
       </div>
     );
   }
-  if (state === "error") {
+  if (state === "out" || state === "error") {
     return (
-      <div className="outline-card account-card">
-        <p className="aside-note">{s.account.errorGeneric}</p>
+      <div className="outline-card account-card" data-state="free-first">
+        <p className="account-lead">{s.account.comingSoonLead}</p>
+        <p>{s.account.comingSoonBody}</p>
         <div className="tool-actions">
-          <button
-            className="btn-outline"
-            type="button"
-            onClick={() => {
-              setState("loading");
-              void load();
-            }}
-          >
-            {s.account.retry}
-          </button>
-        </div>
-      </div>
-    );
-  }
-  if (state === "out") {
-    return (
-      <div className="outline-card account-card">
-        <p className="account-lead">{s.account.signedOutLead}</p>
-        <div className="tool-actions">
-          <a className="btn-primary" data-shipsite-google-login href={SIGN_IN_HREF}>
-            {s.account.signInCta}
+          <a className="btn-outline" href="/pricing/">
+            {s.account.pricingLink}
+          </a>
+          <a className="btn-outline" href="/photo-to-coloring-page/">
+            {s.account.photoLink}
           </a>
         </div>
-        <p className="aside-note">{s.account.signInNote}</p>
       </div>
     );
   }
