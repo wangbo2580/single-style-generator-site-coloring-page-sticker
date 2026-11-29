@@ -5,6 +5,7 @@
 // site launches free-first), so their calls to action keep the button's shape
 // and say Coming soon instead of carrying a checkout link.
 import { useState } from "react";
+import { RichText } from "./Section";
 import { uiStringsFor } from "../../lib/ui-strings";
 
 export type PlanCard = {
@@ -63,7 +64,7 @@ export default function BillingPlans({ plans, lang }: { plans: PlanCard[]; lang?
           <article key={plan.id} className={`plan-card${plan.flag === "Most popular" ? " is-featured" : ""}`}>
             {plan.flag ? <p className="plan-flag">{plan.flag}</p> : null}
             <h2 className="plan-name">{plan.name}</h2>
-            {plan.blurb ? <p className="plan-for">{plan.blurb}</p> : null}
+            {plan.blurb ? <p className="plan-for"><RichText text={plan.blurb} /></p> : null}
             <p className="price-row">
               <span className="price-big">{plan.priceLine}</span>
               <span className="price-unit">{plan.priceNote}</span>

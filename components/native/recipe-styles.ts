@@ -54,7 +54,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .crumbs a{color:var(--muted)}
 /* -------------------------------------------------------------------- tool */
 .tool-row{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px;align-items:start;padding-block:22px 44px}
-.tool-col{max-width:860px;margin-inline:auto;width:100%;padding-block:12px 44px}
+.tool-col{max-width:860px;width:100%;padding-block:12px 44px}
 .tool-follow{margin-top:14px;font-size:15.5px;color:var(--muted);max-width:72ch}
 .tool-quietlinks{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px 30px}
 .tool-card{position:relative;background:var(--surface);border:var(--ink);border-radius:var(--radius-card);padding:26px}
@@ -168,7 +168,7 @@ table.sheet-table tbody th{font-weight:700}
 table.sheet-table td a{color:var(--secondary)}
 /* --------------------------------------------------------------------- faq */
 .faq{margin:14px 0 0;padding:0;list-style:none}
-.faq-col{max-width:72ch;margin-inline:auto}
+.faq-col{max-width:800px}
 .faq details{background:var(--surface);border:var(--ink);border-radius:var(--radius-control);margin-bottom:12px}
 .faq summary{cursor:pointer;list-style:none;padding:14px 18px;font-weight:700;min-height:44px;display:flex;align-items:center;gap:10px}
 .faq summary::-webkit-details-marker{display:none}
@@ -187,7 +187,7 @@ table.sheet-table td a{color:var(--secondary)}
 .plans-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch;margin-top:26px}
 .plan-card{background:var(--surface);border:var(--ink);border-radius:var(--radius-card);padding:24px;display:flex;flex-direction:column;gap:0;position:relative}
 .plan-card.recommended{background:#fff;box-shadow:0 0 0 3px var(--accent)}
-.plan-flag{position:absolute;top:-14px;left:24px;background:var(--accent);color:#fff;font-weight:700;font-size:14px;padding:3px 12px;border-radius:6px}
+.plan-flag{width:max-content;margin:0 0 12px;background:var(--accent);color:#fff;font-weight:700;font-size:14px;padding:3px 12px;border-radius:6px}
 .plan-name{font-family:'Baloo 2',sans-serif;font-weight:700;font-size:21px}
 .plan-for{color:var(--muted);font-size:15.5px;margin-top:2px}
 .price-row{display:flex;align-items:baseline;gap:10px;margin-top:16px;flex-wrap:wrap}

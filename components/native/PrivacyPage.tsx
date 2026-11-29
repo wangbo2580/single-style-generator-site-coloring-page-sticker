@@ -13,7 +13,7 @@ export default function PrivacyPage({ route, content, config }: NativeRouteProps
       <main id="main">
         <section className="page-head container">
           <h1>{content.h1}</h1>
-          {content.heroText ? <p className="lede">{content.heroText}</p> : null}
+          {content.heroText ? <p className="lede"><RichText text={content.heroText} /></p> : null}
         </section>
 
         <article className="legal-grid container">

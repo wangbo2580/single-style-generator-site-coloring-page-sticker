@@ -5,7 +5,7 @@
 // rest sits under the tool in the same column.
 import type { NativeRouteProps } from "./registry";
 import { SiteFooter, SiteHeader } from "../site/SiteChrome";
-import { FaqList, Section, splitLead } from "./Section";
+import { FaqList, RichText, Section, splitLead } from "./Section";
 import PhotoColoringTool from "./PhotoColoringTool";
 import { uiStringsFor } from "../../lib/ui-strings";
 
@@ -18,13 +18,13 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
       <main id="main">
         <section className="hero container">
           <h1>{content.h1}</h1>
-          <p className="lede">{lead}</p>
+          <p className="lede"><RichText text={lead} /></p>
         </section>
 
         <div className="tool-row container">
           <div>
             <PhotoColoringTool s={s} />
-            {follow ? <p className="tool-follow">{follow}</p> : null}
+            {follow ? <p className="tool-follow"><RichText text={follow} /></p> : null}
             <p className="tool-quietlinks">
               {content.ctas?.map((cta) => (
                 <a key={cta.href} className="quiet-link" href={cta.href}>

@@ -3,7 +3,7 @@
 // limits — then the approved sections.
 import type { NativeRouteProps } from "./registry";
 import { SiteFooter, SiteHeader } from "../site/SiteChrome";
-import { Section } from "./Section";
+import { RichText, Section } from "./Section";
 import ContactForm from "./ContactForm";
 import { uiStringsFor } from "../../lib/ui-strings";
 
@@ -15,7 +15,7 @@ export default function ContactPage({ route, content, config }: NativeRouteProps
       <main id="main">
         <section className="page-head container">
           <h1>{content.h1}</h1>
-          {content.heroText ? <p className="lede">{content.heroText}</p> : null}
+          {content.heroText ? <p className="lede"><RichText text={content.heroText} /></p> : null}
         </section>
 
         <div className="contact-grid container">

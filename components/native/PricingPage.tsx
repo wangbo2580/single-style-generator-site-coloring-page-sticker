@@ -7,7 +7,7 @@
 // renders once, on the card.
 import type { NativeRouteProps } from "./registry";
 import { SiteFooter, SiteHeader } from "../site/SiteChrome";
-import { Section, FaqList } from "./Section";
+import { Section, FaqList, RichText } from "./Section";
 import BillingPlans, { type PlanCard } from "./BillingPlans";
 import { uiStringsFor } from "../../lib/ui-strings";
 
@@ -113,7 +113,7 @@ export default function PricingPage({ route, content, config }: NativeRouteProps
       <main id="main">
         <section className="page-head container">
           <h1>{content.h1}</h1>
-          {content.heroText ? <p className="lede">{content.heroText}</p> : null}
+          {content.heroText ? <p className="lede"><RichText text={content.heroText} /></p> : null}
         </section>
 
         <section id="plans" className="section">

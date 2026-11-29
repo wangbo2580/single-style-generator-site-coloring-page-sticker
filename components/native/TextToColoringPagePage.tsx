@@ -3,7 +3,7 @@
 // and the sections carry the prompt guidance and the free-vs-paid table.
 import type { NativeRouteProps } from "./registry";
 import { SiteFooter, SiteHeader } from "../site/SiteChrome";
-import { FaqList, Section, splitLead } from "./Section";
+import { FaqList, RichText, Section, splitLead } from "./Section";
 import TextTool from "./TextTool";
 import { uiStringsFor } from "../../lib/ui-strings";
 
@@ -16,12 +16,12 @@ export default function TextToColoringPagePage({ route, content, config }: Nativ
       <main id="main">
         <section className="page-head container">
           <h1>{content.h1}</h1>
-          <p className="lede">{lead}</p>
+          <p className="lede"><RichText text={lead} /></p>
         </section>
 
         <div className="tool-col container">
           <TextTool s={s} />
-          {follow ? <p className="tool-follow">{follow}</p> : null}
+          {follow ? <p className="tool-follow"><RichText text={follow} /></p> : null}
         </div>
 
         <article>
