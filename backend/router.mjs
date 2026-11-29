@@ -16,7 +16,7 @@ export async function handleApiRequest(request, env) {
   const url = new URL(request.url);
   const path = url.pathname.replace(/\/+$/, "") || "/api";
   switch (path) {
-    case "/api/generate":
+    case "/api/generate/text":
       return handleGenerate(request, env, db);
     case "/api/pay/plan":
       return handlePlan(request, env, db);

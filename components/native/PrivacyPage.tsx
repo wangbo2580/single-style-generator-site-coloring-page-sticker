@@ -9,7 +9,7 @@ export default function PrivacyPage({ route, content, config }: NativeRouteProps
   const sections = content.sections ?? [];
   return (
     <>
-      <SiteHeader config={config} path={route.path} />
+      <SiteHeader config={config} currentPath={route.path} />
       <main id="main">
         <section className="page-head container">
           <h1>{content.h1}</h1>

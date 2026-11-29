@@ -76,7 +76,7 @@ export const capabilityContracts: CapabilityContract[] = [
         "draw"
       ],
       "sourceInput": "description",
-      "endpoint": "/api/generate"
+      "endpoint": "/api/generate/text"
     },
     "execution": "server",
     "privacy": "upload-ephemeral",

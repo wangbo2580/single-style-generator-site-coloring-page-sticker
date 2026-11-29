@@ -1,6 +1,11 @@
+"use client";
+
 // The site's shared chrome: the header and the footer every page renders.
 // Words come from lib/site-config.json (nav, navGroups, footerGroups,
 // footerNote, brandLogo); never inline literals for what the config carries.
+// The header is a client component so aria-current follows the real pathname
+// (usePathname); a page may still pass currentPath to pin it.
+import { usePathname } from "next/navigation";
 import type { SiteConfig } from "../../lib/site-config";
 
 function normPath(href: string): string {
@@ -25,8 +30,9 @@ function navLinks(config: SiteConfig): { label: string; href: string }[] {
   return links;
 }
 
-export function SiteHeader({ config, path }: { config: SiteConfig; path: string }) {
-  const current = normPath(path);
+export function SiteHeader({ config, currentPath }: { config: SiteConfig; currentPath?: string }) {
+  const pathname = usePathname();
+  const current = normPath(currentPath ?? pathname ?? "/");
   const links = navLinks(config);
   const cta = (config.nav ?? []).find((link) => normPath(link.href) === "/pricing/");
   const menuLinks = links.filter((link) => normPath(link.href) !== normPath(cta?.href ?? "/none"));

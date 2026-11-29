@@ -25,7 +25,7 @@ const en = {
   photo: {
     paperTab: "Free · runs on your device",
     choose: "Choose photo",
-    dropHint: "or drop a photo here · JPG, PNG, WebP · stays on your device",
+    dropHint: "or drop a photo here · JPG, PNG, WebP",
     lineStyleLabel: "Line style",
     convertReady: "Convert my photo",
     convertNotReady: "Choose a photo first",
@@ -45,7 +45,7 @@ const en = {
     errDecode: "The photo couldn't be read. Try a different image.",
   },
   text: {
-    paperTab: "Cloud drawn · comes with the paid plans",
+    paperTab: "Drawn in the cloud · paid plans",
     label: "Describe your coloring page",
     startReady: "Generate my coloring page",
     startNotReady: "Write a description first",

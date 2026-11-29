@@ -394,6 +394,7 @@ export default function PhotoColoringTool({ s, privacy, options }: Props) {
           type="button"
           className="btn-primary"
           data-primary
+          data-jtbd-action
           aria-disabled={notReady ? "true" : undefined}
           onClick={onPrimary}
         >

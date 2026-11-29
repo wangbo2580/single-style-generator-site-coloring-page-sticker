@@ -11,7 +11,7 @@ export default function ContactPage({ route, content, config }: NativeRouteProps
   const s = uiStringsFor(config.language);
   return (
     <>
-      <SiteHeader config={config} path={route.path} />
+      <SiteHeader config={config} currentPath={route.path} />
       <main id="main">
         <section className="page-head container">
           <h1>{content.h1}</h1>

@@ -2,9 +2,10 @@
 
 // Text to Coloring Page — describes a scene, the server draws the page.
 //
-// The description is sent to this site's own Worker (/api/generate), which
-// draws the page with the cloud model when it is connected. Until the owner
-// adds the model key the Worker answers 503 openai_not_connected and this
+// The description is sent to this site's own Worker (/api/generate/text),
+// which draws the page with the cloud model when it is connected. Until the
+// owner adds the Replicate key the Worker answers 503 replicate_not_connected
+// and this
 // tool shows its honest not-connected state (with the free photo converter
 // pointed at), never a fake result.
 //
@@ -102,25 +103,25 @@ export default function TextTool({ s, placeholder, privacy }: Props) {
     stopTimer();
     timerRef.current = setInterval(() => setElapsed((value) => value + 1), 1000);
     try {
-      const response = await fetch("/api/generate", {
+      const response = await fetch("/api/generate/text", {
         method: "POST",
         headers: { "content-type": "application/json" },
-        body: JSON.stringify({ description: text, size: "1024x1024" }),
+        body: JSON.stringify({ description: text, size: "portrait" }),
       });
       const payload = (await response.json().catch(() => null)) as
-        | { error?: string; image_png_base64?: string; remaining?: number }
+        | { error?: string; image_png_base64?: string; pages_remaining?: number; tier?: string }
         | null;
       stopTimer();
       if (response.ok && payload?.image_png_base64) {
-        await drawResult(payload.image_png_base64, typeof payload.remaining === "number" ? payload.remaining : null);
+        await drawResult(payload.image_png_base64, typeof payload.pages_remaining === "number" ? payload.pages_remaining : null);
         return;
       }
       const code = payload?.error ?? "";
-      if (response.status === 503 && code === "openai_not_connected") {
+      if (response.status === 503 && code === "replicate_not_connected") {
         setNotice({ kind: "not-connected" });
-      } else if (response.status === 401) {
+      } else if (response.status === 401 || code === "upgrade_required") {
         setNotice({ kind: "plan-soon" });
-      } else if (response.status === 402 || code === "quota_exhausted") {
+      } else if (code === "quota_exhausted") {
         setNotice({ kind: "quota" });
       } else if (response.status === 400 && code === "moderation_blocked") {
         setNotice({ kind: "error", message: s.text.errModeration });
@@ -189,6 +190,7 @@ export default function TextTool({ s, placeholder, privacy }: Props) {
           type="button"
           className="btn-primary"
           data-primary
+          data-jtbd-action
           aria-disabled={notReady ? "true" : undefined}
           onClick={onPrimary}
         >

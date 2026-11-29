@@ -14,7 +14,7 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
   const [lead, follow] = splitLead(content.heroText ?? "");
   return (
     <>
-      <SiteHeader config={config} path={route.path} />
+      <SiteHeader config={config} currentPath={route.path} />
       <main id="main">
         <section className="hero container">
           <h1>{content.h1}</h1>
@@ -23,17 +23,15 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
 
         <div className="tool-row container">
           <div>
-            <PhotoColoringTool
-              s={s}
-              privacy={
-                <>
-                  Photos never leave your device — conversion runs in your browser, so nothing is
-                  uploaded. Cloud-drawn text pages are part of the paid plans.{" "}
-                  <a href="/pricing/">See what the plans include</a>.
-                </>
-              }
-            />
+            <PhotoColoringTool s={s} />
             {follow ? <p className="tool-follow">{follow}</p> : null}
+            <p className="tool-quietlinks">
+              {content.ctas?.map((cta) => (
+                <a key={cta.href} className="quiet-link" href={cta.href}>
+                  {cta.label}
+                </a>
+              ))}
+            </p>
           </div>
           <aside className="aside-card">
             <h2>What you get</h2>
@@ -43,18 +41,9 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
                 mess
               </li>
               <li>
-                <strong>Print-ready files</strong> — A4 PNG and PDF at 300 DPI, or print straight
-                away
-              </li>
-              <li>
-                <strong>Nothing uploaded</strong> — the conversion runs entirely on your device
+                <strong>Print-ready files</strong> — A4 PNG and PDF at 300 DPI
               </li>
             </ul>
-            {content.ctas?.map((cta) => (
-              <a key={cta.href} className="alt-link" href={cta.href}>
-                {cta.label}
-              </a>
-            ))}
           </aside>
         </div>
 

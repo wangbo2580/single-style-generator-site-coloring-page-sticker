@@ -91,17 +91,17 @@ export async function pendingOrderForUserPlan(db, userId, planId) {
 
 export async function usageUsed(db, userId, period = monthKey()) {
   const row = await db
-    .prepare("SELECT ai_generations_used FROM usage_counts WHERE user_id = ? AND period = ?")
+    .prepare("SELECT pages_used FROM generation_usage WHERE account_id = ? AND period = ?")
     .bind(userId, period)
     .first();
-  return row?.ai_generations_used ?? 0;
+  return row?.pages_used ?? 0;
 }
 
 export async function bumpUsage(db, userId, period = monthKey()) {
   await db
     .prepare(
-      "INSERT INTO usage_counts (user_id, period, ai_generations_used) VALUES (?, ?, 1) ON CONFLICT (user_id, period) DO UPDATE SET ai_generations_used = ai_generations_used + 1",
+      "INSERT INTO generation_usage (account_id, period, pages_used, last_generated_at) VALUES (?, ?, 1, ?) ON CONFLICT (account_id, period) DO UPDATE SET pages_used = pages_used + 1, last_generated_at = excluded.last_generated_at",
     )
-    .bind(userId, period)
+    .bind(userId, period, new Date().toISOString())
     .run();
 }

@@ -13,7 +13,7 @@ export default function PhotoToColoringPagePage({ route, content, config }: Nati
   const [lead, follow] = splitLead(content.heroText ?? "");
   return (
     <>
-      <SiteHeader config={config} path={route.path} />
+      <SiteHeader config={config} currentPath={route.path} />
       <main id="main">
         <section className="page-head container">
           <h1>{content.h1}</h1>
