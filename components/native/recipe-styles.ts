@@ -125,7 +125,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .aside-card ul{list-style:none;margin:0;padding:0}
 .aside-card li{margin-bottom:10px;font-size:16px}
 .aside-card li strong{display:block}
-.alt-link,.quiet-link{display:inline-block;color:var(--text);text-decoration:underline;text-underline-offset:3px;font-weight:600;min-height:24px}
+.alt-link,.quiet-link{display:inline-block;color:var(--text);text-decoration:underline;text-underline-offset:3px;font-weight:600;min-height:24px;cursor:pointer}
 .alt-link:hover,.quiet-link:hover{color:var(--accent)}
 /* ----------------------------------------------------------------- sections */
 .section{padding-block:48px}

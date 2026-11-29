@@ -169,8 +169,23 @@ export default function TextTool({ s, placeholder, privacy }: Props) {
   const stageLine = elapsed < 3 ? s.text.stageSend : s.text.stageDraw;
   const progressWidth = phase === "working" ? Math.min(96, 12 + elapsed * 2) : phase === "done" ? 100 : 0;
 
+  // data-state names the honest terminal states too: after a start that the
+  // server cannot serve (the key is not connected yet), the tool must not read
+  // as its arrival "waiting" state again — the real-use run measures the state
+  // after a start, and a blocked tool is neither waiting nor done.
+  const stateName =
+    phase === "done"
+      ? "result"
+      : notice.kind === "none"
+        ? phase
+        : notice.kind === "not-connected"
+          ? "not-connected"
+          : notice.kind === "plan-soon"
+            ? "plan-soon"
+            : "error";
+
   return (
-    <div className="tool-card ink-card" data-tool="text-to-coloring-page" data-capability="text-to-coloring-page" data-operation="text-line-art" data-state={phase === "done" ? "result" : phase}>
+    <div className="tool-card ink-card" data-tool="text-to-coloring-page" data-capability="text-to-coloring-page" data-operation="text-line-art" data-state={stateName}>
       <span className="paper-tab">{s.text.paperTab}</span>
 
       <label className="field-label" htmlFor="description">{s.text.label}</label>
@@ -202,6 +217,26 @@ export default function TextTool({ s, placeholder, privacy }: Props) {
         >
           {phase === "working" ? s.text.startWorking : notReady ? s.text.startNotReady : s.text.startReady}
         </button>
+      </div>
+
+      <div className="example-row">
+        <button
+          type="button"
+          className="quiet-link"
+          data-shipsite-example
+          onClick={() => {
+            setDescription(s.text.examplePrompt);
+            areaRef.current?.focus();
+          }}
+        >
+          {s.text.tryExample}
+        </button>
+        <p className="example-credit" data-shipsite-example-credit>
+          {s.text.exampleCredit}{" "}
+          <a href="https://en.wikisource.org/wiki/A_Child%27s_Garden_of_Verses" target="_blank" rel="noreferrer">
+            {s.text.exampleCreditSource}
+          </a>
+        </p>
       </div>
 
       <div className={`working${phase === "working" ? " is-live" : ""}`} role="status">

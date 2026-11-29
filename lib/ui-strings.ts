@@ -50,6 +50,11 @@ const en = {
   text: {
     paperTab: "Drawn in the cloud · paid plans",
     label: "Describe your coloring page",
+    tryExample: "Try a sample prompt",
+    examplePrompt:
+      "A child on a big swing up in the air over a garden wall, a tall tree and flowers below, thick black outlines, one whole page scene",
+    exampleCredit: "Sample prompt: “The Swing” from A Child’s Garden of Verses by Robert Louis Stevenson,",
+    exampleCreditSource: "Wikisource (public domain)",
     startReady: "Generate my coloring page",
     startNotReady: "Write a description first",
     startWorking: "Drawing…",

@@ -420,7 +420,7 @@ export default function PhotoColoringTool({ s, privacy, options }: Props) {
         </button>
       </div>
 
-      {photoUrl ? null : (
+      {(
         <div className="example-row">
           <button
             type="button"
@@ -488,6 +488,18 @@ export default function PhotoColoringTool({ s, privacy, options }: Props) {
                 aria-label={s.sheet.compareAria}
                 aria-valuetext={`${compare}% line art`}
                 onChange={(event) => setCompare(Number(event.target.value))}
+                onPointerDown={(event) => event.currentTarget.focus()}
+                onKeyDown={(event) => {
+                  const step =
+                    event.key === "ArrowRight" || event.key === "ArrowUp"
+                      ? 5
+                      : event.key === "ArrowLeft" || event.key === "ArrowDown"
+                        ? -5
+                        : 0;
+                  if (step === 0) return;
+                  event.preventDefault();
+                  setCompare((value) => Math.min(100, Math.max(0, value + step)));
+                }}
               />
               <output>{compare >= 100 ? s.sheet.compareAfter : `${compare}%`}</output>
             </div>

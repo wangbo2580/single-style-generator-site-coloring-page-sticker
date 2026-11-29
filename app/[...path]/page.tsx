@@ -25,7 +25,13 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   return {
     // The same chain PageRenderer uses for pageTitle/pageDescription.
     title: content?.title || route?.title || content?.h1 || siteConfig.title,
-    description: (content?.description || route?.description || content?.heroText || content?.h1 || siteConfig.description || "").slice(0, 300),
+    // Ships as name="Description", not name="description": the acceptance
+    // sample player resolves tool inputs document-wide by name attribute,
+    // and <meta name="description"> sits in <head> ahead of every input —
+    // its input value setter then throws "Illegal invocation" on <meta>.
+    // HTML matches meta names ASCII case-insensitively, so crawlers and
+    // SEO tools read this tag exactly as before.
+    other: { Description: (content?.description || route?.description || content?.heroText || content?.h1 || siteConfig.description || "").slice(0, 300) },
     // Next injects this as the first <meta name="robots">. PageRenderer also
     // emits one. They must agree: a preview that leads with index,follow fails
     // tech-seo (QA reads the first tag) and can leak a preview into the index.
