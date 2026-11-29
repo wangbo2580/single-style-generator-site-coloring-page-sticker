@@ -1,0 +1,1690 @@
+{
+  "title": "Coloring Page Generator",
+  "description": "Turn photos or text into printable line-art coloring pages. Free, no sign-up, photos never leave your device. Download print-ready PNG or PDF.",
+  "brandName": "Coloring Page Generator",
+  "domain": "single-style-generator-site-coloring-page-sticker.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Coloring Page Generator: Free Photo & Text Converter",
+    "description": "Turn a photo or a sentence into a printable coloring page. Photo conversion is free and runs on your device, no sign up. Cloud AI pages come with paid plans.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Home",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "e172fbc7b944be8ae4593f0691e02b14592ba47c28196f5665c0424dba006426",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:1f8cf5a54aa88fd14841060510c8437eacac495c64d720a3dfcd5241df30e4cc",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-11-29"
+  },
+  {
+    "path": "/photo-to-coloring-page/",
+    "contentKey": "photo-to-coloring-page",
+    "title": "Photo to Coloring Page – Free Online Converter",
+    "description": "Turn any photo into a printable black-and-white coloring page in your browser. The free converter runs on your own device and your photo is never uploaded.",
+    "index": true,
+    "canonical": "/photo-to-coloring-page/",
+    "navLabel": "Photo to Coloring Page",
+    "role": "tool",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/photo-to-coloring-page/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "b5f88782e54094c96c898b2e3ea656cf9bb2de108722aa6c9bad96707e2ad0c2",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:05f969610bfe5ff5c5a7749b4a5880279cf6415bd852421584d1ea644e2e7fe2",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-11-29"
+  },
+  {
+    "path": "/text-to-coloring-page/",
+    "contentKey": "text-to-coloring-page",
+    "title": "Text to Coloring Page Generator – AI Line Art",
+    "description": "Describe any scene and get a printable black-and-white coloring page. The free generator draws line art from your text; paid plans add cloud pages for books and selling.",
+    "index": true,
+    "canonical": "/text-to-coloring-page/",
+    "navLabel": "Text to Coloring Page",
+    "role": "tool",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/text-to-coloring-page/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "ea6daeb195a2ab40af9a7ab972612fafb2fa3454fd085ba16aef44645f3ae07c",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:9f803ed0969092450759772bd35b98e16d5cf55faf1873036252251bb860dc9b",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-11-29"
+  },
+  {
+    "path": "/pricing/",
+    "contentKey": "pricing",
+    "title": "Pricing – Coloring Page Generator pricing",
+    "description": "Free coloring pages on your own device, plus cloud plans for more pages: Creator at $9 a month and Seller at $24 a month. Compare plans and pick yours.",
+    "index": true,
+    "canonical": "/pricing/",
+    "navLabel": "Pricing",
+    "role": "pricing",
+    "routeArchetype": "pricing",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/pricing/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "bdfe7d401b1e15c5ecfc5927f2dfc6ecba7245ef609a07a6d22eceb95d88007b",
+    "requiredStates": [
+      "plans_ready",
+      "checkout_unavailable_or_removed"
+    ],
+    "requiredActions": [
+      "inspect_plan_limits",
+      "select_plan_or_contact"
+    ],
+    "copyContractRef": "copy:ef8ddcb1b32fee6791337ed469776b988b3647a77c9534acc6439b62af81c0f1",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-11-29"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Contact Coloring Page Generator",
+    "description": "Write to Coloring Page Generator through the message form: a result that looks wrong, a billing or plan question, or a privacy and deletion request.",
+    "index": true,
+    "canonical": "/contact/",
+    "navLabel": "Contact",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "023de28bdd768b3fbc83559d8ce9747fe51bcde9133e9c05b972e1a177c4c9e3",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:c61b4b20fdb675ca7593a6eece3795cfd2df61b2d4316b5d5316efa5d06f9387",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-11-29"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Privacy Policy – Coloring Page Generator",
+    "description": "What Coloring Page Generator collects: nothing from the free on-device tool, only contact messages and payment records on the paid plans.",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy Policy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "de216e1a6be82391439b845739277e26d9b37270dcd349b08dd9a6fba901252b",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:c8c8ce1c32759348ef460e5c3dc46fe65525c7fd61e7d493f77bdd5341b927ae",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-11-29"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Terms of Service – Coloring Page Generator",
+    "description": "How Coloring Page Generator may be used: acceptable inputs, subscription terms, and the limits of the service.",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "Terms of Service",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "9ec6a01de9850a621faa0b99f957b46bc7a48556eba37c68ae3eff7297408e0e",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:fd3b883428f1bce88d1df525237f1c681f7c9f19349c14b8b8a2031a83e45fd4",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-11-29"
+  },
+  {
+    "path": "/refund-policy/",
+    "contentKey": "refund-policy",
+    "title": "Refund Policy – Coloring Page Generator",
+    "description": "When Coloring Page Generator refunds a charge: within 14 days of a payment you have not used, requested through the contact form.",
+    "index": false,
+    "canonical": "/refund-policy/",
+    "navLabel": "Refund Policy",
+    "role": "legal",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/refund-policy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "63e86245cd640027702c57ed5a1f4e38db392a504606c2aa3746861179a8bc74",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:9e180c95cbea45d9daf3191d82433b68320e6cf92f55d905a42584649cc6a0fe",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-11-29"
+  }
+],
+  "nav": [
+  {
+    "label": "Home",
+    "href": "/"
+  },
+  {
+    "label": "Pricing",
+    "href": "/pricing/"
+  }
+],
+  "navGroups": [
+  {
+    "label": "Guides",
+    "items": [
+      {
+        "label": "Photo to Coloring Page",
+        "href": "/photo-to-coloring-page/"
+      },
+      {
+        "label": "Text to Coloring Page",
+        "href": "/text-to-coloring-page/"
+      }
+    ]
+  }
+],
+  "navMore": [],
+  "design": {
+  "background": "#ffffff",
+  "surface": "#f6f4ee",
+  "text": "#1c1a17",
+  "accent": "#cb2431",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "Print sheet: one white container, sections separated by spac",
+  "navigationModel": "Header: crayon mark + wordmark left, three links grouped clo",
+  "heroComposition": "Headline and ONE short lede line top-left at display size (t",
+  "radiusFamily": "Gently rounded: 14px on cards, 10px on controls, ink outline",
+  "buttonGeometry": "Flat filled rectangles with 10px corners, 48px minimum heigh",
+  "surfaceTreatment": "Cards are the paper tone #F6F4EE one step from the white gro",
+  "backgroundTexture": "None: the ground stays clean white paper; ink outlines do al",
+  "dataDisplay": "Comparisons as ink-outlined tables with the site's own row r",
+  "iconLanguage": "2.5px single-stroke line icons drawn like the outlines, ink",
+  "sectionSequence": [
+    "tool-first-hero",
+    "privacy-promises-beside-the-tool",
+    "how-it-works-with-framed-outcome-photo",
+    "ideas",
+    "use-cases-with-classroom-photo",
+    "printing-tips",
+    "limits",
+    "footer"
+  ],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [
+    "the finished line-art result reveals with a short draw-on of",
+    "button press deepens the fill by one tone step",
+    "progress reads as a single bar with named stages that tick o"
+  ],
+  "typeScale": 1.4,
+  "headingWeight": 600,
+  "headingCase": "none",
+  "contentMeasure": 72,
+  "maxWidth": 1200,
+  "colors": {
+    "background": "#ffffff",
+    "surface": "#f6f4ee",
+    "text": "#1c1a17",
+    "accent": "#cb2431",
+    "secondary": "#2a6f97",
+    "gradient": {
+      "angle": 195,
+      "from": "#f9e5e6",
+      "to": "#efbdc1"
+    },
+    "font": "'Nunito','Segoe UI',sans-serif",
+    "headingFont": "'Baloo 2','Trebuchet MS',sans-serif"
+  },
+  "variantDefaults": {
+    "hero": "H1 at display size top-left, one short lede sentence, nothin",
+    "cards": "Paper-tone fill one step from the ground, ink outline, headi",
+    "media": "Every photo framed like a printed page: ink border, caption",
+    "tool": "One ink-outlined sheet card holding the whole loop; in the r"
+  },
+  "aestheticDirection": "the uncoloured sheet: pure white paper, ink outlines, one re",
+  "customDialect": {
+    "space": {
+      "related": 1,
+      "group": 1,
+      "section": 1.1
+    },
+    "headingTracking": "-0.01em",
+    "displayFloorBoost": 1,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.8,
+      "distance": 1,
+      "ease": "cubic-bezier(0.3,0,0.2,1)"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "Your photo becomes the lines.",
+    "lede": "Turn a photo or a sentence into a printable coloring page — free, on your own device, no sign-up."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 7,
+            "children": [
+              {
+                "type": "hero",
+                "variant": "print-style: h1 'Coloring Page Generator' at display size, o",
+                "emphasis": "lead"
+              },
+              {
+                "type": "tool",
+                "variant": "one ink-outlined sheet card: dashed drop zone with Choose ph",
+                "capability": "photo-to-coloring-page"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 5,
+            "children": [
+              {
+                "type": "prose",
+                "variant": "three quiet one-line promises (runs on your device, no sign-",
+                "source": "limits"
+              },
+              {
+                "type": "actions",
+                "variant": "one quiet underlined link 'Describe a page instead' to /text"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 7,
+            "children": [
+              {
+                "type": "prose",
+                "variant": "reading column with the section's steps as a plain list, tex",
+                "source": "how-it-works"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 5,
+            "children": [
+              {
+                "type": "media",
+                "variant": "framed like a printed page: thin ink border, white mat, capt",
+                "source": "how-it-works"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 12,
+            "children": [
+              {
+                "type": "cards",
+                "variant": "six idea cards on paper-tone surface, ink-outlined, the pet",
+                "source": "ideas"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 6,
+            "children": [
+              {
+                "type": "prose",
+                "source": "use-cases"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 6,
+            "children": [
+              {
+                "type": "media",
+                "variant": "framed printed-page photo with caption",
+                "source": "use-cases"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 12,
+            "children": [
+              {
+                "type": "cards",
+                "variant": "four plain tip cards, no icons, heading inside the card",
+                "source": "printing-tips"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 4,
+            "children": [
+              {
+                "type": "actions",
+                "variant": "quiet links to both tool pages and pricing"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/photo-to-coloring-page/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "hero",
+                  "emphasis": "lead"
+                },
+                {
+                  "type": "tool",
+                  "variant": "same ink-outlined sheet card as home, preset to the photo pa",
+                  "capability": "photo-to-coloring-page"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "quiet one-line privacy promise plus 'see plans for cloud pag",
+                  "source": "limits"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "four steps as a plain list in a reading column",
+                  "source": "how-it-works"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "media",
+                  "variant": "framed photo of a convertible pet photo with caption",
+                  "source": "best-photos"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "four photo-advice cards on paper surface",
+                  "source": "best-photos"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "printing"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "media",
+                  "variant": "framed stack-of-pages photo with caption",
+                  "source": "printing"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/text-to-coloring-page/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "hero",
+                  "emphasis": "lead"
+                },
+                {
+                  "type": "tool",
+                  "variant": "same sheet card with a description textarea where the drop z",
+                  "capability": "text-to-coloring-page"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "three worked example sentences as quiet pull-list, each one",
+                  "source": "prompts"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "how-it-works"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "prompt-idea cards on paper surface",
+                  "source": "prompts"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "short honest split: what the browser does free, what the pai",
+                  "source": "free-vs-paid"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "seller framing with commercial-license line and pricing link",
+                  "source": "selling"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/pricing/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "hero",
+                  "variant": "short headline with monthly/annual billing toggle beside it",
+                  "emphasis": "lead"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "three plan cards side by side: Free (your device, unlimited",
+                  "source": "plans"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "table",
+                  "variant": "ink-outlined feature comparison rows: on-device conversions,",
+                  "source": "comparison"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "faq",
+                  "variant": "accordion on billing, cancelling and refunds",
+                  "source": "faq"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "hero",
+                  "emphasis": "lead"
+                },
+                {
+                  "type": "form",
+                  "variant": "working message form (data-shipsite-contact): name, email, s",
+                  "capability": "contact-form",
+                  "children": [
+                    {
+                      "type": "input",
+                      "label": "Your name",
+                      "name": "name",
+                      "required": true
+                    },
+                    {
+                      "type": "input",
+                      "label": "Your email",
+                      "name": "email",
+                      "required": true
+                    },
+                    {
+                      "type": "select",
+                      "label": "What is it about",
+                      "name": "subject",
+                      "options": [
+                        "[object Object]",
+                        "[object Object]",
+                        "[object Object]",
+                        "[object Object]"
+                      ]
+                    },
+                    {
+                      "type": "textarea",
+                      "label": "Your message",
+                      "name": "message",
+                      "required": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "three short 'what to include' blocks next to the fields they",
+                  "source": "what-to-write"
+                },
+                {
+                  "type": "prose",
+                  "variant": "quiet small print",
+                  "source": "what-we-cannot-help-with"
+                },
+                {
+                  "type": "prose",
+                  "variant": "who you are writing to, two sentences",
+                  "source": "about-this-site"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 8,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "what-we-collect"
+                },
+                {
+                  "type": "prose",
+                  "source": "deletion"
+                },
+                {
+                  "type": "prose",
+                  "source": "related"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 8,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "acceptable-use"
+                },
+                {
+                  "type": "prose",
+                  "source": "subscriptions"
+                },
+                {
+                  "type": "prose",
+                  "source": "no-warranty"
+                },
+                {
+                  "type": "prose",
+                  "source": "independence"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/refund-policy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 8,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "how-refunds-work"
+                },
+                {
+                  "type": "prose",
+                  "source": "cancelling"
+                },
+                {
+                  "type": "prose",
+                  "source": "how-to-ask"
+                },
+                {
+                  "type": "actions",
+                  "variant": "one quiet link to the contact form"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "hero",
+                  "variant": "print-style: h1 'Coloring Page Generator' at display size, o",
+                  "emphasis": "lead"
+                },
+                {
+                  "type": "tool",
+                  "variant": "one ink-outlined sheet card: dashed drop zone with Choose ph",
+                  "capability": "photo-to-coloring-page"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "three quiet one-line promises (runs on your device, no sign-",
+                  "source": "limits"
+                },
+                {
+                  "type": "actions",
+                  "variant": "one quiet underlined link 'Describe a page instead' to /text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "reading column with the section's steps as a plain list, tex",
+                  "source": "how-it-works"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "media",
+                  "variant": "framed like a printed page: thin ink border, white mat, capt",
+                  "source": "how-it-works"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "six idea cards on paper-tone surface, ink-outlined, the pet",
+                  "source": "ideas"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "use-cases"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "media",
+                  "variant": "framed printed-page photo with caption",
+                  "source": "use-cases"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "four plain tip cards, no icons, heading inside the card",
+                  "source": "printing-tips"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 4,
+              "children": [
+                {
+                  "type": "actions",
+                  "variant": "quiet links to both tool pages and pricing"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [
+  {
+    "id": "contact-form",
+    "title": "Send a message",
+    "summary": "The contact page's working message form: name, email, subject and message, sent to the site owner with an inline sent/error status line (data-shipsite-contact).",
+    "operation": "text-transform",
+    "params": {
+      "pipeline": [
+        "trim",
+        "count"
+      ],
+      "sourceInput": "message"
+    },
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "Messages are kept so the owner can answer them; the privacy page says so.",
+    "inputs": [
+      {
+        "id": "name",
+        "kind": "text",
+        "label": "Your name",
+        "required": true
+      },
+      {
+        "id": "email",
+        "kind": "text",
+        "label": "Your email",
+        "required": true
+      },
+      {
+        "id": "message",
+        "kind": "text",
+        "label": "Your message",
+        "required": true
+      }
+    ],
+    "outputs": [
+      {
+        "kind": "text",
+        "label": "Status line"
+      }
+    ],
+    "states": {
+      "idle": "Form empty, send button reads 'Send a message'",
+      "working": "Sending…",
+      "success": "Status line confirms the message was sent",
+      "error": "Status line names what went wrong",
+      "empty": "Same as idle"
+    },
+    "validation": [
+      {
+        "id": "email-format",
+        "rule": "email contains @",
+        "message": "Add the email you want a reply at"
+      }
+    ],
+    "limits": {
+      "maxInputBytes": 20000,
+      "notes": "Plain text only"
+    },
+    "telemetry": [
+      "contact-submit"
+    ]
+  }
+],
+  "toolSpecs": [
+  {
+    "id": "photo-to-coloring-page",
+    "title": "Photo to Coloring Page",
+    "jtbd": "Turn an uploaded photo into a faithful black-and-white line-art coloring page entirely in the visitor's browser, using edge extraction with threshold and morphological line cleanup (never a generative redraw of the photo), and offer it as a",
+    "inputs": [
+      {
+        "id": "photo",
+        "kind": "file",
+        "label": "Choose a photo",
+        "required": true,
+        "typical": {
+          "kind": "photo",
+          "profile": "a 12 MP phone JPEG, 3-6 MB, a pet, person or building against a plain background"
+        }
+      },
+      {
+        "id": "line-style",
+        "kind": "select",
+        "label": "Line style",
+        "options": [
+          {
+            "value": "classic",
+            "label": "Classic outlines"
+          },
+          {
+            "value": "bold",
+            "label": "Bold shapes"
+          },
+          {
+            "value": "fine",
+            "label": "Fine detail"
+          }
+        ]
+      }
+    ],
+    "output": {
+      "label": "Your coloring page",
+      "description": "A before/after slider: original photo left, extracted black-and-white line art on a white A4-proportioned sheet right, with Download PNG, Download PDF (A4, 300 DPI) and Print buttons beside it."
+    },
+    "acceptance": [
+      {
+        "id": "convert-uploaded-photo",
+        "given": {},
+        "expect": [],
+        "actions": [
+          {
+            "do": "click",
+            "target": "@primary"
+          },
+          {
+            "do": "wait",
+            "ms": 1500
+          },
+          {
+            "do": "expect-canvas-change"
+          },
+          {
+            "do": "download",
+            "target": "Download PNG",
+            "minBytes": 10000,
+            "type": "png"
+          }
+        ],
+        "files": {
+          "photo": {
+            "name": "sample-photo.png",
+            "mimeType": "image/png",
+            "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg=="
+          }
+        },
+        "steps": [
+          "s1"
+        ]
+      },
+      {
+        "id": "not-ready-before-photo",
+        "given": {},
+        "expect": [],
+        "actions": [
+          {
+            "do": "assert-attr",
+            "target": "[data-primary]",
+            "attr": "aria-disabled",
+            "equals": "true"
+          }
+        ]
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "The photo is decoded and processed in the visitor's browser with canvas; no upload request is made anywhere on the free path, and the page states this beside the drop zone."
+  },
+  {
+    "id": "text-to-coloring-page",
+    "title": "Text to Coloring Page Generator",
+    "jtbd": "Turn a text description into a printable black-and-white line-art coloring page using a cloud image model.",
+    "inputs": [
+      {
+        "id": "description",
+        "kind": "text",
+        "label": "Describe your coloring page",
+        "placeholder": "a sailboat on a calm lake with two seagulls",
+        "required": true,
+        "multiline": true,
+        "typical": {
+          "kind": "text",
+          "profile": "one or two concrete sentences naming a subject and a setting"
+        }
+      }
+    ],
+    "output": {
+      "label": "Your coloring page",
+      "description": "A black-and-white line-art coloring page on a white sheet with Download PNG, Download PDF and Print buttons; while it draws, a stage line and progress bar show the cloud job."
+    },
+    "acceptance": [
+      {
+        "id": "generate-structure",
+        "given": {
+          "description": "a sailboat on a calm lake with two seagulls"
+        },
+        "expect": [
+          {
+            "kind": "non-empty"
+          }
+        ],
+        "actions": [
+          {
+            "do": "type",
+            "target": "description",
+            "text": "a sailboat on a calm lake with two seagulls"
+          },
+          {
+            "do": "click",
+            "target": "@primary"
+          },
+          {
+            "do": "wait",
+            "ms": 3000
+          }
+        ]
+      }
+    ],
+    "execution": "server",
+    "privacy": "upload-ephemeral",
+    "privacyNote": "The description is sent to the site's server, which calls its cloud image provider and returns the page; the pricing page says so before purchase, and until the owner adds the model key the tool answe"
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":["file-transform"],"toolPromises":["Turn a text description into a printable black-and-white line-art coloring page using a cloud image model."],"requiresAuth":true,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in"]},
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "a8d0a08aec6d4486b0b6fd4c9d6656147c56d58ba8e702fe0658d983d168f4b7",
+  "assetPlan": [
+  {
+    "path": "/images/hero-coloring-table.png",
+    "subject": "A child's hand colouring a printed line-art sheet with a blue crayon at a bright table",
+    "purpose": "",
+    "alt": "A child colouring a printed line-art page with a crayon",
+    "source": "https://images.pexels.com/photos/159579/crayons-coloring-book-coloring-book-159579.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/person-coloring-art-with-crayons-159579/",
+    "license": "pexels-license",
+    "attribution": "Pixabay via Pexels",
+    "kind": "decorative",
+    "role": "hero-subject",
+    "route": "/",
+    "sectionId": "how-it-works",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": "Framed like a printed page: ink border on a white mat beside the how-it-works prose, caption below; never full-bleed and never beside the tool on the first scre",
+    "caption": "The finished job: a printed page, a crayon, an afternoon."
+  },
+  {
+    "path": "/images/cat-photo-tips.png",
+    "subject": "Extreme close-up of a tabby cat's face",
+    "purpose": "",
+    "alt": "A close-up photo of a tabby cat's face, the kind of photo that converts well",
+    "source": "https://images.pexels.com/photos/39626/cat-head-female-cat-face-39626.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/brown-and-black-tabby-cat-39626/",
+    "license": "pexels-license",
+    "attribution": "Pixabay via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "ideas",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": "Set inside the pet idea card as its media, ink-framed at card radius; the card's text explains why this framing converts well."
+  },
+  {
+    "path": "/images/classroom-coloring.png",
+    "subject": "Children painting at a curved classroom table while a teacher watches",
+    "purpose": "",
+    "alt": "A teacher watching children colour at a classroom table",
+    "source": "https://images.pexels.com/photos/8467265/pexels-photo-8467265.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/teacher-looking-at-his-students-8467265/",
+    "license": "pexels-license",
+    "attribution": "Anastasia Shuraeva via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "use-cases",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": "Ink-framed figure beside the use-cases prose, caption below; paired with the use-case text so the scene and the claim sit together."
+  },
+  {
+    "path": "/images/printed-coloring-pages.png",
+    "subject": "A thick stack of blank cream-coloured paper sheets",
+    "purpose": "",
+    "alt": "A stack of printed paper sheets ready to be bound",
+    "source": "https://images.pexels.com/photos/14935583/pexels-photo-14935583.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/stack-of-paper-files-14935583/",
+    "license": "pexels-license",
+    "attribution": "Eugenia Remark via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "printing-tips",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": "Small ink-framed figure set inside the printing-tips area, caption noting the bound set."
+  },
+  {
+    "path": "/images/pet-photo-example.png",
+    "subject": "A white dog sitting against a plain dark background",
+    "purpose": "",
+    "alt": "A white dog sitting against a plain background, the kind of photo that converts well into a coloring page",
+    "source": "https://images.pexels.com/photos/144608/pexels-photo-144608.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/white-medium-coat-medium-dog-144608/",
+    "license": "pexels-license",
+    "attribution": "Suvan Chowdhury via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/photo-to-coloring-page/",
+    "sectionId": "best-photos",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": "Ink-framed example figure heading the best-photos cards, captioned as a convertible pet photo."
+  },
+  {
+    "path": "/images/entities/free-vs-paid-where.svg",
+    "subject": "Where it runs",
+    "purpose": "",
+    "alt": "Where it runs",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "free-vs-paid-where",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/free-vs-paid-signup.svg",
+    "subject": "Sign-up",
+    "purpose": "",
+    "alt": "Sign-up",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "free-vs-paid-signup",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/free-vs-paid-pages.svg",
+    "subject": "Monthly cloud pages",
+    "purpose": "",
+    "alt": "Monthly cloud pages",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "free-vs-paid-pages",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/free-vs-paid-fit.svg",
+    "subject": "Best for",
+    "purpose": "",
+    "alt": "Best for",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "free-vs-paid-fit",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/plan-free.svg",
+    "subject": "Free",
+    "purpose": "",
+    "alt": "Free",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "plan-free",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/plan-creator.svg",
+    "subject": "Creator",
+    "purpose": "",
+    "alt": "Creator",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "plan-creator",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/plan-creator-yearly.svg",
+    "subject": "Creator yearly",
+    "purpose": "",
+    "alt": "Creator yearly",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "plan-creator-yearly",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/plan-seller.svg",
+    "subject": "Seller",
+    "purpose": "",
+    "alt": "Seller",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "plan-seller",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/plan-seller-yearly.svg",
+    "subject": "Seller yearly",
+    "purpose": "",
+    "alt": "Seller yearly",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "plan-seller-yearly",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#FFFFFF;--surface:#F6F4EE;--text:#1C1A17;--muted:#5C574F;--accent:#CB2431;--accent-deep:#A31723;--accent-press:#8E1220;--secondary:#2A6F97;--ink:2.5px solid #1C1A17;--line:#D8D3C6;--radius-card:14px;--radius-control:10px;--container:1200px;--space-related:12px;--space-group:28px;--space-section:64px;font-size:17px}\nhtml{background:var(--background);color:var(--text);font-family:'Nunito','Segoe UI',sans-serif;line-height:1.6}\nh1,h2,h3{font-family:'Baloo 2','Trebuchet MS',sans-serif;font-weight:600;text-wrap:balance}\np,li,figcaption{text-wrap:pretty}\n.container{max-width:var(--container);margin-inline:auto;padding-inline:clamp(16px,4vw,32px)}\n.ink-card{background:var(--surface);border:var(--ink);border-radius:var(--radius-card)}\n.btn-primary{background:var(--accent);color:#FFFFFF;border:2.5px solid var(--accent);border-radius:var(--radius-control);min-height:48px;padding:10px 26px;font-weight:700;cursor:pointer;transition:background .15s,transform .1s}\n.btn-primary:hover{background:var(--accent-deep);border-color:var(--accent-deep)}\n.btn-primary:active{background:var(--accent-press);border-color:var(--accent-press);transform:translateY(2px)}\n.btn-primary[aria-disabled=\"true\"]{background:var(--surface);color:var(--muted);border-color:var(--line);cursor:not-allowed;transform:none}\n.btn-primary[aria-disabled=\"true\"]:hover{background:#EFECE3;border-color:#C4BFB2}\n.btn-secondary{background:#FFFFFF;color:var(--text);border:2px solid var(--text);border-radius:var(--radius-control);min-height:44px;padding:8px 20px;font-weight:600;cursor:pointer}\n.btn-secondary:hover{background:var(--surface)}\n.btn-secondary:active{background:var(--text);color:#fff}\n.btn-choose{background:#FFFFFF;color:var(--text);border:2px solid var(--text);border-radius:var(--radius-control);min-height:44px;padding:8px 20px;font:inherit;font-weight:600;cursor:pointer}\n.btn-choose:hover{background:var(--surface)}\n.btn-choose:active{background:var(--text);color:#fff}\nselect{appearance:none;background:#fff;border:2px solid var(--text);border-radius:var(--radius-control);padding:9px 34px 9px 14px;font:inherit;color:var(--text);cursor:pointer}\nselect:hover{border-color:var(--accent)}\n.quiet-link{color:var(--text);text-decoration:underline;text-underline-offset:3px;min-height:24px;display:inline-block}\na:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--secondary);outline-offset:2px}\n.drop-zone{border:2.5px dashed var(--text);border-radius:var(--radius-card);position:relative}\n.drop-zone.is-dragover{background:#FDF0EE;border-color:var(--accent)}\n.paper-tab{position:absolute;top:-12px;right:24px;background:var(--accent);color:#fff;padding:4px 12px;border-radius:6px;font-weight:700}\nfigure.print-frame{border:var(--ink);border-radius:var(--radius-card);overflow:hidden;background:#fff}\ninput[type=text],input[type=email],textarea{background:#fff;border:2px solid var(--text);border-radius:var(--radius-control);padding:10px 14px;font:inherit;color:var(--text)}\n.compare-slider input[type=range]{accent-color:var(--accent)}\n[data-state=\"result\"] .result{animation:enter .3s cubic-bezier(0.3,0,0.2,1)}\n@keyframes enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}\n@media (prefers-reduced-motion:reduce){*{animation-duration:0.01ms!important;transition-duration:0.01ms!important}}\n@media (max-width:900px){.row{grid-template-columns:1fr}\nheader nav{display:flex;flex-wrap:nowrap;gap:14px;font-size:15px}\nheader nav a{white-space:nowrap}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "contact-form",
+    "photo-to-coloring-page",
+    "text-to-coloring-page"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;700&display=swap"],
+  "ogImage": "/images/hero-coloring-table.png",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Product",
+    "links": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Photo to Coloring Page",
+        "href": "/photo-to-coloring-page/"
+      },
+      {
+        "label": "Text to Coloring Page",
+        "href": "/text-to-coloring-page/"
+      },
+      {
+        "label": "Pricing",
+        "href": "/pricing/"
+      }
+    ]
+  },
+  {
+    "title": "Support",
+    "links": [
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      },
+      {
+        "label": "Refund Policy",
+        "href": "/refund-policy/"
+      }
+    ]
+  },
+  {
+    "title": "Legal",
+    "links": [
+      {
+        "label": "Privacy Policy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms of Service",
+        "href": "/terms/"
+      }
+    ]
+  }
+],
+  "footerNote": "Coloring Page Generator is an independent site run by its owner. It is not affiliated with Amazon KDP, Etsy or any competitor named for comparison; nothing here is legal advice."
+}

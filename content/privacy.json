@@ -1,0 +1,30 @@
+{
+  "title": "Privacy Policy – Coloring Page Generator",
+  "description": "What Coloring Page Generator collects: nothing from the free on-device tool, only contact messages and payment records on the paid plans.",
+  "h1": "Privacy Policy",
+  "heroText": "This site collects as little as it can. The free tool runs on your own device, so your photos and descriptions never leave your browser unless you buy a cloud page.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-we-collect",
+      "title": "What we collect",
+      "body": "The free path collects nothing: the file is made and stays on your device, and no upload happens. On a paid plan, each cloud page sends the photo or description you gave to the site's server, generates the page, and returns it. We keep contact-form messages so we can answer them, and Waffo, our payment provider, keeps the records of charges made under its own privacy policy."
+    },
+    {
+      "id": "deletion",
+      "title": "Asking for deletion",
+      "body": "Write through the contact page form and say which email the request concerns, and we delete your contact messages and purchase records. No account data is kept beyond what billing requires."
+    },
+    {
+      "id": "related",
+      "title": "Related pages",
+      "body": "The terms of service describe how the site may be used, and the refund policy describes when a charge is returned."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacy Policy",
+    "url": "https://site.example/privacy/"
+  }
+}

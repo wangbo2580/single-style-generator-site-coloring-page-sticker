@@ -1,0 +1,16 @@
+{
+  "name": "Coloring Page Generator",
+  "short_name": "Coloring Page Generator",
+  "description": "Turn photos or text into printable line-art coloring pages. Free, no sign-up, photos never leave your device. Download print-ready PNG or PDF.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

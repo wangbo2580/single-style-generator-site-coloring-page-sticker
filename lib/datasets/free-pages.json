@@ -1,0 +1,130 @@
+{
+ "collection": "free-pages",
+ "observedAt": "2026-11-29T09:03:35.525Z",
+ "recordCount": 13,
+ "records": [
+  {
+   "name": "Baby Unicorn",
+   "fields": {
+    "category": "Fantasy",
+    "format": "Free PDF/PNG Printables",
+    "pages": "47"
+   },
+   "sourceUrl": "https://www.coloringbook.ai/"
+  },
+  {
+   "name": "Grandparents Day",
+   "fields": {
+    "format": "Free PDF/PNG Printables",
+    "pages": "44"
+   },
+   "sourceUrl": "https://www.coloringbook.ai/"
+  },
+  {
+   "name": "Dot Day",
+   "fields": {
+    "category": "Internet Trends",
+    "format": "Free PDF/PNG Printables",
+    "pages": "44"
+   },
+   "sourceUrl": "https://www.coloringbook.ai/"
+  },
+  {
+   "name": "Red Panda",
+   "fields": {
+    "category": "Animals Nature",
+    "format": "Free PDF/PNG Printables",
+    "pages": "50"
+   },
+   "sourceUrl": "https://www.coloringbook.ai/"
+  },
+  {
+   "name": "First Day Of Kindergarten",
+   "fields": {
+    "format": "Free PDF/PNG Printables",
+    "pages": "53"
+   },
+   "sourceUrl": "https://www.coloringbook.ai/"
+  },
+  {
+   "name": "Beis Hamikdash",
+   "fields": {
+    "format": "Free PDF/PNG Printables",
+    "pages": "51"
+   },
+   "sourceUrl": "https://www.coloringbook.ai/"
+  },
+  {
+   "name": "World Cup Trophy",
+   "fields": {
+    "category": "sports",
+    "format": "Free PDF/PNG Printables",
+    "pages": "37"
+   },
+   "sourceUrl": "https://www.coloringbook.ai/"
+  },
+  {
+   "name": "Spain Flag",
+   "fields": {
+    "format": "Free PDF/PNG Printables",
+    "pages": "35"
+   },
+   "sourceUrl": "https://www.coloringbook.ai/"
+  },
+  {
+   "name": "Best for",
+   "fields": {
+    "free": "Try the AI generator",
+    "basic": "Home and classroom use",
+    "pro": "For creators and small shops",
+    "max": "For high-volume commercial work",
+    "pay-as-you-go": "One-time use without subscribing"
+   },
+   "sourceUrl": "https://gencoloring.ai/pricing"
+  },
+  {
+   "name": "Approx. cost per page",
+   "fields": {
+    "free": "$0 starter credits",
+    "basic": "From $0.09/page yearly",
+    "pro": "From $0.06/page yearly",
+    "max": "From $0.04/page yearly",
+    "pay-as-you-go": "About $0.10/page one-time"
+   },
+   "sourceUrl": "https://gencoloring.ai/pricing"
+  },
+  {
+   "name": "Commercial use",
+   "fields": {
+    "free": "No",
+    "basic": "No",
+    "pro": "Included",
+    "max": "Included",
+    "pay-as-you-go": "No, unless you also have Pro or Max"
+   },
+   "sourceUrl": "https://gencoloring.ai/pricing"
+  },
+  {
+   "name": "Private & watermark-free",
+   "fields": {
+    "free": "No",
+    "basic": "Included",
+    "pro": "Included",
+    "max": "Included",
+    "pay-as-you-go": "Included"
+   },
+   "sourceUrl": "https://gencoloring.ai/pricing"
+  },
+  {
+   "name": "Batch/API workflow",
+   "fields": {
+    "free": "No",
+    "basic": "No",
+    "pro": "3 accounts can share credits",
+    "max": "20 accounts plus Batch API",
+    "pay-as-you-go": "No"
+   },
+   "sourceUrl": "https://gencoloring.ai/pricing"
+  }
+ ]
+}

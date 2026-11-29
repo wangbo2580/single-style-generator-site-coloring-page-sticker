@@ -1,0 +1,93 @@
+{
+  "project": "coloring-page-generator",
+  "currency": "USD",
+  "value_metric": "cloud text-to-coloring-page generations per month",
+  "billing_default": "monthly",
+  "free": {
+    "id": "free",
+    "name": "Free",
+    "price_usd": 0,
+    "cloud_generations_per_month": 0,
+    "photo_conversions": "unlimited, on the visitor's device",
+    "watermark_free": true,
+    "commercial_use": false,
+    "print_ready_pdf": true,
+    "sign_in_required": false
+  },
+  "plans": [
+    {
+      "id": "creator",
+      "name": "Creator",
+      "tier": "creator",
+      "interval": "month",
+      "price_usd": 9,
+      "cloud_generations_per_month": 200,
+      "per_page_usd": 0.045,
+      "photo_conversions": "unlimited, on the visitor's device",
+      "watermark_free": true,
+      "commercial_use": false,
+      "commercial_scope": "personal and classroom use",
+      "print_ready_pdf": true,
+      "book_export": false,
+      "sign_in_required": true
+    },
+    {
+      "id": "creator_yearly",
+      "name": "Creator yearly",
+      "tier": "creator",
+      "interval": "year",
+      "price_usd": 90,
+      "monthly_equivalent_usd": 7.5,
+      "cloud_generations_per_month": 200,
+      "per_page_usd": 0.038,
+      "photo_conversions": "unlimited, on the visitor's device",
+      "watermark_free": true,
+      "commercial_use": false,
+      "commercial_scope": "personal and classroom use",
+      "print_ready_pdf": true,
+      "book_export": false,
+      "sign_in_required": true
+    },
+    {
+      "id": "seller",
+      "name": "Seller",
+      "tier": "seller",
+      "interval": "month",
+      "price_usd": 24,
+      "cloud_generations_per_month": 800,
+      "per_page_usd": 0.03,
+      "photo_conversions": "unlimited, on the visitor's device",
+      "watermark_free": true,
+      "commercial_use": true,
+      "commercial_scope": "commercial use, including Amazon KDP",
+      "print_ready_pdf": true,
+      "book_export": true,
+      "book_max_pages": 100,
+      "sign_in_required": true
+    },
+    {
+      "id": "seller_yearly",
+      "name": "Seller yearly",
+      "tier": "seller",
+      "interval": "year",
+      "price_usd": 240,
+      "monthly_equivalent_usd": 20,
+      "cloud_generations_per_month": 800,
+      "per_page_usd": 0.025,
+      "photo_conversions": "unlimited, on the visitor's device",
+      "watermark_free": true,
+      "commercial_use": true,
+      "commercial_scope": "commercial use, including Amazon KDP",
+      "print_ready_pdf": true,
+      "book_export": true,
+      "book_max_pages": 100,
+      "sign_in_required": true
+    }
+  ],
+  "creem_product_external_ids": {
+    "creator": "cpg-creator-monthly",
+    "creator_yearly": "cpg-creator-yearly",
+    "seller": "cpg-seller-monthly",
+    "seller_yearly": "cpg-seller-yearly"
+  }
+}

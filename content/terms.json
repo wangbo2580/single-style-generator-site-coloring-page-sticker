@@ -1,0 +1,35 @@
+{
+  "title": "Terms of Service – Coloring Page Generator",
+  "description": "How Coloring Page Generator may be used: acceptable inputs, subscription terms, and the limits of the service.",
+  "h1": "Terms of Service",
+  "heroText": "Use the site to make coloring pages for yourself, your family, your classroom or your store. Don't use it in ways that break the rules below, and don't upload images you have no right to use.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "acceptable-use",
+      "title": "Acceptable use",
+      "body": "Only upload photos you took yourself or have permission to use, and don't ask the tool to reproduce copyrighted characters or artwork you do not own the rights to. Don't resell access to the service itself or run it through automated accounts. What you generate with your own inputs is yours to print and sell, within the marketplace rules that apply to you."
+    },
+    {
+      "id": "subscriptions",
+      "title": "Subscriptions and billing",
+      "body": "Paid plans charge the price shown on the pricing page for a monthly page allowance, through Waffo. Subscriptions renew until cancelled, and cancelling stops the next charge. Unused allowances reset each month and are not transferable. Refunds follow the refund policy."
+    },
+    {
+      "id": "no-warranty",
+      "title": "The service as it is",
+      "body": "The site is provided as it is, without a promise that every result will suit every use. We may change plans, prices or features, and we announce changes on the pricing page before they take effect at renewal."
+    },
+    {
+      "id": "independence",
+      "title": "Independence",
+      "body": "Coloring Page Generator is an independent site run by its owner. It is not affiliated with, endorsed by, or connected to Amazon KDP, Etsy, or any character or brand its users may name in their own prompts."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Terms of Service",
+    "url": "https://site.example/terms/"
+  }
+}
