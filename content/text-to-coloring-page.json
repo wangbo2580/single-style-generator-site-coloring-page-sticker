@@ -1,0 +1,230 @@
+{
+  "title": "Text to Coloring Page Generator – AI Line Art",
+  "description": "Describe any scene and get a printable black-and-white coloring page. The free generator draws line art from your text; paid plans add cloud pages for books and selling.",
+  "h1": "Text to Coloring Page Generator",
+  "heroText": "Type what you want to color – a space rocket, a dinosaur at a birthday party, your street in autumn – and the generator draws it as a black-and-white line-art coloring page you can print. The free generator runs in your browser, with no sign-up and nothing to install.",
+  "ctas": [
+    {
+      "label": "Generate my coloring page",
+      "href": "/text-to-coloring-page/",
+      "primary": true
+    },
+    {
+      "label": "Compare plans",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How it works",
+      "body": "From a sentence to a printable page in four steps.",
+      "steps": [
+        {
+          "title": "Describe the page",
+          "body": "Write what should be on it: the subject, the setting, a few details. One or two clear sentences work better than a paragraph."
+        },
+        {
+          "title": "Get the line art",
+          "body": "The generator turns your description into clean black-and-white outlines, with nothing to shade in."
+        },
+        {
+          "title": "Adjust and retry",
+          "body": "Not what you pictured? Change a word or two and generate again until the page matches the idea."
+        },
+        {
+          "title": "Download and print",
+          "body": "Save the finished page and print it at home, or collect pages into your own coloring book."
+        }
+      ]
+    },
+    {
+      "id": "prompts",
+      "title": "Descriptions that work",
+      "body": "The generator follows plain, concrete language. Examples to start from.",
+      "items": [
+        {
+          "title": "One clear subject",
+          "body": "\"A smiling cartoon whale blowing a small water spout.\" Simple, single-subject prompts give the cleanest outlines."
+        },
+        {
+          "title": "A scene with details",
+          "body": "\"A treehouse in an oak tree, with a rope ladder and two birds.\" Details give colorists more to fill in."
+        },
+        {
+          "title": "Themes and series",
+          "body": "\"Farm animals: a cow.\" Then swap the animal for a full set. Series of pages are how a coloring book generator earns its name."
+        },
+        {
+          "title": "Holiday pages",
+          "body": "\"A pumpkin wearing a witch hat, surrounded by stars.\" Seasonal prompts make quick themed sheets for a class or party."
+        }
+      ]
+    },
+    {
+      "id": "free-vs-paid",
+      "title": "Free generator and paid cloud pages",
+      "body": "You can use this site two ways. The free generator draws in your browser with no sign-up and no count. The paid plans add cloud page generation – a stronger cloud model with higher detail – in monthly page allowances for people making books or selling pages.",
+      "items": [
+        {
+          "title": "What competitors charge",
+          "body": "Paid AI coloring page tools are established: [ColoringBook AI](https://www.coloringbook.ai/pricing) starts at $6.99 a month for 100 pages, read 2026-11-29, and [ColorBliss](https://www.colorbliss.com/pricing) sells plans from about $7 a month equivalent, read 2026-11-29. Our own plan prices are on the pricing page."
+        }
+      ],
+      "table": {
+        "caption": "How the free generator and the paid plans differ",
+        "columns": [
+          "Free generator",
+          "Creator plan",
+          "Seller plan"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Where it runs",
+              "In your browser, on your device",
+              "Cloud generation"
+            ],
+            "status": "working",
+            "recordKey": "free-vs-paid-where",
+            "observedAt": "2026-11-29"
+          },
+          {
+            "cells": [
+              "Sign-up",
+              "None",
+              "With purchase"
+            ],
+            "status": "working",
+            "recordKey": "free-vs-paid-signup",
+            "observedAt": "2026-11-29"
+          },
+          {
+            "cells": [
+              "Monthly cloud pages",
+              "None",
+              "200"
+            ],
+            "status": "working",
+            "recordKey": "free-vs-paid-pages",
+            "observedAt": "2026-11-29"
+          },
+          {
+            "cells": [
+              "Best for",
+              "Trying the tool, personal sheets",
+              "Regular family printing"
+            ],
+            "status": "working",
+            "recordKey": "free-vs-paid-fit",
+            "observedAt": "2026-11-29"
+          }
+        ],
+        "lastCheckedAt": "2026-11-29"
+      }
+    },
+    {
+      "id": "selling",
+      "title": "Making pages to sell",
+      "body": "If you publish coloring books, this page is your draft table. Describe each spread, generate the pages, then print or upload. Plan prices and allowances are on the [pricing page](/pricing/).",
+      "items": [
+        {
+          "title": "KDP coloring books",
+          "body": "A kdp coloring book needs consistent line art across dozens of pages. Working from descriptions keeps a series – same style, different subjects – easy to extend."
+        },
+        {
+          "title": "Classroom and events",
+          "body": "Teachers and party planners generate themed sets from one prompt template and print them for a group."
+        },
+        {
+          "title": "Rights",
+          "body": "Commercial use of generated pages belongs to the paid plans. The pricing page and the terms page spell out what each plan allows."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What does the free text generator cost?",
+      "answer": "Nothing. It runs in your browser with no sign-up and no daily limit on using it. Cloud page generation – the paid plans – is what costs money, starting at $9 a month for 200 cloud pages on the Creator plan."
+    },
+    {
+      "question": "How specific should my description be?",
+      "answer": "Name one clear subject plus two or three details: \"a cartoon fox reading a book under a lamp\". Long paragraphs with many characters tend to produce crowded pages that are harder to color."
+    },
+    {
+      "question": "Can I use pages I generate commercially?",
+      "answer": "Commercial use, such as selling books on Amazon KDP, is included with the paid plans. The free generator is for personal use. The terms page states this in full."
+    },
+    {
+      "question": "Is this like the photo converter?",
+      "answer": "It is the same site's other input. The photo converter at our photo to coloring page tool turns an existing picture into line art; this page draws a new page from a description you type."
+    },
+    {
+      "question": "Do generated pages have watermarks?",
+      "answer": "No. Pages download clean, as a PDF download ready for printing, on the free generator and the paid plans alike."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Coloring Page Generator – Text to Coloring Page",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Web",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What does the free text generator cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nothing. It runs in your browser with no sign-up and no daily limit on using it. Cloud page generation – the paid plans – is what costs money, starting at $9 a month for 200 cloud pages on the Creator plan."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How specific should my description be?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Name one clear subject plus two or three details: \"a cartoon fox reading a book under a lamp\". Long paragraphs with many characters tend to produce crowded pages that are harder to color."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use pages I generate commercially?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Commercial use, such as selling books on Amazon KDP, is included with the paid plans. The free generator is for personal use. The terms page states this in full."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is this like the photo converter?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is the same site's other input. The photo converter at our photo to coloring page tool turns an existing picture into line art; this page draws a new page from a description you type."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do generated pages have watermarks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Pages download clean, as a PDF download ready for printing, on the free generator and the paid plans alike."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

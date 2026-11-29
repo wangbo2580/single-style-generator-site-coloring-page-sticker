@@ -1,0 +1,155 @@
+{
+  "title": "Photo to Coloring Page – Free Online Converter",
+  "description": "Turn any photo into a printable black-and-white coloring page in your browser. The free converter runs on your own device and your photo is never uploaded.",
+  "h1": "Photo to Coloring Page",
+  "heroText": "Upload a photo and get a clean, printable line-art coloring page in seconds, right in your browser. The free converter runs on your own device, so your photo is never uploaded to a server. It is a custom coloring page of your child, your dog or your house, ready to print and color.",
+  "ctas": [
+    {
+      "label": "Convert my photo",
+      "href": "/photo-to-coloring-page/",
+      "primary": true
+    },
+    {
+      "label": "See plans for cloud pages",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How it works",
+      "body": "Four steps from picture to printable page. The free conversion runs on your own device.",
+      "steps": [
+        {
+          "title": "Add your photo",
+          "body": "Pick any photo from your device: a portrait, a pet, a building or a holiday snapshot."
+        },
+        {
+          "title": "Get the line drawing",
+          "body": "The converter reduces the photo to clean black-and-white outlines, the way a printed coloring page looks."
+        },
+        {
+          "title": "Check the page",
+          "body": "Look at the result on screen. Simple photos with a clear subject give the cleanest outlines."
+        },
+        {
+          "title": "Save as PDF",
+          "body": "Download the result as a PDF sized for printing, then color it on paper with whatever you have at home."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What it does not do",
+      "body": "A photo to coloring page converter is one job, and this one stays honest about it.",
+      "items": [
+        {
+          "title": "No color output",
+          "body": "The result is black-and-white line art only. It is meant to be colored by hand, not recolored on screen."
+        },
+        {
+          "title": "Busy photos stay busy",
+          "body": "A crowded scene becomes a crowded page. A single subject against a plain background gives the cleanest result."
+        },
+        {
+          "title": "No editing",
+          "body": "The converter does not retouch, crop or restyle your photo. What is in the picture is what gets outlined."
+        },
+        {
+          "title": "Fine detail can thin out",
+          "body": "Very small details, like distant faces or fine fur, may simplify into broader lines."
+        }
+      ]
+    },
+    {
+      "id": "best-photos",
+      "title": "Photos that turn out well",
+      "body": "Not every snapshot makes a good coloring page. These work best.",
+      "items": [
+        {
+          "title": "Pets",
+          "body": "A dog or cat facing the camera, sitting alone, gives bold, friendly outlines. See our pet photo example."
+        },
+        {
+          "title": "Portraits",
+          "body": "One person, head and shoulders, against a simple background. Group photos crowd the page."
+        },
+        {
+          "title": "Houses and landmarks",
+          "body": "Buildings with clear edges convert into satisfying architectural pages kids and adults both enjoy."
+        },
+        {
+          "title": "Simple objects",
+          "body": "A toy, a bike or a flower on a plain surface reads as a classic coloring sheet."
+        }
+      ],
+      "image": {
+        "src": "/images/pet-photo-example.png",
+        "alt": "A white dog sitting, the kind of photo that converts well into a coloring page",
+        "credit": "Suvan Chowdhury via Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/white-medium-coat-medium-dog-144608/"
+      }
+    },
+    {
+      "id": "printing",
+      "title": "Printing your pages",
+      "body": "Every page downloads as a PDF sized for standard home printers, so a custom coloring page is one print job away. Prefer to invent a scene instead of using a photo? The [text to coloring page generator](/text-to-coloring-page/) draws one from a description.",
+      "items": [
+        {
+          "title": "Paper",
+          "body": "Ordinary printer paper is fine for crayons and pencils. Card stock holds up better to markers."
+        },
+        {
+          "title": "Print settings",
+          "body": "Print at 100% scale, no fit-to-page, so the outlines keep their proportions."
+        },
+        {
+          "title": "Making a book",
+          "body": "Print several pages, add a cover sheet and staple them: an instant personalized coloring book as a gift."
+        }
+      ],
+      "image": {
+        "src": "/images/printed-coloring-pages.png",
+        "alt": "A stack of printed coloring pages ready to be bound",
+        "credit": "Eugenia Remark via Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/stack-of-paper-files-14935583/"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is my photo uploaded anywhere?",
+      "answer": "No. The free photo converter runs on your own device and the photo file never leaves it. Cloud page generation on the paid plans is different: it sends your input to the site's server, and the pricing page says so plainly before you buy."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Coloring Page Generator – Photo to Coloring Page",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Web",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is my photo uploaded anywhere?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The free photo converter runs on your own device and the photo file never leaves it. Cloud page generation on the paid plans is different: it sends your input to the site's server, and the pricing page says so plainly before you buy."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

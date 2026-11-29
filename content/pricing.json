@@ -1,0 +1,158 @@
+{
+  "title": "Pricing – Coloring Page Generator pricing",
+  "description": "Free coloring pages on your own device, plus cloud plans for more pages: Creator at $9 a month and Seller at $24 a month. Compare plans and pick yours.",
+  "h1": "Pricing",
+  "heroText": "Coloring Page Generator has two ways to make a coloring page. The free way runs in your browser on your own device: pick a tool, get printable line art, and pay nothing. The cloud plans use a stronger model for cleaner, more detailed pages and come with a monthly allowance, built for parents, teachers and KDP and Etsy sellers who print or publish in volume.",
+  "ctas": [
+    {
+      "label": "Try the free converter",
+      "href": "/photo-to-coloring-page/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Plans",
+      "body": "Every plan names what it is for. Prices show what you pay today; a yearly plan is billed once a year and shows its monthly cost beside it.",
+      "items": [
+        {
+          "title": "Free",
+          "body": "For anyone who wants free coloring pages without an account. Every page is made on your own device, so nothing is uploaded and there is no monthly count. Convert a photo or a written idea into black-and-white line art in your browser."
+        },
+        {
+          "title": "Creator",
+          "body": "For parents and teachers who want crisper, more detailed pages than a browser can draw and print them at home or in class."
+        },
+        {
+          "title": "Creator yearly",
+          "body": "The same Creator plan on annual billing, for anyone staying past the first month."
+        },
+        {
+          "title": "Seller",
+          "body": "For KDP and Etsy sellers publishing coloring books and packs, where page volume and clean line art decide the listing."
+        },
+        {
+          "title": "Seller yearly",
+          "body": "The same Seller plan on annual billing, for stores that publish month after month."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "What separates the plans",
+      "body": "One row per difference. If a row is the same on every plan, it is not here.",
+      "table": {
+        "caption": "Plan comparison",
+        "columns": [
+          "Plan",
+          "Price",
+          "Cloud pages a month",
+          "How the page is made"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Free",
+              "$0",
+              "none — no count",
+              "On your own device, in your browser"
+            ],
+            "status": "working",
+            "recordKey": "plan-free",
+            "observedAt": "2026-12-01"
+          },
+          {
+            "cells": [
+              "Creator",
+              "$9 / month",
+              "200",
+              "On the site's server with a stronger cloud model"
+            ],
+            "status": "working",
+            "recordKey": "plan-creator",
+            "observedAt": "2026-12-01"
+          },
+          {
+            "cells": [
+              "Creator yearly",
+              "$90 / year",
+              "200",
+              "Same as Creator"
+            ],
+            "status": "working",
+            "recordKey": "plan-creator-yearly",
+            "observedAt": "2026-12-01"
+          },
+          {
+            "cells": [
+              "Seller",
+              "$24 / month",
+              "800",
+              "On the site's server with a stronger cloud model"
+            ],
+            "status": "working",
+            "recordKey": "plan-seller",
+            "observedAt": "2026-12-01"
+          },
+          {
+            "cells": [
+              "Seller yearly",
+              "$240 / year",
+              "800",
+              "Same as Seller"
+            ],
+            "status": "working",
+            "recordKey": "plan-seller-yearly",
+            "observedAt": "2026-12-01"
+          }
+        ],
+        "lastCheckedAt": "2026-12-01"
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "Plans bill through Stripe and renew until you cancel; the questions below cover what a charge buys, how cancelling works and when money comes back. The refund policy and the terms carry the full wording."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": "Pricing – Coloring Page Generator",
+        "url": "https://site.example/pricing/"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What exactly does a subscription charge?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A flat price for a monthly page allowance. Creator is $9 a month (or $90 billed once a year) for 200 cloud pages a month. Seller is $24 a month (or $240 billed once a year) for 800 cloud pages a month. Each cloud page sends your photo or description to the site's server and returns a finished page; the count resets at the start of each month."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I cancel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cancel any time from your account. Your subscription stops renewing at the end of the period you already paid for, and any pages left in that month's allowance stay usable until it ends. You are not charged again after cancelling."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I get a refund?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, within 14 days of a charge, as long as you have not used cloud pages from that billing period yet. Write to us through the form on the contact page with the email you paid with and the date of the charge, and we process the refund through Stripe back to your card."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

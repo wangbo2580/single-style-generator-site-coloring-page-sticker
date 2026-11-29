@@ -1,0 +1,170 @@
+{
+  "title": "Coloring Page Generator: Free Photo & Text Converter",
+  "description": "Turn a photo or a sentence into a printable coloring page. Photo conversion is free and runs on your device, no sign up. Cloud AI pages come with paid plans.",
+  "h1": "Coloring Page Generator",
+  "heroText": "Make printable coloring pages from your own photos or from a short description. Turn a photo into clean line art right in your browser: the free result is made on the visitor's own device, with no sign up. If you want pages from text, a stronger cloud model draws them on the paid plans. Either way you get a print-ready coloring page you can download and print at home, in the classroom, or in a book you sell.",
+  "ctas": [
+    {
+      "label": "Convert my photo — free",
+      "href": "/photo-to-coloring-page/",
+      "primary": true
+    },
+    {
+      "label": "Generate from a description",
+      "href": "/text-to-coloring-page/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How it works",
+      "body": "Two ways in, one kind of result: a clean, printable coloring page. The photo path runs entirely on your device, so it is instant and private. The text path uses a cloud image model and comes with the paid plans.",
+      "steps": [
+        {
+          "title": "Upload a photo",
+          "body": "Pick a picture from your device: a pet, a portrait, your house. The free result is made on your own device — your browser turns it into clean black-and-white line art on the spot. Nothing to install, nothing to sign up for."
+        }
+      ],
+      "image": {
+        "src": "/images/hero-coloring-table.png",
+        "alt": "A child colouring a printed page with crayons",
+        "credit": "Pixabay via Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/person-coloring-art-with-crayons-159579/"
+      }
+    },
+    {
+      "id": "ideas",
+      "title": "Ideas to try",
+      "body": "A coloring page generator rewards a clear subject. These first pages are what most visitors start with.",
+      "items": [
+        {
+          "title": "A favourite pet",
+          "body": "A close-up of a dog or cat's face converts into bold, colourable shapes. Shoot from the front, in daylight, with the pet filling most of the frame."
+        },
+        {
+          "title": "A family portrait",
+          "body": "One or two people against a plain wall give the cleanest outlines. Faces keep their likeness instead of being redrawn into a stranger."
+        },
+        {
+          "title": "Your house or street",
+          "body": "Front doors, cottages and landmarks make great pages for travel-loving kids. Straight lines and clear windows convert well."
+        },
+        {
+          "title": "A made-up scene",
+          "body": "\"A spaceship shaped like a cat over the moon\" or \"a tea party of woodland animals\": one vivid sentence is enough for the cloud model to draw a whole page."
+        },
+        {
+          "title": "A lesson topic",
+          "body": "Teachers turn tomorrow's topic, from the water cycle to a volcano or a historical portrait, into a page the class colours while they listen."
+        },
+        {
+          "title": "A birthday page",
+          "body": "Write \"a birthday cake with seven candles and a bunting banner\" and print it as a party activity. Colour it in before the cake comes out."
+        }
+      ]
+    },
+    {
+      "id": "use-cases",
+      "title": "What people use it for",
+      "body": "The same coloring page maker covers three very different jobs, from a rainy afternoon to a book listing.",
+      "items": [
+        {
+          "title": "Classroom and family time",
+          "body": "Teachers and parents turn a class photo, a school pet or a lesson topic into printable coloring pages in minutes. The photo path costs nothing, so a whole set of pages for one class is free."
+        },
+        {
+          "title": "Coloring books to sell",
+          "body": "KDP and Etsy sellers use the cloud plans to fill a whole book: text-to-page generation, batch book export as PDF, and commercial use rights on the Seller plan. Competitors such as ColoringBook AI also put commercial licensing on their higher tiers ([see their pricing](https://www.coloringbook.ai/pricing), read 29 Nov 2026)."
+        },
+        {
+          "title": "Personal gifts",
+          "body": "Turn a picture of your dog, your house or your partner into a coloring page and print it on a card. One photo, one page, done in minutes."
+        }
+      ],
+      "image": {
+        "src": "/images/classroom-coloring.png",
+        "alt": "A teacher watching children colour at a table",
+        "credit": "Anastasia Shuraeva via Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/teacher-looking-at-his-students-8467265/"
+      }
+    },
+    {
+      "id": "printing-tips",
+      "title": "Printing tips",
+      "body": "A little care at the printer makes the finished pages look professional.",
+      "items": [
+        {
+          "title": "Paper for markers",
+          "body": "Felt-tip markers bleed through ordinary copy paper. Print on a heavier sheet, or slip a spare sheet underneath before a child starts."
+        },
+        {
+          "title": "A test print first",
+          "body": "Print one page and hold it up: the outlines should read clearly from arm's length. If they look faint, raise the print darkness setting."
+        },
+        {
+          "title": "Print the set at once",
+          "body": "Once a page looks right, print the whole set for the class or the party in one go, and keep the file so you can reprint for the next group."
+        },
+        {
+          "title": "Bind simple books",
+          "body": "Fold five printed pages in half and staple the spine for an instant homemade book, no special equipment needed."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What to expect",
+      "body": "The free photo path is a real tool, not a demo. It has honest limits, and the paid plans exist to cover them.",
+      "items": [
+        {
+          "title": "Free means your device",
+          "body": "The free photo path runs in your browser, with no sign up and no page count. Cloud generation, from pages drawn from text to the sharper photo model, is not free anywhere on this site; it is what the paid plans sell."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I sell coloring books I make from these pages?",
+      "answer": "Yes. Commercial use rights come with the Seller plan, so you can sell print-on-demand books and listings built from your pages. The free tier covers personal use only."
+    },
+    {
+      "question": "What do I download when a page is ready?",
+      "answer": "A print-ready PNG or PDF. PNG suits quick home printing; PDF keeps the page at its exact size, which is what you want when you are laying out a whole book for KDP or Etsy."
+    },
+    {
+      "question": "Do I need an account to use it?",
+      "answer": "Not for the photo path: no sign up, no email, nothing to install. An account only enters the picture when you buy a plan, which comes with cloud generation and your monthly page allowance."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Coloring Page Generator",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Web",
+        "description": "Turn photos and text descriptions into printable black-and-white coloring pages. Photo conversion runs in the browser for free; cloud AI generation comes with paid plans.",
+        "offers": {
+          "@type": "AggregateOffer",
+          "lowPrice": "9",
+          "highPrice": "24",
+          "priceCurrency": "USD",
+          "offerCount": "2"
+        }
+      },
+      {
+        "@type": "Organization",
+        "name": "Coloring Page Generator",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "WebSite",
+        "name": "Coloring Page Generator",
+        "url": "https://site.example/"
+      }
+    ]
+  }
+}

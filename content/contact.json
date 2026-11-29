@@ -1,0 +1,50 @@
+{
+  "title": "Contact Coloring Page Generator",
+  "description": "Write to Coloring Page Generator through the message form: a result that looks wrong, a billing or plan question, or a privacy and deletion request.",
+  "h1": "Contact Coloring Page Generator",
+  "heroText": "The quickest way to reach the site is the message form on this page. Messages are read by the person who runs the site, and most get a reply within two working days.",
+  "ctas": [
+    {
+      "label": "Send a message",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "Three kinds of message reach this page. Whichever yours is, include the details listed so it can be acted on without a round of questions.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "If a photo-to-coloring-page or text to coloring page result came out broken, too dark or not what you asked for, include the exact input you gave and the result you expected. We regenerate or explain what happened."
+        },
+        {
+          "title": "Billing and plans",
+          "body": "For a charge, a plan change, or pages you could not use, include the email you paid with and the date of the charge. Refund requests follow the refund policy."
+        },
+        {
+          "title": "Privacy and deletion",
+          "body": "To ask what we hold about you or to have a message or purchase record deleted, say which email the request concerns. We delete on request."
+        }
+      ]
+    },
+    {
+      "id": "what-we-cannot-help-with",
+      "title": "What we cannot help with",
+      "body": "We cannot give legal advice on where AI-generated art can be sold or what you can claim rights over; check the marketplace's own rules before you list. We cannot fix problems with your printer, your browser or your device, and there is no phone line: everything runs through this form."
+    },
+    {
+      "id": "about-this-site",
+      "title": "Who you are writing to",
+      "body": "Coloring Page Generator is an independent site run by its owner, not a company with a support desk. That is why the form asks for details up front: one message with the input, the result and what you expected is usually enough to sort it out."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Contact Coloring Page Generator",
+    "url": "https://site.example/contact/"
+  }
+}

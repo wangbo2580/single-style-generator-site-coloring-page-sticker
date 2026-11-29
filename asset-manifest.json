@@ -1,0 +1,20 @@
+{
+  "available": [
+    "/images/cat-photo-tips.png",
+    "/images/classroom-coloring.png",
+    "/images/hero-coloring-table.png",
+    "/images/pet-photo-example.png",
+    "/images/printed-coloring-pages.png",
+    "/images/vision-manifest.json",
+    "/images/entities/free-vs-paid-where.svg",
+    "/images/entities/free-vs-paid-signup.svg",
+    "/images/entities/free-vs-paid-pages.svg",
+    "/images/entities/free-vs-paid-fit.svg",
+    "/images/entities/plan-free.svg",
+    "/images/entities/plan-creator.svg",
+    "/images/entities/plan-creator-yearly.svg",
+    "/images/entities/plan-seller.svg",
+    "/images/entities/plan-seller-yearly.svg"
+  ],
+  "missing": []
+}
