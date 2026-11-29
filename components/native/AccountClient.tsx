@@ -22,7 +22,7 @@ function formatDate(ms?: number): string {
 }
 
 export function AccountClient({ strings: s }: { strings: UiStrings }) {
-  const [state, setState] = useState<"loading" | "out" | "in" | "error">("loading");
+  const [state, setState] = useState<"loading" | "out" | "in" | "error">("out");
   const [me, setMe] = useState<Me | null>(null);
   const [notice, setNotice] = useState<"none" | "purchase" | "pending" | "failed">("none");
 

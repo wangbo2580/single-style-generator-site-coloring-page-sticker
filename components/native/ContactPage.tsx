@@ -25,21 +25,21 @@ export function ContactPage({
     <div className="site-page">
       <SiteHeader config={config} path={routePath} />
       <main id="main">
-        <div className="container">
+        <article className="container">
           <section className="section contact-hero">
             <h1>{content.h1}</h1>
             <p className="hero-lede">{renderInline(content.heroText, "contact-lede")}</p>
           </section>
           <div className="contact-info-row">
-            <div className="outline-card contact-info-card">
+            <div className="contact-info-col">
               <h2>{s.contact.asideTitle}</h2>
               <p>{s.contact.asideBody}</p>
             </div>
-            <div className="outline-card contact-info-card">
+            <div className="contact-info-col">
               <h2>{s.contact.includeTitle}</h2>
               <p>{s.contact.includeBody}</p>
             </div>
-            <div className="outline-card contact-info-card">
+            <div className="contact-info-col">
               <h2>{s.contact.linksTitle}</h2>
               <ul className="contact-links">
                 <li>
@@ -66,7 +66,7 @@ export function ContactPage({
           {content.sections?.length ? (
             <SectionList sections={content.sections as ReadonlyArray<SectionLike>} />
           ) : null}
-        </div>
+        </article>
       </main>
       <SiteFooter config={config} path={routePath} />
     </div>

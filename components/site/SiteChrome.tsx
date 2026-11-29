@@ -33,6 +33,7 @@ export function SiteHeader({
   const navLinks = (config.nav ?? []).filter((item) => item.href !== "/account/");
   return (
     <header className="site-header">
+      <a className="skip-link" href="#main">{s.chrome.skipToContent}</a>
       <div className="container header-bar">
         <a className="brand" href="/" aria-label={`${config.brandName} home`}>
           <span className="brand-mark" aria-hidden="true">

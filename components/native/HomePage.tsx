@@ -1,6 +1,6 @@
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { uiStringsFor } from "@/lib/ui-strings";
-import { renderInline, UpdatedLine } from "./PageBody";
+import { renderInline, SmartImg, UpdatedLine } from "./PageBody";
 import type { SectionLike } from "./PageBody";
 import { TextToColoringTool } from "./TextToColoringTool";
 import type { PageContent } from "@/lib/content";
@@ -34,13 +34,7 @@ function StepsRow({ sec, s }: { sec: SectionLike; s: Strings }) {
           ))}
         </ol>
         <figure className="section-figure steps-figure">
-          <img
-            src="/images/hero-coloring-table.png"
-            alt={s.home.stepsFigureAlt}
-            loading="lazy"
-            width={1880}
-            height={1244}
-          />
+          <SmartImg src="/images/hero-coloring-table.png" alt={s.home.stepsFigureAlt} />
           <figcaption>{s.home.stepsFigureCaption}</figcaption>
         </figure>
       </div>
@@ -69,13 +63,7 @@ function MediaRow({ sec, s }: { sec: SectionLike; s: Strings }) {
           ) : null}
         </div>
         <figure className="section-figure media-figure">
-          <img
-            src="/images/classroom-coloring.png"
-            alt={s.home.printFigureAlt}
-            loading="lazy"
-            width={1880}
-            height={1255}
-          />
+          <SmartImg src="/images/classroom-coloring.png" alt={s.home.printFigureAlt} />
           <figcaption>{s.home.printFigureCaption}</figcaption>
         </figure>
       </div>
@@ -144,13 +132,7 @@ function UseCasesRow({ sec, s }: { sec: SectionLike; s: Strings }) {
           ) : null}
         </div>
         <figure className="section-figure media-figure">
-          <img
-            src="/images/printed-coloring-pages.png"
-            alt={s.home.useCasesFigureAlt}
-            loading="lazy"
-            width={975}
-            height={1300}
-          />
+          <SmartImg src="/images/printed-coloring-pages.png" alt={s.home.useCasesFigureAlt} />
           <figcaption>{s.home.useCasesFigureCaption}</figcaption>
         </figure>
       </div>
@@ -205,13 +187,7 @@ export function HomePage({
                   </li>
                 </ul>
                 <figure className="section-figure aside-figure">
-                  <img
-                    src="/images/pet-photo-example.png"
-                    alt={s.home.asideFigureAlt}
-                    loading="lazy"
-                    width={1880}
-                    height={1253}
-                  />
+                  <SmartImg src="/images/pet-photo-example.png" alt={s.home.asideFigureAlt} />
                   <figcaption>{s.home.asideFigureCaption}</figcaption>
                 </figure>
               </div>
@@ -223,6 +199,28 @@ export function HomePage({
             {sections.map((sec) =>
               sec.id === "how-it-works" ? (
                 <StepsRow sec={sec} s={s} key={sec.id} />
+              ) : sec.id === "choosing-photos" ? (
+                <section id="choosing-photos" className="section sec-choosing-photos" key={sec.id}>
+                <div className="media-row">
+                  <div className="media-copy">
+                    {sec.body ? <p className="prose">{renderInline(sec.body, `${sec.id}-body`)}</p> : null}
+                    <ul className="quiet-list">
+                      {(sec.items ?? []).map((it, i) => {
+                        const item = it as ItemLike;
+                        return (
+                          <li key={i}>
+                            <strong>{item.title}</strong> — {item.body}
+                          </li>
+                        );
+                      })}
+                    </ul>
+                  </div>
+                  <figure className="section-figure media-figure">
+                    <SmartImg src="/images/cat-photo-tips.png" alt={s.home.tipFigureAlt} />
+                    <figcaption>{s.home.tipFigureCaption}</figcaption>
+                  </figure>
+                </div>
+                </section>
               ) : sec.id === "print-ready" ? (
                 <MediaRow sec={sec} s={s} key={sec.id} />
               ) : sec.id === "limits" ? (

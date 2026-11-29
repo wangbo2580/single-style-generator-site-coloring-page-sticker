@@ -1,4 +1,20 @@
 import type { ReactNode } from "react";
+import { imageDerivatives } from "@/lib/images";
+
+/** SmartImg: a <picture> carrying the build's AVIF/WebP derivatives when the
+ *  image manifest has them for src, falling back to the original file. */
+export function SmartImg({ src, alt, className }: { src: string; alt: string; className?: string }) {
+  const der = imageDerivatives(src);
+  if (!der) return <img src={src} alt={alt} className={className} loading="lazy" />;
+  return (
+    <picture>
+      {der.sources.map((source) => (
+        <source key={source.type} type={source.type} srcSet={source.srcSet} sizes="(min-width: 760px) 462px, calc(100vw - 40px)" />
+      ))}
+      <img src={src} alt={alt} width={der.width} height={der.height} className={className} loading="lazy" />
+    </picture>
+  );
+}
 
 /** Minimal structural shape of an approved section; content.* sections are
  *  structurally compatible with this. */

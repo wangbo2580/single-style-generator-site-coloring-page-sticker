@@ -7,10 +7,12 @@ import { handlePlan, handleCheckout, handleReturn, handlePortal, handleWebhook }
 import { handleStart, handleCallback, handleMe, handleLogout } from "./auth.mjs";
 import { handleContact } from "./contact.mjs";
 import { handleEvents } from "./events.mjs";
+import { ensureSchema } from "./schema.mjs";
 
 export async function handleApiRequest(request, env) {
   const db = env.DB;
   if (!db) return json(request, 503, { error: "storage_unavailable" });
+  await ensureSchema(db);
   const url = new URL(request.url);
   const path = url.pathname.replace(/\/+$/, "") || "/api";
   switch (path) {

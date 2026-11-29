@@ -27,11 +27,11 @@
         },
         {
           "title": "The outline is drawn in your browser",
-          "body": "The tool reduces the picture to its edges and turns them into black-and-white line art, the way a coloring book artist would trace it. An edge preview appears the moment the lines exist, and six line styles — Classic outline, Bold lines, Fine detail, Sketch, Comic and Simplified — retrace the same photo, each with its own thumbnail to compare."
+          "body": "The tool reduces the picture to its edges and turns them into black-and-white line art, the way a coloring book artist would trace it. An edge preview appears the moment the lines exist, and six line styles, from faint pencil-sketch lines to heavy comic outlines, retrace the same photo so you can pick the one that reads best on paper."
         },
         {
           "title": "Print or save the page",
-          "body": "Drag the before/after slider to check the likeness, then take the page away: download it as a PNG, save a PDF sized for Letter or A4, print it straight away, or copy a share link that reopens this page with your style picked. Downloads are print-ready sheets with a drawing margin, composed at 300 DPI."
+          "body": "Drag the before/after slider to check the likeness, then take the page away: download it as a PNG, save a PDF sized for Letter or A4, print it straight away, or copy a share link that reopens this page with your style picked. Sheets are composed at 300 DPI with a margin sized for the paper's unprintable edge, so no line clips at the printer."
         }
       ]
     },
@@ -99,11 +99,6 @@
         "name": "Coloring Page Generator",
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Any",
-        "offers": {
-          "@type": "Offer",
-          "price": "6.99",
-          "priceCurrency": "USD"
-        },
         "description": "Turns photos into printable black-and-white line-art coloring pages on the visitor's own device, with an optional cloud generator for text descriptions."
       },
       {

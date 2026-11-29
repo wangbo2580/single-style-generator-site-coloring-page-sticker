@@ -23,7 +23,7 @@
       "steps": [
         {
           "title": "Add a photo or a description",
-          "body": "Pick a picture from your device on the photo page, or type what the page should show in the box above, like \"a sailboat on a calm lake with two seagulls\". The example chips fill the box and start a drawing in one press."
+          "body": "Pick a picture from your device on the photo page, or type what the page should show in the box above, like \"a sailboat on a calm lake with two seagulls\"."
         },
         {
           "title": "Get clean line art",
@@ -31,7 +31,7 @@
         },
         {
           "title": "Print it or save it",
-          "body": "Download the page as a PNG, print it from the browser, or save a PDF sized for Letter or A4 paper — as many copies as you need."
+          "body": "Pages are drawn at print resolution — crisp black lines on white, sized to standard paper — so what comes off a home printer looks as clean as what is on screen."
         }
       ]
     },
@@ -76,7 +76,7 @@
     {
       "id": "print-ready",
       "title": "Print-ready pages",
-      "body": "Every result can leave as a PNG download, a direct print, or a PDF sized for Letter or A4 paper, and photo pages are composed as print-ready sheets with a drawing margin. Three habits make the printed page look its best:",
+      "body": "The pages this tool makes are meant for paper, not just the screen. Three habits make the printed page look its best:",
       "items": [
         {
           "title": "Plain paper is fine",
@@ -166,13 +166,7 @@
         "name": "Coloring Page Generator",
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
-        "description": "Turns photos into printable line-art coloring pages in the browser and generates pages from text descriptions on the paid plans.",
-        "offers": {
-          "@type": "AggregateOffer",
-          "lowPrice": "6.99",
-          "highPrice": "24.99",
-          "priceCurrency": "USD"
-        }
+        "description": "Turns photos into printable line-art coloring pages in the browser and generates pages from text descriptions on the paid plans."
       },
       {
         "@type": "FAQPage",

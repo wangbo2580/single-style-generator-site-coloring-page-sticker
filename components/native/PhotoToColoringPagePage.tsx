@@ -1,6 +1,6 @@
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { uiStringsFor } from "@/lib/ui-strings";
-import { SectionList, renderInline, UpdatedLine } from "./PageBody";
+import { SectionList, SmartImg, renderInline, UpdatedLine } from "./PageBody";
 import type { SectionLike } from "./PageBody";
 import { PhotoToLineArtTool } from "./PhotoToLineArtTool";
 import type { PageContent } from "@/lib/content";
@@ -25,7 +25,7 @@ export function PhotoToColoringPagePage({
     <div className="site-page">
       <SiteHeader config={config} path={routePath} />
       <main id="main" className="photo-main container">
-        <link rel="preload" as="script" href="/runtime/opencvjs/opencv.js" />
+        <article>
         <section className="hero hero-photo">
           <h1>{content.h1}</h1>
           <p className="lede">{renderInline(content.heroText, "photo-lede")}</p>
@@ -67,6 +67,7 @@ export function PhotoToColoringPagePage({
             <SectionList sections={content.sections as ReadonlyArray<SectionLike>} />
           </div>
         ) : null}
+        </article>
       </main>
       <SiteFooter config={config} path={routePath} />
     </div>

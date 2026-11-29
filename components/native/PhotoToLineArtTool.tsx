@@ -318,7 +318,7 @@ export function PhotoToLineArtTool({ strings: s }: { strings: UiStrings }) {
   const stageNames = [t.stageRead, t.stageEdges, t.stageLines, t.stagePage];
 
   return (
-    <section className="tool-card photo-tool" aria-label={t.choose}>
+    <section className="tool-card photo-tool" data-capability="photo-to-line-art" data-operation="convert" aria-label={t.choose} data-state={error ? "error" : phase === "done" ? "success" : phase === "working" ? "working" : "empty"}>
       <div
         className={`upload-zone${dragOver ? " drag-over" : ""}`}
         onDragOver={(e) => {
@@ -356,7 +356,7 @@ export function PhotoToLineArtTool({ strings: s }: { strings: UiStrings }) {
         )}
         <input
           ref={fileInputRef}
-          id="photo-input"
+          id="photo-input" data-tool-input="photo"
           type="file"
           accept="image/*"
           aria-label={t.choose}
@@ -373,13 +373,16 @@ export function PhotoToLineArtTool({ strings: s }: { strings: UiStrings }) {
           {t.stylesLabel}
         </label>
         <select
-          id="photo-style"
+          id="photo-style" data-tool-input="style"
           className="tool-select"
-          value={style}
-          onChange={(e) => switchStyle(e.target.value as LineStyle)}
+          value={LINE_STYLES.find((x) => x.value === style)?.label ?? LINE_STYLES[0].label}
+          onChange={(e) => {
+            const hit = LINE_STYLES.find((x) => x.label === e.target.value);
+            if (hit) switchStyle(hit.value as LineStyle);
+          }}
         >
           {LINE_STYLES.map((l) => (
-            <option key={l.value} value={l.value}>
+            <option key={l.value} value={l.label}>
               {l.label}
             </option>
           ))}
@@ -387,7 +390,7 @@ export function PhotoToLineArtTool({ strings: s }: { strings: UiStrings }) {
         <button
           type="button"
           className="btn-primary convert-btn"
-          data-tool-primary
+          data-jtbd-action
           aria-disabled={phase === "working" || !fileName ? "true" : undefined}
           onClick={() => {
             if (phase === "working") return;
@@ -433,7 +436,7 @@ export function PhotoToLineArtTool({ strings: s }: { strings: UiStrings }) {
         </div>
       ) : null}
 
-      <div className="compare-wrap" hidden={phase !== "done"}>
+      <div className="compare-wrap" data-tool-output hidden={phase !== "done"}>
         <div className="compare">
           <canvas ref={photoCanvasRef} className="compare-img" role="img" aria-label={t.photoLabel} />
           <div className="compare-art" style={{ clipPath: `inset(0 0 0 ${comparePos}%)` }}>
@@ -506,7 +509,7 @@ export function PhotoToLineArtTool({ strings: s }: { strings: UiStrings }) {
         ) : null}
 
         <div className="thumb-strip">
-          <h4 className="thumb-title">{t.thumbsLabel}</h4>
+          <p className="thumb-title">{t.thumbsLabel}</p>
           <div className="thumb-row">
             {LINE_STYLES.map((l) => {
               const th = thumbs[l.value];

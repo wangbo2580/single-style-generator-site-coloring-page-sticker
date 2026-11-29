@@ -10,6 +10,7 @@ export type UiStrings = {
     signOut: string;
     account: string;
     mainNav: string;
+    skipToContent: string;
     signInStarting: string;
     tagline: string;
   };
@@ -73,6 +74,8 @@ export type UiStrings = {
     asideFigureAlt: string;
     useCasesFigureCaption: string;
     useCasesFigureAlt: string;
+    tipFigureCaption: string;
+    tipFigureAlt: string;
     examples: string[];
   };
   photoTool: {
@@ -216,6 +219,7 @@ const en: UiStrings = {
     signOut: "Sign out",
     account: "Account",
     mainNav: "Main",
+    skipToContent: "Skip to content",
     signInStarting: "Starting sign-in…",
     tagline: "Printable coloring pages from your photos and your words. The photo path runs free, right in your browser.",
   },
@@ -240,7 +244,7 @@ const en: UiStrings = {
     errorAuthTitle: "One more step: your account",
     errorAuth: "Pages from descriptions are drawn in the cloud, and cloud drawing comes with a paid plan. Sign in, or see the plans — the photo tool stays free.",
     errorKeyTitle: "Cloud drawing isn't connected yet",
-    errorKey: "The image model isn't linked to this site yet, so descriptions can't be drawn at the moment. The photo tool stays free in your browser meanwhile.",
+    errorKey: "The image model isn't linked to this site yet, so descriptions can't be drawn at the moment. The photo converter stays free in your browser meanwhile — and once drawing is connected, every finished page downloads as a PNG.",
     errorQuota: "You've used every page in your plan this month. They refill on your billing date.",
     errorRate: "That's a little too fast for the drawing service. Wait a few seconds and try again.",
     errorServer: "The drawing service didn't answer just now. Nothing was charged — try again.",
@@ -278,6 +282,8 @@ const en: UiStrings = {
     asideFigureCaption: "The photo path's kind of input: a sharp subject on a plain background traces into clean outlines.",
     asideFigureAlt: "Black-and-white close-up of a white dog's face against a plain background.",
     useCasesFigureCaption: "The extra mile some makers go: printed pages stitched by hand into a small book to sell or give.",
+    tipFigureCaption: "The kind of photo the tips point at: one sharp subject filling the frame against a plain red blanket, so every fur edge becomes a line worth colouring.",
+    tipFigureAlt: "Close-up photo of a tabby cat's face against a plain red blanket, a single sharp subject with a simple background.",
     useCasesFigureAlt: "A thick, hand-stitched stack of cream-coloured paper bound as a small book.",
     examples: [
       "a tractor in a cornfield with a barn",
@@ -303,7 +309,7 @@ const en: UiStrings = {
     errorNoPhoto: "Choose a photo to convert — it stays on your device.",
     errorType: "That file isn't a picture we can read. Try a JPG, PNG or WebP.",
     errorSize: "That picture is very large. Try one under 40 MB.",
-    stylesLabel: "Line style",
+    stylesLabel: "Outline style",
     convertAgain: "Convert again",
     photoLabel: "Photo",
     artLabel: "Coloring page",

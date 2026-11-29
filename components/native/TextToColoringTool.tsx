@@ -171,11 +171,11 @@ export function TextToColoringTool({ strings: s }: { strings: UiStrings }) {
   };
 
   return (
-    <section className="tool-card" aria-label={t.cardLabel}>
+    <section className="tool-card" data-capability="text-to-coloring-page" data-operation="generate" aria-label={t.cardLabel} data-state={error ? "error" : phase === "done" ? "success" : phase === "working" ? "working" : "empty"}>
       <label className="field-label" htmlFor="cg-description">
         {t.cardLabel}
       </label>
-      <textarea
+      <textarea data-tool-input="description"
         id="cg-description"
         className="tool-textarea"
         placeholder={t.placeholder}
@@ -202,7 +202,7 @@ export function TextToColoringTool({ strings: s }: { strings: UiStrings }) {
         <button
           type="button"
           className="btn-primary generate-btn"
-          data-tool-primary
+          data-jtbd-action
           aria-disabled={phase === "working" || !ready ? "true" : undefined}
           onClick={onPrimary}
         >
@@ -264,7 +264,7 @@ export function TextToColoringTool({ strings: s }: { strings: UiStrings }) {
       ) : null}
 
       {phase === "done" && resultUrl ? (
-        <div className="result done" data-state="result">
+        <div className="result done" data-state="result" data-tool-output>
           <h3 className="result-title">{t.resultTitle}</h3>
           <figure className="result-figure">
             <img src={resultUrl} alt={`${t.resultAltPrefix}: ${resultDesc}`} width={1024} height={1024} />

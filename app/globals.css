@@ -51,7 +51,8 @@
 /* photo-to-line-art tool + tool internals */
 .field-hint{margin:2px 0 10px;font-size:14px;color:#5c564e}
 .example-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
-.example-chips .chip{font-size:13px;padding:6px 12px;min-height:32px}
+.example-chips .chip{font-size:14px;padding:8px 14px;min-height:40px}
+.example-chips .chip{cursor:pointer}
 .generate-row{display:flex;gap:12px;align-items:stretch;margin:4px 0 10px}
 .generate-btn{flex:1;min-height:52px;font-size:17px}
 .convert-row{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:14px 0 10px}
