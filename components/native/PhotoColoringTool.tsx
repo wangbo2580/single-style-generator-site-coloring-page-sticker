@@ -260,6 +260,24 @@ export default function PhotoColoringTool({ s, privacy, options }: Props) {
     }
   }, [busy, s.photo.errDecode, style]);
 
+  const runExample = useCallback(async () => {
+    if (busy) return;
+    try {
+      const res = await fetch("/samples/tabby-cat-cc0.jpg");
+      if (!res.ok) throw new Error("sample_unavailable");
+      const blob = await res.blob();
+      const file = new File([blob], "tabby-cat-cc0.jpg", { type: blob.type || "image/jpeg" });
+      const list = new DataTransfer();
+      list.items.add(file);
+      onFiles(list.files);
+      if (fileRef.current) {
+        setTimeout(() => void convert(), 0);
+      }
+    } catch {
+      setStop({ kind: "error", message: s.photo.errSample });
+    }
+  }, [busy, convert, onFiles, s.photo.errSample]);
+
   const onPrimary = useCallback(() => {
     if (!fileRef.current) {
       pickFile();
@@ -402,6 +420,29 @@ export default function PhotoColoringTool({ s, privacy, options }: Props) {
         </button>
       </div>
 
+      {photoUrl ? null : (
+        <div className="example-row">
+          <button
+            type="button"
+            className="quiet-link"
+            data-shipsite-example
+            onClick={() => void runExample()}
+          >
+            {s.photo.tryExample}
+          </button>
+          <p className="example-credit" data-shipsite-example-credit>
+            Sample photo: “Tabby cat with blue eyes” by AdinaVoicu,{" "}
+            <a
+              href="https://commons.wikimedia.org/wiki/File:Tabby_cat_with_blue_eyes-3336579.jpg"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Wikimedia Commons (CC0)
+            </a>
+          </p>
+        </div>
+      )}
+
       <div className={`working${phase === "working" ? " is-live" : ""}`} role="status">
         <p className="stage">
           {phase === "working" ? stageLines[Math.min(stage, STAGES - 1)] : phase === "done" ? s.sheet.resultCaption : ""}
@@ -440,6 +481,7 @@ export default function PhotoColoringTool({ s, privacy, options }: Props) {
               <span>{s.sheet.compareBefore}</span>
               <input
                 type="range"
+                tabIndex={0}
                 min={0}
                 max={100}
                 value={compare}

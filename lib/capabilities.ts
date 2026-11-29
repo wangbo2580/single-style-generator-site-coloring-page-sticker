@@ -96,7 +96,7 @@ export const capabilityContracts: CapabilityContract[] = [
       }
     ],
     "states": {
-      "idle": "Textarea waits for a description; the primary reads 'Draw the coloring page'",
+      "idle": "Input waits for a description; the primary reads 'Draw the coloring page'",
       "working": "Progress names sending/drawing with elapsed seconds",
       "success": "The sheet appears with PNG, PDF and Print",
       "error": "An honest notice names it (not connected, quota, moderation or network), never a fake sheet",

@@ -9,7 +9,7 @@
 // tool shows its honest not-connected state (with the free photo converter
 // pointed at), never a fake result.
 //
-// QA hooks: the textarea carries data-tool-input="description", the primary
+// QA hooks: the description input carries data-tool-input="description", the primary
 // button data-primary, the result/error container data-tool-output.
 
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -38,7 +38,7 @@ export default function TextTool({ s, placeholder, privacy }: Props) {
   const [elapsed, setElapsed] = useState(0);
   const [sheetNote, setSheetNote] = useState<string | null>(null);
 
-  const areaRef = useRef<HTMLTextAreaElement | null>(null);
+  const areaRef = useRef<HTMLInputElement | null>(null);
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const sheetRef = useRef<HTMLCanvasElement | null>(null);
   const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
@@ -174,15 +174,21 @@ export default function TextTool({ s, placeholder, privacy }: Props) {
       <span className="paper-tab">{s.text.paperTab}</span>
 
       <label className="field-label" htmlFor="description">{s.text.label}</label>
-      <textarea
+      <input
         ref={areaRef}
         id="description"
         name="description"
+        type="text"
         data-tool-input="description"
-        rows={4}
         value={description}
         placeholder={placeholder ?? "a sailboat on a calm lake with two seagulls"}
         onChange={(event) => setDescription(event.target.value)}
+        onKeyDown={(event) => {
+          if (event.key === "Enter" && !event.nativeEvent.isComposing) {
+            event.preventDefault();
+            void submit();
+          }
+        }}
       />
 
       <div className="tool-controls">

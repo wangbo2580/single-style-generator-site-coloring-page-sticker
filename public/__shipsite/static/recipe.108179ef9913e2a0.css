@@ -288,3 +288,15 @@ table.sheet-table td a{color:var(--secondary)}
   .result-actions .btn-secondary{flex:1 1 auto;justify-content:center}
   .compare{gap:8px}
 }
+
+/* text tool single-line input + example credit (repair) */
+.tool-card input[type="text"]{width:100%;background:#fff;border:2px solid var(--text);border-radius:var(--radius-control);padding:10px 14px;font:inherit;font-size:16.5px;color:var(--text);}
+.tool-card input[type="text"]:hover{border-color:var(--accent)}
+.tool-card input[type="text"]:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+.example-row{margin-top:12px}
+.example-credit{margin:6px 0 0;font-size:12.5px;line-height:1.5;color:#6b6257}
+.example-credit a{color:inherit}
+.home-text-tool{margin-top:56px}
+.tool-card [data-primary]:hover,.tool-card [data-choose]:hover{filter:brightness(.93)}
+.quiet-link:hover{text-decoration-thickness:2px}
+@media (min-width:900px){.result-canvas-wrap canvas{max-height:38vh;width:auto;max-width:100%}}

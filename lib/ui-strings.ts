@@ -43,6 +43,8 @@ const en = {
     startOver: "Start over",
     errUnsupported: "That file isn't a photo we can read. Choose a JPG, PNG or WebP image.",
     errTooLarge: "That image is very large. Choose one under 40 MB.",
+    tryExample: "Try a sample photo",
+    errSample: "The sample photo could not be loaded. Try one of your own photos.",
     errDecode: "The photo couldn't be read. Try a different image.",
   },
   text: {

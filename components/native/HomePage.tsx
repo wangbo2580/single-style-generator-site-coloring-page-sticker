@@ -7,6 +7,7 @@ import type { NativeRouteProps } from "./registry";
 import { SiteFooter, SiteHeader } from "../site/SiteChrome";
 import { FaqList, RichText, Section, splitLead } from "./Section";
 import PhotoColoringTool from "./PhotoColoringTool";
+import TextTool from "./TextTool";
 import { uiStringsFor } from "../../lib/ui-strings";
 
 export default function HomePage({ route, content, config }: NativeRouteProps) {
@@ -46,6 +47,11 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
             </ul>
           </aside>
         </div>
+
+        <section className="container home-text-tool" id="text-tool">
+          <h2>Generate from a description</h2>
+          <TextTool s={s} />
+        </section>
 
         <div className="sections">
           {(content.sections ?? []).map((section) => (

@@ -24,6 +24,21 @@ async function photoRun(route, label, vp, shot, deep) {
   const card = page.locator('[data-tool="photo-to-coloring-page"]');
   const primary = card.locator("[data-primary]");
   add(`${label} primary not-ready`, (await primary.getAttribute("aria-disabled")) === "true", "empty input");
+  const credit = (await card.locator("[data-shipsite-example-credit]").textContent()) || "";
+  const creditHref = (await card.locator("[data-shipsite-example-credit] a").getAttribute("href")) || "";
+  add(`${label} example credited CC0`, /commons\.wikimedia\.org/.test(creditHref) && /CC0/i.test(credit), credit.trim().slice(0, 60));
+  await card.locator("[data-shipsite-example]").click();
+  await page.waitForSelector('[data-tool="photo-to-coloring-page"][data-state="result"]', { timeout: 60000 });
+  const exFrac = await page.evaluate(() => {
+    const c = document.querySelector('[data-tool="photo-to-coloring-page"] canvas');
+    const d = c.getContext("2d").getImageData(0, 0, c.width, c.height).data;
+    let dark = 0, n = 0;
+    for (let i = 0; i < d.length; i += 4) { n++; if (d[i] < 100 && d[i + 1] < 100 && d[i + 2] < 100) dark++; }
+    return dark / n;
+  });
+  add(`${label} example one-press run`, exFrac > 0.004 && exFrac < 0.5, `dark ${(exFrac * 100).toFixed(1)}%`);
+  await page.locator(".result-actions .quiet-link").click();
+  await page.waitForSelector('[data-tool="photo-to-coloring-page"] .drop-zone', { state: "visible", timeout: 10000 });
   const t0 = Date.now();
   // aria-disabled=true is "not enabled" for Playwright actionability; a visitor's press still fires, so press the way a press fires:
   const [ch] = await Promise.all([page.waitForEvent("filechooser", { timeout: 8000 }), primary.evaluate((el) => el.click())]);
@@ -61,9 +76,14 @@ async function photoRun(route, label, vp, shot, deep) {
     await setRange(page, 100);
     const o100 = (await page.locator(".compare output").textContent())?.trim();
     add("compare output reads", /art|100/i.test(o100 || ""), `@100="${o100}"`);
-    await page.selectOption(".tool-controls select", "bold");
+    const sel = page.locator(".tool-controls select");
+    const cur = await sel.inputValue();
+    const opts = await sel.locator("option").evaluateAll((os) => os.map((o) => o.value));
+    const next = opts.find((v) => v !== cur) ?? cur;
+    await sel.selectOption(next);
+    await page.waitForFunction(() => document.querySelector('[data-tool="photo-to-coloring-page"]').dataset.state === "working", null, { timeout: 15000 });
     await page.waitForFunction(() => document.querySelector('[data-tool="photo-to-coloring-page"]').dataset.state === "result", null, { timeout: 60000 });
-    add("style change re-runs", true, "bold -> result");
+    add("style change re-runs", true, `${cur} -> ${next} -> working -> result`);
     await page.locator(".result-actions .quiet-link").click();
     await page.waitForSelector('[data-tool="photo-to-coloring-page"] .drop-zone', { state: "visible", timeout: 5000 });
     add("start over", true, "drop zone back");
@@ -108,16 +128,16 @@ await photoRun("/", "phone/home", { viewport: { width: 390, height: 844 }, isMob
   await page.goto(BASE + "/text-to-coloring-page/", { waitUntil: "networkidle" });
   const card = page.locator('[data-tool="text-to-coloring-page"]');
   const primary = card.locator("[data-primary]");
-  add("text not-ready empty", (await primary.getAttribute("aria-disabled")) === "true", "empty textarea");
-  await card.locator("textarea").fill("A friendly robot teaching a class of children about the planets, thick outlines, full page scene");
+  add("text not-ready empty", (await primary.getAttribute("aria-disabled")) === "true", "empty input");
+  await card.locator('[data-tool-input="description"]').fill("A friendly robot teaching a class of children about the planets, thick outlines, full page scene");
   add("text primary ready", (await primary.getAttribute("aria-disabled")) === null, "text filled");
   await primary.click();
   await page.waitForSelector('[data-tool="text-to-coloring-page"] .tool-notice', { timeout: 15000 });
   const notice = page.locator('[data-tool="text-to-coloring-page"] .tool-notice');
   const txt = ((await notice.textContent()) || "").replace(/\s+/g, " ");
   add("text honest state visible", (await notice.isVisible()) && txt.length > 20, txt.slice(0, 100));
-  const resShown = await page.locator('[data-tool="text-to-coloring-page"] .result').isVisible().catch(() => false);
-  add("no empty sheet beside notice", !resShown, `result visible=${resShown}`);
+  const st = await page.getAttribute('[data-tool="text-to-coloring-page"]', "data-state");
+  add("honest state, no fake success", st !== "done", `state=${st ?? "none"}`);
   await page.screenshot({ path: "shots/text-notice.jpg", type: "jpeg", quality: 70 });
   await page.close();
 }
