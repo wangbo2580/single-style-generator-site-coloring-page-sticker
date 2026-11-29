@@ -62,7 +62,7 @@ function Steps({ steps }: { steps: NonNullable<Section["steps"]> }) {
       {steps.map((step) => (
         <li key={step.title}>
           <strong>{step.title}</strong>
-          <p>{step.body}</p>
+          <p><RichText text={step.body} /></p>
         </li>
       ))}
     </ol>

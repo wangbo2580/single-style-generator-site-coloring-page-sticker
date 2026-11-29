@@ -20,18 +20,20 @@ export default function PhotoToColoringPagePage({ route, content, config }: Nati
           <p className="lede"><RichText text={lead} /></p>
         </section>
 
-        <div className="tool-col container">
-          <PhotoColoringTool
-            s={s}
-            privacy={
-              <>
-                Runs entirely in your browser — your photo is never uploaded. The cloud-drawn text
-                generator is separate.{" "}
-                <a href="/text-to-coloring-page/">See how text pages work</a>.
-              </>
-            }
-          />
-          {follow ? <p className="tool-follow"><RichText text={follow} /></p> : null}
+        <div className="container">
+          <div className="tool-col">
+            <PhotoColoringTool
+              s={s}
+              privacy={
+                <>
+                  Runs entirely in your browser — your photo is never uploaded. The cloud-drawn text
+                  generator is separate.{" "}
+                  <a href="/text-to-coloring-page/">See how text pages work</a>.
+                </>
+              }
+            />
+            {follow ? <p className="tool-follow"><RichText text={follow} /></p> : null}
+          </div>
         </div>
 
         <article>

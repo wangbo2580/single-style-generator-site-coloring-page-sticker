@@ -19,9 +19,11 @@ export default function TextToColoringPagePage({ route, content, config }: Nativ
           <p className="lede"><RichText text={lead} /></p>
         </section>
 
-        <div className="tool-col container">
-          <TextTool s={s} />
-          {follow ? <p className="tool-follow"><RichText text={follow} /></p> : null}
+        <div className="container">
+          <div className="tool-col">
+            <TextTool s={s} />
+            {follow ? <p className="tool-follow"><RichText text={follow} /></p> : null}
+          </div>
         </div>
 
         <article>
