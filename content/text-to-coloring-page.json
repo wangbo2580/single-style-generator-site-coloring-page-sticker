@@ -1,8 +1,8 @@
 {
   "title": "Text to Coloring Page Generator – AI Line Art",
-  "description": "Describe any scene and get a printable black-and-white coloring page. The free generator draws line art from your text; paid plans add cloud pages for books and selling.",
+  "description": "Describe any scene and get a printable black-and-white coloring page. Pages drawn from your text are generated in the cloud and come with the paid plans for books and selling.",
   "h1": "Text to Coloring Page Generator",
-  "heroText": "Type what you want to color – a space rocket, a dinosaur at a birthday party, your street in autumn – and the generator draws it as a black-and-white line-art coloring page you can print. The free generator runs in your browser, with no sign-up and nothing to install.",
+  "heroText": "Type what you want to color – a space rocket, a dinosaur at a birthday party, your street in autumn – and the generator draws it as a black-and-white line-art coloring page you can print. Pages are drawn in the cloud with the paid plans; the photo converter is the free part of the site and runs on your own device.",
   "ctas": [
     {
       "label": "Generate my coloring page",
@@ -64,8 +64,8 @@
     },
     {
       "id": "free-vs-paid",
-      "title": "Free generator and paid cloud pages",
-      "body": "You can use this site two ways. The free generator draws in your browser with no sign-up and no count. The paid plans add cloud page generation – a stronger cloud model with higher detail – in monthly page allowances for people making books or selling pages.",
+      "title": "What is free and what is paid",
+      "body": "You can use this site two ways. The photo converter is free: it runs on your own device, with no sign-up and no count. Drawing pages from text happens on the site's server with a cloud model, and it comes with the paid plans in monthly page allowances for people making books or selling pages.",
       "items": [
         {
           "title": "What competitors charge",
@@ -73,9 +73,10 @@
         }
       ],
       "table": {
-        "caption": "How the free generator and the paid plans differ",
+        "caption": "How the free converter and the paid plans differ",
         "columns": [
-          "Free generator",
+          "",
+          "Photo converter",
           "Creator plan",
           "Seller plan"
         ],
@@ -83,8 +84,9 @@
           {
             "cells": [
               "Where it runs",
-              "In your browser, on your device",
-              "Cloud generation"
+              "On your device, in your browser",
+              "On the site's server",
+              "On the site's server"
             ],
             "status": "working",
             "recordKey": "free-vs-paid-where",
@@ -94,6 +96,7 @@
             "cells": [
               "Sign-up",
               "None",
+              "With purchase",
               "With purchase"
             ],
             "status": "working",
@@ -104,7 +107,8 @@
             "cells": [
               "Monthly cloud pages",
               "None",
-              "200"
+              "200",
+              "800"
             ],
             "status": "working",
             "recordKey": "free-vs-paid-pages",
@@ -112,9 +116,21 @@
           },
           {
             "cells": [
+              "Commercial use",
+              "No",
+              "No",
+              "Yes, including Amazon KDP"
+            ],
+            "status": "working",
+            "recordKey": "free-vs-paid-commercial",
+            "observedAt": "2026-11-29"
+          },
+          {
+            "cells": [
               "Best for",
-              "Trying the tool, personal sheets",
-              "Regular family printing"
+              "Turning your photos into sheets",
+              "Regular family printing",
+              "Sellers making coloring books"
             ],
             "status": "working",
             "recordKey": "free-vs-paid-fit",
@@ -139,15 +155,15 @@
         },
         {
           "title": "Rights",
-          "body": "Commercial use of generated pages belongs to the paid plans. The pricing page and the terms page spell out what each plan allows."
+          "body": "Commercial use of generated pages belongs to the Seller plan, which covers selling, including on Amazon KDP. The pricing page and the terms page spell out what each plan allows."
         }
       ]
     }
   ],
   "faq": [
     {
-      "question": "What does the free text generator cost?",
-      "answer": "Nothing. It runs in your browser with no sign-up and no daily limit on using it. Cloud page generation – the paid plans – is what costs money, starting at $9 a month for 200 cloud pages on the Creator plan."
+      "question": "Is drawing pages from text free?",
+      "answer": "No. Pages drawn from text are generated in the cloud on the site's server, and cloud drawing is what the paid plans sell: Creator is $9 a month for 200 cloud pages, Seller is $24 for 800. The free tier is the photo converter, which runs on your own device with no sign-up and no count."
     },
     {
       "question": "How specific should my description be?",
@@ -155,7 +171,7 @@
     },
     {
       "question": "Can I use pages I generate commercially?",
-      "answer": "Commercial use, such as selling books on Amazon KDP, is included with the paid plans. The free generator is for personal use. The terms page states this in full."
+      "answer": "Commercial use, such as selling coloring books on Amazon KDP, comes with the Seller plan. Creator and the free photo converter cover personal and classroom use. The terms page states this in full."
     },
     {
       "question": "Is this like the photo converter?",
@@ -163,7 +179,7 @@
     },
     {
       "question": "Do generated pages have watermarks?",
-      "answer": "No. Pages download clean, as a PDF download ready for printing, on the free generator and the paid plans alike."
+      "answer": "No. Every page downloads clean and ready to print: the photo converter gives A4 PNG and PDF at 300 DPI, and cloud pages come down as PNG or PDF with no watermark on any plan."
     }
   ],
   "schema": {
@@ -175,9 +191,11 @@
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
         "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
+          "@type": "AggregateOffer",
+          "lowPrice": "9",
+          "highPrice": "24",
+          "priceCurrency": "USD",
+          "offerCount": "2"
         }
       },
       {
@@ -185,10 +203,10 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "What does the free text generator cost?",
+            "name": "Is drawing pages from text free?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Nothing. It runs in your browser with no sign-up and no daily limit on using it. Cloud page generation – the paid plans – is what costs money, starting at $9 a month for 200 cloud pages on the Creator plan."
+              "text": "No. Pages drawn from text are generated in the cloud on the site's server, and cloud drawing is what the paid plans sell: Creator is $9 a month for 200 cloud pages, Seller is $24 for 800. The free tier is the photo converter, which runs on your own device with no sign-up and no count."
             }
           },
           {
@@ -204,7 +222,7 @@
             "name": "Can I use pages I generate commercially?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Commercial use, such as selling books on Amazon KDP, is included with the paid plans. The free generator is for personal use. The terms page states this in full."
+              "text": "Commercial use, such as selling coloring books on Amazon KDP, comes with the Seller plan. Creator and the free photo converter cover personal and classroom use. The terms page states this in full."
             }
           },
           {
@@ -220,7 +238,7 @@
             "name": "Do generated pages have watermarks?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. Pages download clean, as a PDF download ready for printing, on the free generator and the paid plans alike."
+              "text": "No. Every page downloads clean and ready to print: the photo converter gives A4 PNG and PDF at 300 DPI, and cloud pages come down as PNG or PDF with no watermark on any plan."
             }
           }
         ]

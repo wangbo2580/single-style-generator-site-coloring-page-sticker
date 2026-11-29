@@ -14,7 +14,7 @@ import { uiStringsFor } from "../../lib/ui-strings";
 const creatorFeatures = [
   "200 cloud-drawn pages a month",
   "A stronger drawing model for cleaner, more detailed pages",
-  "PNG, PDF and direct print — A4 at 300 DPI",
+  "Unused pages don't roll over — the count restarts each month",
   "No watermark on anything you make",
 ];
 

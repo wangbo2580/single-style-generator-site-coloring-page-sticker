@@ -26,8 +26,8 @@ export default function PhotoToColoringPagePage({ route, content, config }: Nati
               s={s}
               privacy={
                 <>
-                  Runs entirely in your browser — your photo is never uploaded. The cloud-drawn text
-                  generator is separate.{" "}
+                  Prefer pages from words? That is the site's other tool — the cloud-drawn text
+                  generator.{" "}
                   <a href="/text-to-coloring-page/">See how text pages work</a>.
                 </>
               }

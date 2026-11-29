@@ -12,6 +12,7 @@ const en = {
     skip: "Skip to content",
     menu: "Menu",
     closeMenu: "Close",
+    updatedLabel: "Site last updated",
   },
   sheet: {
     resultCaption: "Your coloring page — A4 at 300 DPI, prints at full size",

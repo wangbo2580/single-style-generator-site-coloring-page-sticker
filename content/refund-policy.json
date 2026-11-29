@@ -2,7 +2,7 @@
   "title": "Refund Policy – Coloring Page Generator",
   "description": "When Coloring Page Generator refunds a charge: within 14 days of a payment you have not used, requested through the contact form.",
   "h1": "Refund Policy",
-  "heroText": "You can cancel a subscription any time, and we refund a charge you have not yet used. Requests go through the contact form and are paid back through Stripe to the card you paid with.",
+  "heroText": "You can cancel a subscription any time, and we refund a charge you have not yet used. Requests go through the contact form and are paid back through Waffo to the card you paid with.",
   "ctas": [
     {
       "label": "Request a refund",
@@ -14,7 +14,7 @@
     {
       "id": "how-refunds-work",
       "title": "How refunds work",
-      "body": "Ask within 14 days of a charge and, if you have not used cloud pages from that billing period, we refund it in full. If you have used some pages, write anyway and tell us what went wrong: we look at each request on its merits rather than refusing it automatically. Refunds go back through Stripe to the original card, usually within a few working days."
+      "body": "Ask within 14 days of a charge and, if you have not used cloud pages from that billing period, we refund it in full. If you have used some pages, write anyway and tell us what went wrong: we look at each request on its merits rather than refusing it automatically. Refunds go back through Waffo to the original card, usually within a few working days."
     },
     {
       "id": "cancelling",

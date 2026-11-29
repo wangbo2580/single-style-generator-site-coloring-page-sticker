@@ -181,6 +181,7 @@ table.sheet-table td a{color:var(--secondary)}
 .plan-flag{width:max-content;margin:0 0 12px;background:var(--accent);color:#fff;font-weight:700;font-size:14px;padding:3px 12px;border-radius:6px}
 .plan-name{font-family:'Baloo 2',sans-serif;font-weight:700;font-size:21px}
 .plan-for{color:var(--muted);font-size:15.5px;margin-top:2px}
+.footer-fresh{margin-top:10px;color:var(--muted);font-size:13.5px}
 .price-row{display:flex;align-items:baseline;gap:10px;margin-top:16px;flex-wrap:wrap}
 .price-big{font-family:'Baloo 2',sans-serif;font-weight:700;font-size:44px;line-height:1;letter-spacing:-0.01em;font-variant-numeric:tabular-nums}
 .price-was{color:var(--muted);text-decoration:line-through;font-size:17px;font-variant-numeric:tabular-nums}

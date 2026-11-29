@@ -60,7 +60,7 @@
             ],
             "status": "working",
             "recordKey": "plan-free",
-            "observedAt": "2026-12-01"
+            "observedAt": "2026-11-29"
           },
           {
             "cells": [
@@ -71,7 +71,7 @@
             ],
             "status": "working",
             "recordKey": "plan-creator",
-            "observedAt": "2026-12-01"
+            "observedAt": "2026-11-29"
           },
           {
             "cells": [
@@ -82,7 +82,7 @@
             ],
             "status": "working",
             "recordKey": "plan-creator-yearly",
-            "observedAt": "2026-12-01"
+            "observedAt": "2026-11-29"
           },
           {
             "cells": [
@@ -93,7 +93,7 @@
             ],
             "status": "working",
             "recordKey": "plan-seller",
-            "observedAt": "2026-12-01"
+            "observedAt": "2026-11-29"
           },
           {
             "cells": [
@@ -104,16 +104,16 @@
             ],
             "status": "working",
             "recordKey": "plan-seller-yearly",
-            "observedAt": "2026-12-01"
+            "observedAt": "2026-11-29"
           }
         ],
-        "lastCheckedAt": "2026-12-01"
+        "lastCheckedAt": "2026-11-29"
       }
     },
     {
       "id": "faq",
       "title": "Billing questions",
-      "body": "Plans bill through Stripe and renew until you cancel; the questions below cover what a charge buys, how cancelling works and when money comes back. The refund policy and the terms carry the full wording."
+      "body": "Plans bill through Waffo and renew until you cancel; the questions below cover what a charge buys, how cancelling works and when money comes back. The refund policy and the terms carry the full wording."
     }
   ],
   "schema": {
@@ -148,7 +148,7 @@
             "name": "Can I get a refund?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes, within 14 days of a charge, as long as you have not used cloud pages from that billing period yet. Write to us through the form on the contact page with the email you paid with and the date of the charge, and we process the refund through Stripe back to your card."
+              "text": "Yes, within 14 days of a charge, as long as you have not used cloud pages from that billing period yet. Write to us through the form on the contact page with the email you paid with and the date of the charge, and we process the refund through Waffo back to your card."
             }
           }
         ]

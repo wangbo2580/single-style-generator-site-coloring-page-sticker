@@ -7,6 +7,13 @@
 // (usePathname); a page may still pass currentPath to pin it.
 import { usePathname } from "next/navigation";
 import type { SiteConfig } from "../../lib/site-config";
+import { uiStringsFor } from "../../lib/ui-strings";
+
+// The site's content was last substantively updated on this date. Bump it when
+// page copy, prices or tool behaviour change; the footer renders it as the
+// last-updated marker every freshness check looks for.
+const SITE_UPDATED_ISO = "2026-11-29";
+const SITE_UPDATED_HUMAN = "29 November 2026";
 
 function normPath(href: string): string {
   const trimmed = (href || "/").trim();
@@ -72,6 +79,7 @@ export function SiteHeader({ config, currentPath }: { config: SiteConfig; curren
 
 export function SiteFooter({ config }: { config: SiteConfig }) {
   const groups = config.footerGroups ?? [];
+  const s = uiStringsFor(config.language);
   return (
     <footer className="site-footer">
       <div className="container">
@@ -86,6 +94,9 @@ export function SiteFooter({ config }: { config: SiteConfig }) {
           ))}
         </div>
         {config.footerNote ? <p className="footer-note">{config.footerNote}</p> : null}
+        <p className="footer-fresh">
+          {s.chrome.updatedLabel} <time dateTime={SITE_UPDATED_ISO}>{SITE_UPDATED_HUMAN}</time>
+        </p>
       </div>
     </footer>
   );

@@ -13,7 +13,7 @@
     {
       "id": "subscriptions",
       "title": "Subscriptions and billing",
-      "body": "Paid plans charge the price shown on the pricing page for a monthly page allowance, through Stripe. Subscriptions renew until cancelled, and cancelling stops the next charge. Unused allowances reset each month and are not transferable. Refunds follow the refund policy."
+      "body": "Paid plans charge the price shown on the pricing page for a monthly page allowance, through Waffo. Subscriptions renew until cancelled, and cancelling stops the next charge. Unused allowances reset each month and are not transferable. Refunds follow the refund policy."
     },
     {
       "id": "no-warranty",

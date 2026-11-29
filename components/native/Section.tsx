@@ -84,16 +84,6 @@ function Cards({ items, stack }: { items: NonNullable<Section["items"]>; stack?:
   );
 }
 
-function formatDate(iso: string): string {
-  const [y, m, d] = iso.split("-").map(Number);
-  const months = [
-    "January", "February", "March", "April", "May", "June",
-    "July", "August", "September", "October", "November", "December",
-  ];
-  if (!y || !m || !d) return iso;
-  return `${d} ${months[m - 1]} ${y}`;
-}
-
 export function Section({ section }: { section: Section }) {
   const hasSteps = Boolean(section.steps?.length);
   const items = section.items ?? [];
@@ -181,14 +171,6 @@ export function Section({ section }: { section: Section }) {
                 </tbody>
               </table>
             </div>
-            {section.table.lastCheckedAt ? (
-              <p className="table-checked">
-                Checked{" "}
-                <time dateTime={section.table.lastCheckedAt}>
-                  {formatDate(section.table.lastCheckedAt)}
-                </time>
-              </p>
-            ) : null}
           </>
         ) : null}
         {!sideBySide && hasImg && section.image ? (
