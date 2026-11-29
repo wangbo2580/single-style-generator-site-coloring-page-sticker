@@ -1,0 +1,42 @@
+{
+  "title": "Contact Coloring Page Generator",
+  "description": "Write to the site's owner about a wrong result, a missing feature, a billing question or a privacy request, through the message form on this page.",
+  "h1": "Contact",
+  "heroText": "The message form below reaches the site's owner directly. Answers usually come within a couple of days.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What visitors write about",
+      "body": "Pick the kind of message and include what is listed, so it can be acted on without another round of questions.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Say what you entered, what you expected, and what came out instead. A screenshot description helps."
+        },
+        {
+          "title": "A missing feature or idea",
+          "body": "Say what you were trying to do. Ideas for photo types, page sizes and styles are all welcome."
+        },
+        {
+          "title": "A plan or billing question",
+          "body": "Name the plan and the date of the charge if one exists. Billing problems are checked against the payment record."
+        },
+        {
+          "title": "Privacy or deletion",
+          "body": "Say what you want removed and any detail that identifies it. Requests are answered before anything else."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What this site cannot help with",
+      "body": "The owner cannot give legal advice about copyright in photos you do not own, draw pages on request by email, or recover files you did not save. If you lost a finished page, make it again from the same photo."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Contact Coloring Page Generator"
+  }
+}

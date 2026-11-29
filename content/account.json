@@ -1,0 +1,24 @@
+{
+  "title": "Account – Coloring Page Generator",
+  "description": "See your plan, this month's generation allowance and what you have used, all in one place.",
+  "h1": "Your Account",
+  "heroText": "",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "plan",
+      "title": "Your plan and allowance",
+      "body": "This page shows the plan you are on and what it includes each month. Starter gives 60 cloud generations a month for $6.99. Seller gives 250 cloud generations a month for $24.99. Cloud generations are the text to coloring page and stylized line-art pages made on the site's server; the free on-device tools on the home page do not count against any allowance."
+    },
+    {
+      "id": "usage",
+      "title": "This month's usage",
+      "body": "The usage view shows how many of your monthly generations you have used and how many are left, and it resets at the start of each billing month. When the allowance is used up, the tool tells you plainly instead of returning a broken result, and your next charge date is shown so you know when it refills. If you need more before then, the [pricing page](/pricing/) lists the larger plan."
+    },
+    {
+      "id": "manage",
+      "title": "Managing your plan",
+      "body": "From here you can reach billing, update your payment method, cancel your subscription, or move between Starter and Seller. An account is created only when you buy a plan, so there is no sign-up to maintain if you use only the free on-device tools. If a charge looks wrong, the [contact form](/contact/) reaches the owner directly."
+    }
+  ]
+}

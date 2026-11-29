@@ -1,0 +1,211 @@
+{
+  "title": "Coloring Page Generator – Free Photo & Text to Line Art",
+  "description": "Coloring Page Generator turns photos into printable line-art coloring pages in your browser — free, no sign-up, no watermark. Paid plans draw pages from a description.",
+  "h1": "Free Coloring Page Generator",
+  "heroText": "Make a printable coloring page from any photo or a one-line description. The free photo path runs in your browser: no sign-up, no watermark, and your picture never leaves your device. Written descriptions are drawn by a stronger cloud model on the paid plans.",
+  "ctas": [
+    {
+      "label": "Turn my photo into a coloring page",
+      "href": "/photo-to-coloring-page/",
+      "primary": true
+    },
+    {
+      "label": "See the plans",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How it works",
+      "body": "Two ways in, one job out: a clean black-and-white line drawing you can print.",
+      "steps": [
+        {
+          "title": "Add a photo or a description",
+          "body": "Pick a picture from your device, or type what the page should show, like \"a sailboat on a calm lake with two seagulls\"."
+        },
+        {
+          "title": "Get clean line art",
+          "body": "The result is bold outlines and closed shapes with no shading to colour over: the kind of drawing that takes crayons and markers well."
+        },
+        {
+          "title": "Print it or save it",
+          "body": "Download the finished page and print it at full size on regular paper, as many copies as you need."
+        }
+      ]
+    },
+    {
+      "id": "choosing-photos",
+      "title": "Getting a good result from a photo",
+      "body": "The photo to coloring page conversion traces your picture, so the finished page keeps the likeness of the original. Which photos trace well follows from that: the clearer the subject, the cleaner the drawing.",
+      "items": [
+        {
+          "title": "One clear subject",
+          "body": "A single person, pet or object traces into a cleaner page than a crowded scene with many overlapping shapes."
+        },
+        {
+          "title": "Even light",
+          "body": "Strong shadows become heavy dark patches in the outline. An evenly lit photo gives lines you actually want to colour."
+        },
+        {
+          "title": "A simple background",
+          "body": "Busy scenery turns into fine noise around your subject. A plain backdrop keeps the page fun to fill in."
+        }
+      ]
+    },
+    {
+      "id": "describing-pages",
+      "title": "Asking for a page in words",
+      "body": "On the paid plans you can skip the photo entirely and describe the page you want. The wording is the whole job, so these habits make the result better:",
+      "items": [
+        {
+          "title": "Name the scene",
+          "body": "\"A tractor in a cornfield with a barn behind it\" gives the model far more to draw than \"farm\"."
+        },
+        {
+          "title": "Set the level of detail",
+          "body": "Say \"simple outlines for a 4-year-old\" or \"a detailed garden scene for adults\" and the drawing comes out at that difficulty."
+        },
+        {
+          "title": "Ask for line art",
+          "body": "Say \"black-and-white line art\" and avoid asking for colour or shading, so the page stays printable."
+        }
+      ]
+    },
+    {
+      "id": "print-ready",
+      "title": "Print-ready pages",
+      "body": "The finished file prints like any drawing you would photocopy. Three habits make the printed page look its best:",
+      "items": [
+        {
+          "title": "Plain paper is fine",
+          "body": "Crayons and coloured pencils cope with ordinary printer paper. Switch to cardstock only if the page will meet wet markers or paint."
+        },
+        {
+          "title": "Print in black and white",
+          "body": "Set the printer to grayscale so no faint grey tint dulls the outlines."
+        },
+        {
+          "title": "Check the size before printing",
+          "body": "Use the printer's fit-to-page setting so the drawing fills the sheet edge to edge."
+        }
+      ]
+    },
+    {
+      "id": "use-cases",
+      "title": "What people make here",
+      "body": "The same page serves two very different afternoons.",
+      "items": [
+        {
+          "title": "Rainy-day printing for parents and teachers",
+          "body": "Turn a photo of the dog, the classroom pet or last summer's trip into a printable coloring page in seconds. It is free and needs no account."
+        },
+        {
+          "title": "Coloring books to sell",
+          "body": "Sellers who publish coloring books use text descriptions to generate pages at volume and hold a commercial-use licence on the paid plans."
+        },
+        {
+          "title": "Personalised gifts",
+          "body": "A line-art portrait of a grandparent, a new baby or a family car makes a colouring page that means something, because the photo path keeps the likeness."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What this tool will not do",
+      "body": "Honest limits, so you know what to expect before you start:",
+      "items": [
+        {
+          "title": "No cartoon restyling from photos",
+          "body": "Tracing keeps your photo's own look. If you want your photo redrawn as a cartoon scene, that is a written-description job on the paid plans."
+        },
+        {
+          "title": "Cloud pages vary",
+          "body": "Two descriptions of the same idea give two different drawings, and rewording a description changes the result. Treat each generation as its own take."
+        },
+        {
+          "title": "No bulk sheet layout",
+          "body": "This tool makes single pages, one at a time. Laying pages out into a finished book is a separate job."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is this coloring page generator really free?",
+      "answer": "Yes, for photos. Turning a photo into a line-art coloring page runs entirely in your browser, so it costs you nothing, needs no sign-up and puts no watermark on the result. What you get beyond photos is on the [plans page](/pricing/)."
+    },
+    {
+      "question": "What happens to what I type on a paid plan?",
+      "answer": "Your written description is sent to the site's server so a cloud model can draw the page. The [privacy policy](/privacy/) explains what is sent, what is kept and for how long."
+    },
+    {
+      "question": "Can I sell coloring pages I make here?",
+      "answer": "Commercial use comes with the paid plans. One honest limit: under current US guidance, purely AI-generated images may not qualify for copyright protection, so what you can claim over a generated page differs from a photo you traced yourself (see the [US Copyright Office's AI report](https://www.copyright.gov/ai))."
+    },
+    {
+      "question": "How is this different from ColoringBook AI?",
+      "answer": "Its free tier gives 4 monthly credits and keeps watermark removal and commercial rights behind paid tiers, as of 28 Nov 2026 ([its pricing page](https://coloringbook.ai/pricing)). Here, the photo path is free without a credit count, because it runs on your device rather than on a paid cloud model."
+    },
+    {
+      "question": "Something looks wrong or a feature is missing",
+      "answer": "Write through the message form on the [contact page](/contact/) and say what you put in, what you got, and what you expected. Feature requests and billing questions go to the same form."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Coloring Page Generator",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Web",
+        "description": "Turns photos into printable line-art coloring pages in the browser and generates pages from text descriptions on the paid plans.",
+        "offers": {
+          "@type": "AggregateOffer",
+          "lowPrice": "6.99",
+          "highPrice": "24.99",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is this coloring page generator really free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, for photos. Turning a photo into a line-art coloring page runs entirely in your browser, so it costs you nothing, needs no sign-up and puts no watermark on the result."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens to what I type on a paid plan?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Your written description is sent to the site's server so a cloud model can draw the page. The privacy policy explains what is sent, what is kept and for how long."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I sell coloring pages I make here?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Commercial use comes with the paid plans. Under current US guidance, purely AI-generated images may not qualify for copyright protection."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is this different from ColoringBook AI?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Its free tier gives 4 monthly credits and keeps watermark removal and commercial rights behind paid tiers. Here, the photo path is free without a credit count, because it runs on your device rather than on a paid cloud model."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

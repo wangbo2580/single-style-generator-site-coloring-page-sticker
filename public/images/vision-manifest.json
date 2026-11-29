@@ -1,0 +1,177 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-28T15:31:54.427Z",
+  "assets": {
+    "/images/cat-photo-tips.png": {
+      "path": "/images/cat-photo-tips.png",
+      "width": 1720,
+      "height": 1300,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#a46a39",
+        "#aa8658",
+        "#b88a55",
+        "#7a5b43",
+        "#bb925d"
+      ],
+      "contentDescription": "Extreme close-up of a tabby cat's face showing sharp yellow eyes, pink nose, and detailed fur, with a blurred red background.",
+      "subjectTags": [
+        "cat",
+        "close-up",
+        "tabby",
+        "eyes",
+        "fur",
+        "portrait"
+      ],
+      "composition": "isolated-subject",
+      "textDensity": "none",
+      "qualityScore": 90,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-11-28T15:31:54.427Z",
+      "sourceEtag": "41f88d93429924ffdedf351f1bacb170"
+    },
+    "/images/classroom-coloring.png": {
+      "path": "/images/classroom-coloring.png",
+      "width": 1880,
+      "height": 1255,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#cbd3d6",
+        "#697875",
+        "#888c8e",
+        "#78766e",
+        "#a89983"
+      ],
+      "contentDescription": "Four children paint at a curved classroom table with brushes and palettes while a male teacher observes; easels with paintings stand near large windows.",
+      "subjectTags": [
+        "classroom",
+        "children",
+        "painting",
+        "teacher",
+        "art-education",
+        "table"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 90,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-11-28T15:31:54.427Z",
+      "sourceEtag": "aa92eb421fa01e5633253f3dfc8c6ec3"
+    },
+    "/images/hero-coloring-table.png": {
+      "path": "/images/hero-coloring-table.png",
+      "width": 1880,
+      "height": 1244,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#edf4f2",
+        "#e7e6dc",
+        "#e6eae4",
+        "#372214",
+        "#f1f8f5"
+      ],
+      "contentDescription": "A child's hand holding a blue crayon colours a printed line-art sheet at a table, with a glass jar of crayons in the foreground.",
+      "subjectTags": [
+        "coloring",
+        "crayons",
+        "child",
+        "hands",
+        "table",
+        "printable"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 85,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-11-28T15:31:54.427Z",
+      "sourceEtag": "8f5effb70a8cfbe85989d10dcca64719"
+    },
+    "/images/pet-photo-example.png": {
+      "path": "/images/pet-photo-example.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#1a1a1a",
+        "#282828",
+        "#373737",
+        "#999999",
+        "#a7a7a7"
+      ],
+      "contentDescription": "Black-and-white close-up of a white dog's face with its mouth open, showing teeth and tongue, against a dark blurred background.",
+      "subjectTags": [
+        "dog",
+        "pet",
+        "close-up",
+        "portrait",
+        "black-and-white"
+      ],
+      "composition": "isolated-subject",
+      "textDensity": "none",
+      "qualityScore": 88,
+      "suitableRoles": [
+        "hero-subject",
+        "gallery-media",
+        "entity-icon"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-11-28T15:31:54.427Z",
+      "sourceEtag": "eeff334f62d1c737a9f5a50b548fd5ac"
+    },
+    "/images/printed-coloring-pages.png": {
+      "path": "/images/printed-coloring-pages.png",
+      "width": 975,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [
+        "#9a9994",
+        "#888886",
+        "#a9a9a5",
+        "#99958c",
+        "#a8a59d"
+      ],
+      "contentDescription": "A thick stack of blank cream-coloured paper sheets, appearing as a bound or sewn stack, resting on a plain light surface.",
+      "subjectTags": [
+        "paper",
+        "stack",
+        "pages",
+        "blank",
+        "stationery"
+      ],
+      "composition": "isolated-subject",
+      "textDensity": "none",
+      "qualityScore": 80,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-11-28T15:31:54.427Z",
+      "sourceEtag": "8a7551b2e8dcbb6d4c0e6c8dc2c102c9"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-11-28T15:31:54.427Z"
+  }
+}

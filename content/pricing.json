@@ -1,0 +1,219 @@
+{
+  "title": "Coloring page generator pricing – plans from $6.99 a month",
+  "description": "Plans for the Coloring Page Generator: free photo conversion in your browser, cloud text-to-page generation from $6.99 a month. Cancel anytime.",
+  "h1": "Pricing",
+  "heroText": "Two kinds of visitors use this site. If you convert photos, the tool is free in your browser and no plan is needed. If you want new pages drawn from written ideas, the paid plans include those cloud generations.",
+  "ctas": [
+    {
+      "label": "Start free",
+      "href": "/photo-to-coloring-page/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Plans",
+      "body": "Every cloud generation sends your description to the site's server and is drawn by a stronger cloud model, so it is counted and sold. Free use never touches the server.",
+      "items": [
+        {
+          "title": "Free – $0",
+          "body": "Convert photos to coloring pages in your own browser. No sign-up, nothing to install. This is not a trial of the cloud generator; cloud generations are not included."
+        },
+        {
+          "title": "Starter – $6.99 a month",
+          "body": "For parents, teachers and hobbyists who want fresh pages from ideas. 60 cloud generations a month."
+        },
+        {
+          "title": "Starter yearly – $69 a year",
+          "body": "Yearly billing for Starter: works out to $5.75 a month, about 18% less than paying monthly."
+        },
+        {
+          "title": "Seller – $24.99 a month",
+          "body": "For creators publishing coloring books commercially, including Amazon KDP. 250 cloud generations a month."
+        },
+        {
+          "title": "Seller yearly – $249 a year",
+          "body": "Yearly billing for Seller, about 17% less than paying monthly."
+        }
+      ],
+      "table": {
+        "caption": "What each plan buys",
+        "columns": [
+          "Plan",
+          "Price",
+          "Cloud generations"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Free",
+              "$0",
+              "none (photo tool only)"
+            ],
+            "recordKey": "free",
+            "observedAt": "2026-11-28T14:01:00.576Z"
+          },
+          {
+            "cells": [
+              "Starter monthly",
+              "$6.99 / month",
+              "60 / month"
+            ],
+            "recordKey": "starter-monthly",
+            "observedAt": "2026-11-28T14:01:00.576Z"
+          },
+          {
+            "cells": [
+              "Starter yearly",
+              "$69 / year",
+              "60 / month"
+            ],
+            "recordKey": "starter-yearly",
+            "observedAt": "2026-11-28T14:01:00.576Z"
+          },
+          {
+            "cells": [
+              "Seller monthly",
+              "$24.99 / month",
+              "250 / month"
+            ],
+            "recordKey": "seller-monthly",
+            "observedAt": "2026-11-28T14:01:00.576Z"
+          },
+          {
+            "cells": [
+              "Seller yearly",
+              "$249 / year",
+              "yearly billing for Seller"
+            ],
+            "recordKey": "seller-yearly",
+            "observedAt": "2026-11-28T14:01:00.576Z"
+          }
+        ],
+        "lastCheckedAt": "2026-11-28T14:01:00.576Z"
+      }
+    },
+    {
+      "id": "comparison",
+      "title": "How this compares with ColoringBook AI",
+      "body": "ColoringBook AI sells text-to-page and photo-to-page generation on subscription plans. Its own pricing page listed a Starter plan priced the same as this site's paid Starter, with up to 100 coloring pages per month when read on 28 Nov 2026, and a free plan that gives every new user 4 monthly credits. So for the same price this site draws fewer pages, but its photo tool runs free in your browser with no sign-up and no credit count. Check current prices on [ColoringBook AI's pricing page](https://coloringbook.ai/pricing) before you decide.",
+      "table": {
+        "caption": "Subscription comparison, as listed on each site's own pricing page",
+        "columns": [
+          "ColoringBook AI (Starter)",
+          "Coloring Page Generator (Starter)"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Monthly price",
+              "same as Starter here"
+            ],
+            "status": "working",
+            "recordKey": "cb-starter-price",
+            "evidenceRefs": [
+              "ev_004"
+            ],
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://coloringbook.ai/pricing"
+          },
+          {
+            "cells": [
+              "Pages per month",
+              "up to 100"
+            ],
+            "status": "working",
+            "recordKey": "cb-starter-quota",
+            "evidenceRefs": [
+              "ev_004"
+            ],
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://coloringbook.ai/pricing"
+          },
+          {
+            "cells": [
+              "Free photo tool in browser",
+              "4 free credits a month for new users"
+            ],
+            "status": "working",
+            "recordKey": "cb-free",
+            "evidenceRefs": [
+              "ev_004"
+            ],
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://coloringbook.ai/pricing"
+          }
+        ],
+        "lastCheckedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "Paying, cancelling and refunds, answered the way the terms state them."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do I pay for the photo tool?",
+      "answer": "No plan or payment is involved for converting photos. That work runs on your own device, so it is free without a count. Plans are only for cloud generations from text descriptions."
+    },
+    {
+      "question": "When is my card charged?",
+      "answer": "At checkout, when you buy a plan, and then on the same schedule: monthly plans renew each month, yearly plans renew each year. Sign-in comes with buying, not before."
+    },
+    {
+      "question": "Can I cancel?",
+      "answer": "Yes, anytime from your account page. The plan keeps working until the end of the period you already paid for, and it does not renew after that."
+    },
+    {
+      "question": "What is your refund policy?",
+      "answer": "Unused months of a yearly plan can be refunded within 14 days of purchase; monthly plans can be refunded within 7 days if hardly used. The details are on the refund policy page."
+    },
+    {
+      "question": "Can I use generated pages commercially?",
+      "answer": "On the Seller plan, yes: pages are for commercial use, including books on Amazon KDP. Pages made on the Starter plan are for personal and classroom use."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Coloring Page Generator cloud plans",
+    "description": "Subscription plans for cloud text-to-coloring-page generation.",
+    "brand": {
+      "@type": "Brand",
+      "name": "Coloring Page Generator"
+    },
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Starter",
+        "price": "6.99",
+        "priceCurrency": "USD",
+        "category": "monthly"
+      },
+      {
+        "@type": "Offer",
+        "name": "Starter yearly",
+        "price": "69.00",
+        "priceCurrency": "USD",
+        "category": "yearly"
+      },
+      {
+        "@type": "Offer",
+        "name": "Seller",
+        "price": "24.99",
+        "priceCurrency": "USD",
+        "category": "monthly"
+      },
+      {
+        "@type": "Offer",
+        "name": "Seller yearly",
+        "price": "249.00",
+        "priceCurrency": "USD",
+        "category": "yearly"
+      }
+    ]
+  }
+}

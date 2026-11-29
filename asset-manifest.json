@@ -1,0 +1,19 @@
+{
+  "available": [
+    "/images/cat-photo-tips.png",
+    "/images/classroom-coloring.png",
+    "/images/hero-coloring-table.png",
+    "/images/pet-photo-example.png",
+    "/images/printed-coloring-pages.png",
+    "/images/vision-manifest.json",
+    "/images/entities/free.svg",
+    "/images/entities/starter-monthly.svg",
+    "/images/entities/starter-yearly.svg",
+    "/images/entities/seller-monthly.svg",
+    "/images/entities/seller-yearly.svg",
+    "/images/entities/cb-starter-price.svg",
+    "/images/entities/cb-starter-quota.svg",
+    "/images/entities/cb-free.svg"
+  ],
+  "missing": []
+}

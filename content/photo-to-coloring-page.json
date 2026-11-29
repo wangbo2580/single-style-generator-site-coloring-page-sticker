@@ -1,0 +1,127 @@
+{
+  "title": "Turn photo into coloring page – Free, No Sign-Up",
+  "description": "Turn any photo into a printable coloring page free, right in your browser. No sign-up. Try the photo to coloring page tool now.",
+  "h1": "Photo to Coloring Page",
+  "heroText": "Turn a photo into a printable coloring page in seconds, without signing up or waiting: the picture is processed right in your browser. Want pages from a written idea instead? Those come with the paid plans on the pricing page.",
+  "ctas": [
+    {
+      "label": "Convert my photo",
+      "href": "/photo-to-coloring-page/",
+      "primary": true
+    },
+    {
+      "label": "See what paid plans add",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How it works",
+      "body": "Three short steps take you from an ordinary photo to a page you can print, and the whole conversion runs in your browser.",
+      "steps": [
+        {
+          "title": "Pick a photo",
+          "body": "Choose any picture with a clear subject: a pet, a face, a house, a flower. Close-ups with simple backgrounds turn into the cleanest outlines."
+        },
+        {
+          "title": "The outline is drawn in your browser",
+          "body": "The tool reduces the picture to its edges and turns them into black-and-white line art, the way a coloring book artist would trace it."
+        },
+        {
+          "title": "Print or save the page",
+          "body": "Download the finished coloring page and print it at home on regular paper. Save it as a PNG for printing; a transparent PNG also works if you want to layer the outlines over other artwork."
+        }
+      ]
+    },
+    {
+      "id": "tips",
+      "title": "Photos that make the best coloring pages",
+      "body": "Some pictures trace into clean outlines that are fun to color. Others come out muddy. These choices make the difference.",
+      "items": [
+        {
+          "title": "One clear subject",
+          "body": "A single face, animal or object works best. A crowded birthday party photo becomes a tangle of lines no child can color."
+        },
+        {
+          "title": "Strong light and contrast",
+          "body": "A photo taken in good light has crisp edges. A dark or blurry photo gives thin, broken outlines."
+        },
+        {
+          "title": "Simple background",
+          "body": "A plain wall or sky behind the subject keeps the page focused. Busy backgrounds add lines everywhere."
+        },
+        {
+          "title": "High resolution",
+          "body": "A sharp original prints sharper. A tiny image shared through a chat app looks soft on paper."
+        }
+      ]
+    },
+    {
+      "id": "free-vs-cloud",
+      "title": "Free here, or drawn from a description",
+      "body": "This photo path is free and needs no account. The site also runs an AI coloring page generator that creates brand-new pages from a text description, such as a dragon reading a book. That generation needs a stronger cloud model, so it comes with the paid plans. Compare the two on the [pricing page](/pricing/), or start from the [homepage tool](/) if you have a written idea instead of a photo."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is this photo to coloring page tool really free?",
+      "answer": "Yes. There is no account, no card and no count, and free here is not a trial that runs out. If you also want pages drawn from written ideas, that is what the paid plans are for on the pricing page."
+    },
+    {
+      "question": "Is my photo sent anywhere?",
+      "answer": "No. The picture is read and processed in your browser and the coloring page is made on your machine. Once the page has loaded, the tool even works offline."
+    },
+    {
+      "question": "What photo formats work?",
+      "answer": "The common ones: JPG, PNG and WebP. For best results use the largest, sharpest version of the picture you have, and save the finished page as a PNG for printing."
+    },
+    {
+      "question": "Can I sell the coloring pages I make?",
+      "answer": "Photos you own are yours, so pages traced from them are yours to use, including commercial use such as self-published books on Amazon KDP. The terms page spells out what the service itself claims, which is nothing beyond the tool."
+    },
+    {
+      "question": "Do I need an account?",
+      "answer": "Not for this page. Converting photos needs no sign-in. An account only appears if you buy a plan."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Coloring Page Generator",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Any",
+        "offers": {
+          "@type": "Offer",
+          "price": "6.99",
+          "priceCurrency": "USD"
+        },
+        "description": "Turns photos into printable black-and-white line-art coloring pages on the visitor's own device, with an optional cloud generator for text descriptions."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is this photo to coloring page tool really free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. There is no account, no card and no count, and free here is not a trial that runs out. If you also want pages drawn from written ideas, that is what the paid plans are for on the pricing page."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is my photo uploaded?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The picture is read and processed in your browser and the coloring page is made on your machine. Nothing is sent to a server, which also means the tool works offline once the page has loaded."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

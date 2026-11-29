@@ -1,0 +1,29 @@
+{
+  "title": "Refund & Cancellation Policy – Coloring Page Generator",
+  "description": "How to cancel a Starter or Seller plan, what happens after you cancel, and when a refund may be granted.",
+  "h1": "Refund & Cancellation Policy",
+  "heroText": "",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "scope",
+      "title": "What this covers",
+      "body": "This page explains how to cancel a paid plan and when a refund may be granted. It applies to the Starter and Seller subscriptions bought through checkout on this site. The free coloring page maker tools on the home page and the photo-to-coloring-page tool are not subscriptions, so nothing here is needed to stop using them."
+    },
+    {
+      "id": "cancel",
+      "title": "How to cancel",
+      "body": "You can cancel any time from your account page. After you cancel, your plan stays active until the end of the period you already paid for, and no further charge is made. Your saved pages and your monthly generation allowance stop renewing when that period ends."
+    },
+    {
+      "id": "refunds",
+      "title": "When we refund",
+      "body": "If a charge was made in error, or a cloud generation you paid for never delivered a result, write to us through the [contact form](/contact/) within 14 days of the charge and we will refund it. Send the receipt and, for a failed generation, the input you used, so we can check what happened. Renewals you did not use are refunded at our discretion when you cancel shortly after the renewal."
+    },
+    {
+      "id": "used-generations",
+      "title": "Generations you already used",
+      "body": "Generations you have already used in a month are not refunded, and a plan you cancel mid-month is not credited back by the day. Your allowance keeps working until the paid period ends, so cancelling early does not lose you what is left of it. Any pages you downloaded as a print-ready PDF stay yours, including for a coloring book creator project sold commercially, under the [terms of service](/terms/)."
+    }
+  ]
+}

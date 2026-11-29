@@ -1,0 +1,16 @@
+{
+  "name": "Coloring Page Generator",
+  "short_name": "Coloring Page Generator",
+  "description": "Make printable coloring pages from your photos or a short description. Free in your browser – no sign-up, no watermark, your photo never leaves your device.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

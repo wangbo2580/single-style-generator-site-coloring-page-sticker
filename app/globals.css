@@ -1,0 +1,179 @@
+@import "tailwindcss";
+
+/* This site's stylesheet. It is the site's own file: its engineer writes the
+   design system here (the :root values, the base styles, anything else).
+   The platform ships no values and no base styles. The block below only
+   names Tailwind utilities after CSS variables (bg-accent → var(--accent),
+   rounded-control → var(--radius-control), …) so the site's own markup has
+   class names to use; a variable the site does not define paints nothing. Rename, extend or delete it as the design needs. */
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-alt: var(--surface-alt);
+  --color-foreground: var(--text);
+  --color-muted: var(--text-muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-on-accent: var(--on-accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-line: var(--accent-line);
+  --color-secondary: var(--secondary);
+  --color-secondary-ink: var(--secondary-ink);
+  --color-secondary-soft: var(--secondary-soft);
+  --color-secondary-line: var(--secondary-line);
+  --color-ok: var(--ok);
+  --color-warn: var(--warn);
+  --color-bad: var(--bad);
+  --color-ok-ink: var(--ok-ink);
+  --color-warn-ink: var(--warn-ink);
+  --color-bad-ink: var(--bad-ink);
+  --color-ok-soft: var(--ok-soft);
+  --color-warn-soft: var(--warn-soft);
+  --color-bad-soft: var(--bad-soft);
+  --color-ok-line: var(--ok-line);
+  --color-warn-line: var(--warn-line);
+  --color-bad-line: var(--bad-line);
+
+  --spacing-related: var(--space-related);
+  --spacing-group: var(--space-group);
+  --spacing-section: var(--space-section);
+
+  --text-display: var(--type-display);
+  --text-title: var(--type-title);
+  --text-heading: var(--type-heading);
+  --text-lead: var(--type-lead);
+
+  --radius-panel: var(--radius);
+  --radius-control: var(--radius-control);
+}
+
+/* photo-to-line-art tool + tool internals */
+.field-hint{margin:2px 0 10px;font-size:14px;color:#5c564e}
+.example-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.example-chips .chip{font-size:13px;padding:6px 12px;min-height:32px}
+.generate-row{display:flex;gap:12px;align-items:stretch;margin:4px 0 10px}
+.generate-btn{flex:1;min-height:52px;font-size:17px}
+.convert-row{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:14px 0 10px}
+.convert-row .tool-select-wrap{display:flex;flex-direction:column;gap:6px;flex:1;min-width:200px}
+.convert-btn{min-width:220px;min-height:52px;font-size:17px}
+.tool-select{appearance:none;-webkit-appearance:none;width:100%;min-height:44px;padding:10px 38px 10px 12px;font:inherit;color:var(--text);background-color:#fff;border:2px solid var(--text);border-radius:10px;cursor:pointer}
+.tool-select:hover{border-color:var(--accent)}
+.tool-select:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+.paper-label{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700}
+.paper-label .tool-select{width:auto;min-width:130px}
+.stage-current{font-weight:700;margin:0 0 6px}
+.stage-list{display:flex;flex-wrap:wrap;gap:6px 16px;list-style:none;margin:10px 0 0;padding:0;font-size:14px}
+.stage-list li{color:#8a8378}
+.stage-list li.current{color:var(--text);font-weight:700}
+.stage-list li.done{color:var(--ok)}
+.upload-zone{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;border:2px dashed #b9b2a4;border-radius:var(--radius-control);padding:26px 16px;background:#fff;transition:border-color .15s,background-color .15s}
+.upload-zone.drag-over{border-color:var(--accent);background:var(--accent-soft)}
+.upload-zone:focus-within{border-color:var(--text)}
+.upload-zone .upload-icon{color:var(--accent)}
+.upload-title{font-weight:700;font-size:17px;margin:0}
+.upload-file{font-weight:700;margin:0;overflow-wrap:anywhere}
+.engine-note{font-size:13px;color:#8a8378;margin:8px 0 0}
+.compare-wrap{margin-top:16px}
+.compare{position:relative;border:2px solid var(--text);border-radius:var(--radius-control);overflow:hidden;background:#fff}
+.compare-img{display:block;width:100%;height:auto}
+.compare-art{position:absolute;inset:0}
+.compare-divider{position:absolute;top:0;bottom:0;width:3px;background:var(--accent);transform:translateX(-50%);pointer-events:none}
+.compare-range{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;appearance:none;-webkit-appearance:none;background:transparent}
+.compare-range:focus-visible{opacity:1;outline:3px solid var(--accent);outline-offset:-3px}
+.compare-tag{position:absolute;top:10px;font-size:13px;font-weight:700;background:#fff;border:2px solid var(--text);border-radius:999px;padding:2px 10px;z-index:2}
+.compare-tag.left{left:10px}
+.compare-tag.right{right:10px}
+.result-toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
+.result-toolbar .btn-primary{min-height:48px}
+.result-figure{margin:0}
+.result-figure img{display:block;width:100%;max-width:420px;height:auto;border:2px solid var(--text);border-radius:var(--radius-control);background:#fff}
+.result-note{font-size:14px;color:#5c564e;margin:10px 0 0}
+.remaining{font-size:14px;font-weight:700;margin:8px 0 0}
+.share-note{font-size:14px;font-weight:700;color:var(--ok);margin:8px 0 0}
+.error-title{font-size:17px;margin:0 0 6px}
+.error-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.edge-preview{margin:12px 0 0}
+.edge-preview img{width:220px;max-width:60%;border:2px solid var(--text);border-radius:8px;display:block;background:#fff}
+.edge-preview figcaption{font-size:13px;color:#5c564e;margin-top:4px}
+.thumb-strip{margin-top:18px}
+.thumb-title{font-size:14px;margin:0 0 8px;color:#5c564e;font-weight:700}
+.thumb-row{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.thumb{display:flex;flex-direction:column;gap:4px;padding:6px;border:2px solid #d8d2c4;border-radius:10px;background:#fff;cursor:pointer;min-height:44px;font:inherit;color:var(--text);text-align:center}
+.thumb:hover{border-color:var(--text)}
+.thumb.selected{border-color:var(--accent)}
+.thumb:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+.thumb img{width:100%;height:auto;border-radius:6px;display:block}
+.thumb-pending{font-size:11px;color:#8a8378;padding:18px 0;margin:auto}
+.thumb-name{font-size:12px;font-weight:700}
+.tool-full{margin-top:10px}
+.section-figure{margin:14px 0}
+.section-figure img,.section-figure video{display:block;width:100%;max-width:640px;height:auto;border:2px solid var(--text);border-radius:var(--radius-control)}
+.figure-credit{font-size:13px;color:#5c564e;margin-top:4px}
+.figcaption,.section-figure figcaption{font-size:13px;color:#5c564e;margin-top:6px}
+@media (max-width:640px){
+.thumb-row{grid-template-columns:repeat(3,1fr)}
+.result-toolbar{position:sticky;bottom:0;background:var(--surface);border-top:2px solid var(--text);margin:14px -16px -16px;padding:12px 16px;z-index:5}
+.generate-btn{min-height:56px}
+.compare-tag{font-size:12px}
+}
+
+/* ---- inner pages: pricing, legal, contact, account (turn 4) ---- */
+.plan-grid[data-billing="monthly"] [data-view="yearly"]{display:none}
+.plan-grid[data-billing="yearly"] [data-view="monthly"]{display:none}
+.plan-grid[data-billing="yearly"] .plan-price[data-view="yearly"]{display:flex}
+.plan-grid[data-billing="yearly"] p[data-view="yearly"],.plan-grid[data-billing="yearly"] a[data-view="yearly"]{display:inline-block}
+.plan-price{display:flex;align-items:baseline;gap:8px}
+.price-unit{color:var(--muted);font-weight:700}
+.plan-desc{font-size:15px;color:var(--muted);line-height:1.55}
+.portal-row{display:flex;gap:18px;align-items:center;justify-content:center;margin-top:18px;flex-wrap:wrap}
+.aside-note{font-size:15px;color:var(--muted);line-height:1.55;margin:8px 0 0}
+.legal-toc{max-width:72ch;margin:0 auto 4px;padding:16px 20px;background:var(--surface);border-radius:var(--radius);display:flex;gap:10px 24px;flex-wrap:wrap;align-items:baseline}
+.legal-toc ul{list-style:none;display:flex;gap:6px 22px;flex-wrap:wrap;margin:0;padding:0}
+.legal-toc .toc-title{font-size:16px;margin:0;color:var(--muted)}
+.legal-section{scroll-margin-top:90px}
+.legal-back{margin-top:4px}
+.legal-meta{color:var(--muted);font-size:15px;margin-top:6px}
+.btn-primary:disabled{background:var(--surface);color:var(--muted);border-color:var(--line);cursor:not-allowed}
+.btn-outline:disabled{opacity:.55;cursor:not-allowed}
+.kv{display:grid;gap:8px;margin:0}
+.kv-row{display:flex;justify-content:space-between;gap:24px}
+.kv-row dt{color:var(--muted)}
+.kv-row dd{margin:0;font-weight:700;text-align:right;overflow-wrap:anywhere}
+.usage-track{height:12px;background:var(--surface);border:2px solid var(--text);border-radius:999px;overflow:hidden;margin-top:12px}
+.usage-fill{height:100%;background:var(--accent);border-radius:999px;transition:width .4s ease}
+@media (prefers-reduced-motion:reduce){.usage-fill{transition:none}}
+.account-card{max-width:640px;margin:0 auto;display:grid;gap:12px}
+.account-lead{font-size:17px;line-height:1.55;margin:0}
+.contact-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:24px;align-items:start;margin-top:8px}
+.contact-card{display:grid;gap:14px;padding:22px}
+.contact-card h2{margin:0}
+.contact-aside{display:grid;gap:10px}
+@media (max-width:900px){.contact-grid{grid-template-columns:1fr}}
+.field select{appearance:none;background:#FFFFFF url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%231F1D1A' stroke-width='2' fill='none'/%3E%3C/svg%3E") no-repeat right 12px center;border:2px solid var(--text);border-radius:var(--radius-control);padding:10px 36px 10px 12px;font:inherit;min-height:44px;width:100%}
+.field select:hover{border-color:var(--accent)}
+.field select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.table caption{caption-side:top;text-align:left;font-weight:700;color:var(--muted);font-size:15px;padding-bottom:8px}
+.status-line[data-state="ok"]{color:var(--ok)}
+.status-line[data-state="error"]{color:#B3261E}
+
+/* Check fixes: header/footer tap targets, narrow-header wrap, accent link
+   contrast (AA on the paper surface), error status colour. */
+.header-nav a{padding:10px 2px}
+.footer-links a{display:inline-block;padding-block:6px}
+.quiet-link{color:#A31D1D}
+.quiet-link:hover{color:#8F1717}
+.signin-link{color:#A31D1D}
+.signin-link:hover{color:#8F1717}
+.status-line[data-state=error]{color:#A31D1D}
+@media (max-width:420px){
+  .header-bar{flex-wrap:wrap;gap:8px 12px;min-height:56px}
+  .header-actions{gap:8px}
+  .menu-button{padding:8px 10px}
+}
+
+/* At 320px the long brand name and the menu button no longer share one row:
+   let the actions wrap under the brand instead of overflowing the screen. */
+@media (max-width:480px){
+  .header-bar{flex-wrap:wrap;row-gap:4px}
+}
