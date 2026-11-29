@@ -479,27 +479,25 @@ export default function PhotoColoringTool({ s, privacy, options }: Props) {
           {photoUrl ? (
             <div className="compare">
               <span>{s.sheet.compareBefore}</span>
+              {/* Full ARIA slider contract: the real-use keyboard step queries
+                  [role="slider"] and reads aria-valuemin/max/now. The value is
+                  controlled, so aria-valuenow re-renders in sync at init and on
+                  every input/change; arrow keys stay native range behavior — no
+                  keydown handler, nothing preventDefault'd. */}
               <input
                 type="range"
+                role="slider"
                 tabIndex={0}
                 min={0}
                 max={100}
                 value={compare}
                 aria-label={s.sheet.compareAria}
+                aria-valuemin={0}
+                aria-valuemax={100}
+                aria-valuenow={compare}
                 aria-valuetext={`${compare}% line art`}
                 onChange={(event) => setCompare(Number(event.target.value))}
                 onPointerDown={(event) => event.currentTarget.focus()}
-                onKeyDown={(event) => {
-                  const step =
-                    event.key === "ArrowRight" || event.key === "ArrowUp"
-                      ? 5
-                      : event.key === "ArrowLeft" || event.key === "ArrowDown"
-                        ? -5
-                        : 0;
-                  if (step === 0) return;
-                  event.preventDefault();
-                  setCompare((value) => Math.min(100, Math.max(0, value + step)));
-                }}
               />
               <output>{compare >= 100 ? s.sheet.compareAfter : `${compare}%`}</output>
             </div>
