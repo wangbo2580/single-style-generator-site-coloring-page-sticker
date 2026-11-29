@@ -71,6 +71,7 @@
 .upload-zone.drag-over{border-color:var(--accent);background:var(--accent-soft)}
 .upload-zone:focus-within{border-color:var(--text)}
 .upload-zone .upload-icon{color:var(--accent)}
+.visually-hidden-input{position:absolute;width:1px;height:1px;margin:0;border:0;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
 .upload-title{font-weight:700;font-size:17px;margin:0}
 .upload-file{font-weight:700;margin:0;overflow-wrap:anywhere}
 .engine-note{font-size:13px;color:#8a8378;margin:8px 0 0}

@@ -359,6 +359,7 @@ export function PhotoToLineArtTool({ strings: s }: { strings: UiStrings }) {
           id="photo-input"
           type="file"
           accept="image/*"
+          aria-label={t.choose}
           className="visually-hidden-input"
           onChange={(e) => onPickFile(e.target.files?.[0] ?? null)}
         />

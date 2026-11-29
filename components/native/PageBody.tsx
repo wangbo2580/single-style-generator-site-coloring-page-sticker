@@ -54,7 +54,7 @@ export function SectionList({ sections }: { sections: ReadonlyArray<SectionLike>
         const items = sec.items ?? [];
         const allPlain = items.length > 0 && items.every((it) => typeof it === "string");
         return (
-          <section key={sec.id} id={sec.id} className={`section container sec-${sec.id}`}>
+          <section key={sec.id} id={sec.id} className={`section sec-${sec.id}`}>
             <h2>{sec.title}</h2>
             {sec.body ? (
               <div className="prose">

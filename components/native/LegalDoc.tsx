@@ -41,6 +41,7 @@ export function LegalDoc({
       <SiteHeader config={config} path={route} />
       <main id="main">
         <div className="container">
+          <article className="legal">
           <section className="section legal-hero">
             <h1>{content.h1}</h1>
             <p className="hero-lede">{content.heroText}</p>
@@ -83,16 +84,16 @@ export function LegalDoc({
             </section>
           ))}
           <section className="section legal-back">
-            <p>
+            <p className="legal-back-links">
               <a className="quiet-link" href="/">
                 {s.legal.backTool}
               </a>
-              {" · "}
               <a className="quiet-link" href="/contact/">
                 {s.legal.contactLink}
               </a>
             </p>
           </section>
+          </article>
         </div>
       </main>
       <SiteFooter config={config} path={route} />

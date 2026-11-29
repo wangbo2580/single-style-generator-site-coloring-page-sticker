@@ -62,10 +62,15 @@ export type UiStrings = {
   home: {
     faqTitle: string;
     tipScene: string;
-    tipLineArt: string;
     tipPhotoLead: string;
     tipPhotoLink: string;
     tipPhotoTail: string;
+    stepsFigureCaption: string;
+    stepsFigureAlt: string;
+    printFigureCaption: string;
+    printFigureAlt: string;
+    asideFigureCaption: string;
+    asideFigureAlt: string;
     examples: string[];
   };
   photoTool: {
@@ -105,6 +110,8 @@ export type UiStrings = {
     thumbLoading: string;
     changePhoto: string;
     ariaProgress: string;
+    faqFigureCaption: string;
+    faqFigureAlt: string;
   };
   pricing: {
     billingMonthly: string;
@@ -179,6 +186,11 @@ export type UiStrings = {
     asideTitle: string;
     asideBody: string;
     toolLink: string;
+    includeTitle: string;
+    includeBody: string;
+    linksTitle: string;
+    refundLead: string;
+    accountLead: string;
   };
   legal: {
     onThisPage: string;
@@ -248,10 +260,15 @@ const en: UiStrings = {
   home: {
     faqTitle: "Common questions",
     tipScene: "Name the scene: “a tractor in a cornfield with a barn” beats “farm”.",
-    tipLineArt: "Say “black-and-white line art” so the page stays printable.",
     tipPhotoLead: "Prefer a photo?",
     tipPhotoLink: "Convert one free",
     tipPhotoTail: "in your browser.",
+    stepsFigureCaption: "A printed page from this tool, coloured in at the table — the PNG prints clean, solid lines.",
+    stepsFigureAlt: "A child's hand colouring a printed line-art sheet with a blue crayon, a jar of crayons beside it.",
+    printFigureCaption: "Plain paper is all a finished page asks for — solid blacks, no grey fill.",
+    printFigureAlt: "A stack of blank cream-coloured paper sheets ready for the printer.",
+    asideFigureCaption: "The photo path's kind of input: a sharp subject on a plain background traces into clean outlines.",
+    asideFigureAlt: "Black-and-white close-up of a white dog's face against a plain background.",
     examples: [
       "a tractor in a cornfield with a barn",
       "a dragon reading a book under a tall tree",
@@ -293,6 +310,8 @@ const en: UiStrings = {
     downloadNote: "Downloads are print-ready pages with a drawing margin.",
     thumbsLabel: "Every style, from your photo",
     thumbLoading: "Still drawing…",
+    faqFigureCaption: "A photo that traces well: one clear subject, sharp edges, a plain background.",
+    faqFigureAlt: "Black-and-white close-up of a white dog's face — the kind of clear photo the converter traces best.",
     changePhoto: "Choose another photo",
     ariaProgress: "Conversion progress",
   },
@@ -366,6 +385,11 @@ const en: UiStrings = {
     messageLabel: "Your message",
     messagePlaceholder: "What happened, or what should exist?",
     sendLabel: "Send message",
+    includeTitle: "What to include",
+    includeBody: "The email on your receipt, the plan name, and what you saw on screen — a description works when there is no screenshot.",
+    linksTitle: "You may not need to write",
+    refundLead: "Refunds and cancelling a plan",
+    accountLead: "Your plan and sign-in",
     asideTitle: "What happens next",
     asideBody: "Your message lands in this site's own database. The owner reads every one, and replies go to the email you give.",
     toolLink: "Just want pages? The photo tool is free and needs no account.",

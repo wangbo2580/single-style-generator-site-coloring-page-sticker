@@ -61,8 +61,10 @@ function PaidCard({ s, plan, yearly, desc, popular }: { s: UiStrings; plan: Plan
   const save = savePercent(plan, yearly);
   return (
     <article className={popular ? "outline-card plan-card is-popular" : "outline-card plan-card"}>
-      {popular ? <p className="popular-tag">{s.pricing.recommended}</p> : null}
-      <h3 className="plan-name">{plan.name}</h3>
+      <h3 className="plan-name">
+        {plan.name}
+        {popular ? <span className="popular-tag">{s.pricing.recommended}</span> : null}
+      </h3>
       <div className="plan-price" data-view="monthly">
         <span className="price-big">{money(plan.price_usd)}</span>
         <span className="price-unit">{s.pricing.perMonth}</span>
